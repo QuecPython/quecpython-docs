@@ -4,13 +4,13 @@
 
 [中文](./README.md) | [English](./README.en.md)
 
-## 📖 Introduction
+## Introduction
 
 QuecPython is a Python secondary‑development platform developed by Quectel Wireless Solutions, ported based on MicroPython and targeted at cellular IoT modules\. It is compatible with Python 3 syntax and supports dynamic script loading, lowering the development barrier for IoT embedded development\.
 
 This repository holds the full set of QuecPython documentation sources, including separate Chinese and English document sources\. Local build and online preview are supported, and community contributions for document revision and supplementation are welcome\.
 
-## 📂 Repository Directory Structure
+## Repository Directory Structure
 
 ```Plain
 quecpython‑docs
@@ -21,7 +21,7 @@ quecpython‑docs
 └── README.en.md
 ```
 
-## 📝 Document Usage Instructions
+## Document Usage Instructions
 
 1. Source files for Chinese documents are stored in the `cn/` folder; source files for English documents are stored in the `en/` folder\.
 
@@ -29,7 +29,7 @@ quecpython‑docs
 
 3. The `README.md` in each sub‑directory acts as the entry page for that chapter\.
 
-## 👨‍💻 Contribution Guidelines
+## Contribution Guidelines
 
 Issues and Pull Requests are welcome to improve the documents\. Contribution steps:
 
@@ -46,6 +46,6 @@ Issues and Pull Requests are welcome to improve the documents\. Contribution ste
 > Before submitting a PR, please check Markdown links, image paths, and consistency of Chinese‑English terminology\.
 > 
 
-## 📄 License
+## License
 
 [MIT License](./LICENSE)

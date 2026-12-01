@@ -1,0 +1,24 @@
+{
+ "movemap": {
+  "cn/Application_guide/dev-tools/DTU-Tool/README.md": "cn/Application_guide/dev-tools/DTU-Tool.md",
+  "cn/Application_guide/dev-tools/FactoryTool/README.md": "cn/Application_guide/dev-tools/FactoryTool.md",
+  "cn/Application_guide/dev-tools/Openclaw/README.md": "cn/Application_guide/dev-tools/Openclaw.md",
+  "cn/Application_guide/dev-tools/QMulti-DL/README.md": "cn/Application_guide/dev-tools/QMulti-DL.md",
+  "cn/Application_guide/dev-tools/Thonny/README.md": "cn/Application_guide/dev-tools/Thonny.md",
+  "cn/Application_guide/dev-tools/VSCode-Plugin-quecpython/README.md": "cn/Application_guide/dev-tools/VSCode-Plugin-quecpython.md",
+  "cn/Application_guide/network-comm/nic/support/README.md": "cn/Application_guide/network-comm/nic/support.md",
+  "cn/Application_guide/solutions/QuecDuion/README.md": "cn/Application_guide/solutions/QuecDuion.md",
+  "cn/api_reference/errcode/README.md": "cn/api_reference/errcode.md",
+  "en/Application_guide/dev-tools/DTU-Tool/README.md": "en/Application_guide/dev-tools/DTU-Tool.md",
+  "en/Application_guide/dev-tools/FactoryTool/README.md": "en/Application_guide/dev-tools/FactoryTool.md",
+  "en/Application_guide/dev-tools/Openclaw/README.md": "en/Application_guide/dev-tools/Openclaw.md",
+  "en/Application_guide/dev-tools/QMulti-DL/README.md": "en/Application_guide/dev-tools/QMulti-DL.md",
+  "en/Application_guide/dev-tools/Thonny/README.md": "en/Application_guide/dev-tools/Thonny.md",
+  "en/Application_guide/dev-tools/VSCode-Plugin-quecpython/README.md": "en/Application_guide/dev-tools/VSCode-Plugin-quecpython.md",
+  "en/Application_guide/network-comm/nic/support/README.md": "en/Application_guide/network-comm/nic/support.md",
+  "en/Application_guide/solutions/QuecDuion/README.md": "en/Application_guide/solutions/QuecDuion.md",
+  "en/api_reference/errcode/README.md": "en/api_reference/errcode.md"
+ },
+ "file_count": 25,
+ "link_count": 210
+}

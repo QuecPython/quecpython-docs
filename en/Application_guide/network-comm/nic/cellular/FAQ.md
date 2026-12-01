@@ -83,7 +83,7 @@ You can confirm the APN information by contacting your carrier.
 
 **9. Why can the SIM card be recognized but fail to register on the network?**
 
-This situation is relatively complex. Please refer to [Module Network Registration Failure](./exception-handling.html#Module Network Registration Failure) in the *Handle Network Exceptions* chapter for details. Here are some common reasons:
+This situation is relatively complex. Please refer to [Module Network Registration Failure](exception-handling.md#Module Network Registration Failure) in the *Handle Network Exceptions* chapter for details. Here are some common reasons:
 
 - The RF antenna is not connected or the RF antenna performance is poor.
 - The SIM card requires APN configuration to register to the network, but no APN is configured.

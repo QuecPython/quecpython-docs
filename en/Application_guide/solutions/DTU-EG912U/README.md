@@ -15,7 +15,11 @@ Based on EG912U core version DTU, it supports 4G and can achieve data exchange b
 
 ------
 
+## Contents
+
 - [Development resources](./dev_resources.md)
 - [Quick start](./quick_start.md)
 - [Software design](./software_design.md)
+- [Device development based on the MQTT protocol](./mqtt_demo.md)
+- [Device development based on TCP protocol](./tcp_demo.md)
 

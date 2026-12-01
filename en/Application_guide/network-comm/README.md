@@ -12,10 +12,12 @@ Specifically:
 
 You can access each section through the following links:
 
+## Contents
+
 - [Network Interface Card](./nic/README.md)
 - [Network Protocol](./net-protocols/README.md)
 - [Sim Card](./sim/README.md)
-- [eSIM](./esim/README.md)
+- [eSIM](./esim.md)
 - [Voice Call](./phone.md)
 - [SMS](./sms.md)
 

@@ -297,7 +297,7 @@ With autosleep enabled during idle, the module enters sleep mode by deactivating
    <img src="./media/bg95/open_auto_sleep.png" alt="Sleep current waveform" />
 
 3. Disable USB_VBus again (switch to "off").
-   [API Reference](../api_reference/syslib/pm.md) | [Details](../Application_guide/system/power-consumption.md)
+   [API Reference](../api_reference/syslib/pm/README.md) | [Details](../Application_guide/system/power-consumption.md)
 
 4. Sleep current shows periodic spikes:
    <img src="./media/bg95/sleep_power.png" alt="Sleep current waveform" />
@@ -314,7 +314,7 @@ Steps:
 
 1. Enable USB_VBus.
 
-2. [PSM Guide](../Application_guide/system/power-consumption.md) | [API](../api_reference/syslib/pm.md). In QPYcom:
+2. [PSM Guide](../Application_guide/system/power-consumption.md) | [API](../api_reference/syslib/pm/README.md). In QPYcom:
 
    ```python
    pm.set_psm_time(tau_uint,tau_time,act_uint,act_time)   # Configure PSM

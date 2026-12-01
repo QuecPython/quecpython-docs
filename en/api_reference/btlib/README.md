@@ -4,7 +4,7 @@
 
 This article describes the modules in the QuecPython Bluetooth communication-related library.
 
-## QuecPython Bluetooth communication library list
+## Contents
 
 - [ble - Bluetooth Low Energy related features](./ble.md)
 - [bt - Classic Bluetooth related features](./bt.md)

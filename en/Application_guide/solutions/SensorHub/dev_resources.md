@@ -28,7 +28,7 @@
 
 version：8915DM_cat1_open_EC200UEUAAR05A01M08_TEST0222_merge
 
-download [Firmware](../../solutions/SensorHub/EC200UEUAAR05A01M08_TEST0222.zip )
+download [Firmware](EC200UEUAAR05A01M08_TEST0222.zip )
 
 ## Source code
 

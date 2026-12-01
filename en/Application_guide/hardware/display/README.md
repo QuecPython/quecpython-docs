@@ -1,3 +1,5 @@
+# Display Device
+
 ## Overview
 
 Embedded devices, such as smart home appliances, medical equipment, and in-vehicle infotainment system, often use displays and touchscreens. These devices are usually designed for specific tasks or functionalities, so their displays and touchscreens may have specific purposes or features.
@@ -20,6 +22,8 @@ Touchscreens are typically used as input devices in embedded devices, allowing u
 
 In summary, the main role and function of displays and touchscreens in embedded devices is to provide a user interface that makes the device easy to use and understand.
 
+
+## Contents
 
 - [Displays](./display.md)
 

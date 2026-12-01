@@ -12,6 +12,8 @@ The Smart Tracker Solution is implemented based on the QuecPython **BG95-M3** st
 
 ------
 
+## Contents
+
 - [Summary of Development Resources](./dev_resources.md)
 - [Quick Start](quick_start.md)
 - [Software Design Explanation](./software_design.md)

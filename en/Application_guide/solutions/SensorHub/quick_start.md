@@ -13,7 +13,7 @@
 
 - Download and install [VSCode](https://code.visualstudio.com/)
 - Download [QPYCom](https://developer.quectel.com/wp-content/uploads/2024/09/QPYcom_V4.1.0.zip) 
-- Download [Firmware](../../solutions/SensorHub/EC200UEUAAR05A01M08_TEST0222.zip  )
+- Download [Firmware](EC200UEUAAR05A01M08_TEST0222.zip  )
 - Download [Source Code](https://github.com/QuecPython/solution-Sensorhub) 
 
 ## Hardware connection

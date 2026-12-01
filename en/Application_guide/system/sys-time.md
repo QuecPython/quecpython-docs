@@ -16,7 +16,7 @@ The Real-Time Clock (RTC) is an integrated circuit that can be used to establish
 
 The RTC can provide independent timekeeping services that are not dependent on the operating system. It can maintain time accuracy even when the device is powered off.
 
-QuecPython has a built-in RTC, which can be accessed using the `machine` module. For all the usages of the RTC, please refer to the [RTC – Real Time Clock ](../../api_reference/peripherals/machine.RTC.md)section. The following mainly introduces common operations and precautions.
+QuecPython has a built-in RTC, which can be accessed using the `machine` module. For all the usages of the RTC, please refer to the [RTC – Real Time Clock ](../../api_reference/peripherals/machine/machine.RTC.md)section. The following mainly introduces common operations and precautions.
 
 > QuecPython supports multiple module models, and the RTC time accuracy may vary depending on the module model. For applications that require high time accuracy, you can choose according to the hardware manual of each chip.
 > Configuring the RTC time and ALARM in QuecPython modules will erase the FLASH, so it is not recommended to call them frequently.
@@ -274,7 +274,7 @@ utime.sleep_us(1000*1000)
 
 ### System Timer
 
-The system timer is used to perform a certain task at a scheduled or periodic time. The timer is implemented based on the hardware timer function and can generally create up to 4 timers. For all usages of the system timer on QuecPython devices, refer to the [Timer - Control Hardware Timers](../../api_reference/peripherals/machine.Timer.md)section.
+The system timer is used to perform a certain task at a scheduled or periodic time. The timer is implemented based on the hardware timer function and can generally create up to 4 timers. For all usages of the system timer on QuecPython devices, refer to the [Timer - Control Hardware Timers](../../api_reference/peripherals/machine/machine.Timer.md)section.
 
 ```python
 from machine import Timer

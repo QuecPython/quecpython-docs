@@ -28,7 +28,7 @@ QuecPython 则在系统中集成了丰富的嵌入式物联网项目常用的各
 
 ![](./media/README/QuecPython架构.png)
 
-## QuecPython API 参考手册
+## 目录
 
 - [Python 标准库](./stdlib/README.md)
 - [蜂窝通信](./iotlib/README.md)
@@ -38,8 +38,9 @@ QuecPython 则在系统中集成了丰富的嵌入式物联网项目常用的各
 - [Wi-Fi 通信](./wifilib/README.md)
 - [蓝牙通信](./btlib/README.md)
 - [网络应用](./networklib/README.md)
+- [AI聊天机器人](./ailib/README.md)
 - [定位应用](./gnsslib/README.md)
 - [IoT 平台](./cloudlib/README.md)
 - [行业应用](./industry/README.md)
 - [开源组件](./componentlib/README.md)
-- [错误码](./errcode/README.md)
+- [错误码](./errcode.md)

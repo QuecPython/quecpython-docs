@@ -425,7 +425,7 @@ uos.set_det(vfs_obj.GPIOn,mode)
 
 **参数描述**
 
-* `vfs_obj.GPIOn`，int类型，用于sd卡插拔卡检测的GPIO引脚号，参照[Pin](../peripherals/machine.Pin.md)模块的定义
+* `vfs_obj.GPIOn`，int类型，用于sd卡插拔卡检测的GPIO引脚号，参照[Pin](../peripherals/machine/machine.Pin.md)模块的定义
 * `mode`，int类型 <br />0:sd卡插上后，检测口为低电平；sd卡取出后，检测口为高电平 <br />1:sd卡插上后，检测口为高电平；sd卡取出后，检测口为低电平
 
 **返回值描述**

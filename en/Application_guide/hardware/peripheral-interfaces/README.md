@@ -4,7 +4,9 @@ It is available to control external circuit collect data and communicate with ot
 
 It contains but not limited to following aspects. 
 
-- [GPIO](./GPIO.md)
+## Contents
+
+- [GPIO](./GPIO/README.md)
 - [UART](./UART.md)
 - [SPI](./SPI.md)
 - [IIC](./IIC.md)

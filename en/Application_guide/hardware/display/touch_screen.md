@@ -48,7 +48,7 @@ Touch -> Touch Sensor -> Electrical Signal -> Touch Controller -> Data -> Interf
 
 ### Compatibility Notes
 
-For detailed interface description, please refer to [WIKI_Touch](../../../api_reference/peripherals/machine.LCD.md).
+For detailed interface description, please refer to [WIKI_Touch](../../../api_reference/peripherals/machine/machine.LCD.md).
 
 The support status on QuecPython series modules is as follows:
 

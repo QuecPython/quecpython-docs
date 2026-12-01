@@ -3,7 +3,7 @@
 > QuecPython IoT 平台库包括多个 IoT 平台的库，包括阿里 IoT 平台、腾讯 IoT 平台等。
 
 
-## QuecPython IoT 平台库列表
+## 目录
 
 - [aLiYun - 阿里 IoT 平台](./aLiYun.md)
 - [TXyun- 腾讯 IoT 平台](./TenCentYun.md)

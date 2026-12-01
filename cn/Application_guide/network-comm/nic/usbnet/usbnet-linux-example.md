@@ -16,7 +16,7 @@
 
 3. 编写 USB 网卡开机启动脚本
 
-    具体 USB 网卡功能接口请参考 Wiki上对应的 [USBNET章节](../../../../api_reference/peripherals/misc.USBNET.md)。  
+    具体 USB 网卡功能接口请参考 Wiki上对应的 [USBNET章节](../../../../api_reference/peripherals/misc/misc.USBNET.md)。  
     新建一个 main.py 文件，输入以下内容：
 
     ```python

@@ -52,7 +52,7 @@
 
 完成硬件连接的工作后，长按开发板上标识为`PWK`的按键，直到网络灯闪烁，或电脑设备管理器的端口列表中出现包含 `Quectel USB` 字样的 COM 口，表示开机成功。
 
-![comport.png](./../../media/solutions/poc/comport.png) 
+![comport.png](../../media/solutions/poc/comport.png) 
 
 ### 烧录固件包
 

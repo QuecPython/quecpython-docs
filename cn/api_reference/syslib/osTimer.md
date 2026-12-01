@@ -28,7 +28,7 @@ osTimer()
 
 创建osTimer定时器对象
 
-> 相比[machine.Timer](../peripherals/machine.Timer.md)，此定时器不存在创建个数的限制
+> 相比[machine.Timer](../peripherals/machine/machine.Timer.md)，此定时器不存在创建个数的限制
 
 ## 启动定时器
 

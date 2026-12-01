@@ -3,7 +3,7 @@
 > The QuecPython IoT platform library includes AWS and Azure library.
 
 
-## QuecPython IoT Connection Library List
+## Contents
 
 - [Aws - AWS IoT Core Connection](./aws.md)
 - [Azure - Azure IoT Connection](./azure.md)

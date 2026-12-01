@@ -4,7 +4,7 @@
 
 This article describes the modules in the QuecPython web application library.
 
-## QuecPython Web application library list
+## Contents
 
 - [ussl - SSL Encrypted communication](./ussl.md)
 - [request - HTTP client](./request.md)

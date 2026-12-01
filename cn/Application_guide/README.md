@@ -11,7 +11,6 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
 - [无线通信模块简介](background/wireless-modules.md)
 - [QuecPython 简介](background/about-qpy.md)
 - [硬件平台支持](background/hardware-platform.md)
-- [项目开发流程](background/project-dev.md)
 </details>
 
 <details>
@@ -37,8 +36,8 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
     <summary>硬件功能</summary>
 
 - [外设接口](hardware/peripheral-interfaces/README.md)
-- [USB 接口](hardware/USB-interfaces.md)
-- [显示设备](hardware/display/display.md)
+- [USB 应用指导](hardware/USB-interfaces.md)
+- [显示设备](hardware/display/README.md)
 - [传感器](hardware/sensors/README.md)
 - [音频驱动](hardware/audio-driver.md)
 </details>
@@ -55,7 +54,7 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
 - [网卡](network-comm/nic/README.md)
 - [网络协议](network-comm/net-protocols/README.md)
 - [SIM卡](network-comm/sim/README.md)
-- [eSIM](network-comm/esim/README.md)
+- [eSIM](network-comm/esim.md)
 - [电话](network-comm/phone.md)
 - [短信](network-comm/sms.md)
 </details>
@@ -73,12 +72,12 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
     <summary>开发工具</summary>
 
 - [QPYcom 使用教程](dev-tools/QPYcom/README.md)
-- [Thonny IDE 使用教程](dev-tools/Thonny/README.md)
-- [DTU Tool 使用教程](dev-tools/DTU-Tool/README.md)
-- [产测工具使用教程](dev-tools/FactoryTool/README.md)
+- [Thonny IDE 使用教程](dev-tools/Thonny.md)
+- [DTU Tool 使用教程](dev-tools/DTU-Tool.md)
+- [产测工具使用教程](dev-tools/FactoryTool.md)
 - [各平台Log工具使用教程](dev-tools/LogTool/README.md)
-- [OpenClaw 技能配置和使用教程](dev-tools/Openclaw/README.md)
-- [VSCode 插件使用教程](dev-tools/VSCode-Plugin-quecpython/README.md)
+- [OpenClaw 技能配置和使用教程](dev-tools/Openclaw.md)
+- [VSCode 插件使用教程](dev-tools/VSCode-Plugin-quecpython.md)
   </details>
 
 <details>
@@ -96,7 +95,7 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
 
 - [智慧农业中控面板](solutions/Agriculture-Control-Panel/README.md)
 
-- [可穿戴解决方案](solutions/Wear/readme.md)
+- [可穿戴解决方案](solutions/Wear/README.md)
 
 - [电表](solutions/electricity-meter/README.md)
 
@@ -112,7 +111,7 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
 
 - [Coze 平台 websocket quecpython 接入](solutions/CozeWebsocket/README.md)
 
-- [QuecDuion开发套件](solutions/QuecDuion/README.md)
+- [QuecDuion开发套件](solutions/QuecDuion.md)
 
   </details>
 

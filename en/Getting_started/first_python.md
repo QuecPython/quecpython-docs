@@ -74,7 +74,7 @@ In the "User Scripts/Files" area, select the root directory of `usr`, right-clic
 
 <img src="media/readme/QPYcom11.jpg" alt="image-2021081301" style="zoom:150%;" />
 
-After successful addition, the `helloworld.py` file ready for transfer will be displayed. Click the icon in the bottom right corner <img src="media\readme\QPYcom17.png"/>, and options "Download Script" and "Download Firmware" will appear. Select **Download Script** for transfer.
+After successful addition, the `helloworld.py` file ready for transfer will be displayed. Click the icon in the bottom right corner <img src="media/readme/QPYcom17.png"/>, and options "Download Script" and "Download Firmware" will appear. Select **Download Script** for transfer.
 
 <img src="media/readme/QPYcom12.jpg" alt="image-2021081301" style="zoom:150%;" />
 
@@ -95,7 +95,7 @@ example.exec("/usr/hello world.py") # filePath is the path of the script file to
 
 **Method 2**: Execute the Script via GUI Tool
 
-On the file page of the tool, select the `helloworld.py` script file to be executed, then click the <img src="media\readme\QPYcom18.png"/> button to run it.
+On the file page of the tool, select the `helloworld.py` script file to be executed, then click the <img src="media/readme/QPYcom18.png"/> button to run it.
 
 <img src="media/readme/QPYcom14.jpg" alt="image-2021081301" style="zoom:150%;" />
 

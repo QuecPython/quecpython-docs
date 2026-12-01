@@ -164,11 +164,11 @@ USBNET.close()
 
 **2. When using the USB network adapter functionality on Unisoc 8910 modules, the computer cannot connect to the network after the first open in default ECM mode.**
 
-> The USBNET of Unisoc 8910 modules requires NAT support. NAT is not enabled by default at boot and needs to be enabled before the USBNET can be used normally. Please refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc.USBNET.md) section on the Wiki. For specific Unisoc 8910 modules, see  [The Correspondence Between Platforms and Modules](../../../background/hardware-platform.md#Unisoc-Platform).
+> The USBNET of Unisoc 8910 modules requires NAT support. NAT is not enabled by default at boot and needs to be enabled before the USBNET can be used normally. Please refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc/misc.USBNET.md) section on the Wiki. For specific Unisoc 8910 modules, see  [The Correspondence Between Platforms and Modules](../../../background/hardware-platform.md#Unisoc-Platform).
 
 **3. For Unisoc 8850 modules, the module opens normally after the USB network adapter is set to RNDIS, but returns -1 when reopened.**
 
-> NAT mode needs to be set. Please refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc.USBNET.md) section on the Wiki for specific usage. For specific Unisoc 8850 modules, see  [The Correspondence Between Platforms and Modules](../../../background/hardware-platform.md#Unisoc-Platform).
+> NAT mode needs to be set. Please refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc/misc.USBNET.md) section on the Wiki for specific usage. For specific Unisoc 8850 modules, see  [The Correspondence Between Platforms and Modules](../../../background/hardware-platform.md#Unisoc-Platform).
 
 **4. Why doesn't my phone's status bar have the `<···>` icon, but the network can still be used?**
 
@@ -178,3 +178,9 @@ USBNET.close()
 
 > a. The phone may not recognize the USB network card due to the module's MAC address. You can try using the MAC address setting interface to update the MAC address.  
 > b. Due to differences in phone manufacturers, the USB network card may not be recognized.
+
+## Contents
+
+- [Apply USB Network Adapter on Android](./usbnet-android-example.md)
+- [Apply USB Network Adapter on Linux](./usbnet-linux-example.md)
+- [Apply USB Network Adapter on Windows](./usbnet-windows-example.md)

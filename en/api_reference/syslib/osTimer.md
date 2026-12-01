@@ -28,7 +28,7 @@ osTimer()
 
 Creates an OS timer object.
 
-> Compared with [machine.Timer](../peripherals/machine.Timer.md#machine.Timer), there is no limit on the number of created timers.
+> Compared with [machine.Timer](../peripherals/machine/machine.Timer.md#machine.Timer), there is no limit on the number of created timers.
 
 ## Start Timer
 

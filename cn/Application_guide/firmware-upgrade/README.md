@@ -8,5 +8,9 @@
 
 本文将重点介绍固件烧录和 OTA 升级两种方式的原理和使用教程。
 
+## 目录
+
 - [固件烧录](./firmware-burning.md)
 - [固件 OTA 升级](./firmware-ota.md)
+- [固件 OTA 升级包制作指引](./firmware-ota-delta-package-making.md)
+- [固件 OTA 升级常见问题](./firmware-ota-issues.md)

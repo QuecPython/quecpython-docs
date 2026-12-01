@@ -76,7 +76,7 @@ QuecPython 系列模块支持情况如下:
 
 QuecPython 内部已适配三款触摸驱动，可以<font color='red'>**直接使用**</font>。
 
-以[铀开发板](TODO 链接)触摸屏（GT911）为例：
+以铀开发板触摸屏（GT911）为例：
 
 ```python
 from tp import gt9xx

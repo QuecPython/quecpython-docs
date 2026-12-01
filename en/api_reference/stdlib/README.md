@@ -12,7 +12,7 @@ You can view all the built-in libraries that can be imported by entering the fol
 help('modules')
 ```
 
-## List of QuecPython Standard Libraries
+## Contents
 
 - [uos - Basic System Services](./uos.md)
 - [gc - Reclaimg Memory Fragments](./gc.md)

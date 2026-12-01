@@ -186,3 +186,7 @@ if __name__ == "__main__":
 Download the experimental code to the module and run it. During the running process, you can cover the sensor with your hand or shine a flashlight on it to observe the changes in the illuminance value of the OPT3001 light sensor.
 
 ![media_photosensitive_sensor_5](../../../media/hardware/sensors/isensor_6.png)
+
+## Contents
+
+- [Hardware Introduction](./opt3001.md)

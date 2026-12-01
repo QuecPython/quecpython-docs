@@ -18,6 +18,8 @@ This intelligent locator solution is based on the EC200UEUAA QuecPython standard
 
 ------
 
+## Contents
+
 - [Development resources](./dev_resources.md)
 - [Quick start](./quick_start.md)
 - [Software design](./software_design.md)

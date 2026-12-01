@@ -261,7 +261,7 @@ Currently only EG912N, EG915N , EC200U, EG912U and EG915U series modules support
 
 The SPI NOR flash uses the SPI communication bus. It depends on hardware resource availability and user requirement to select the specific SPI pin.
 
-For a 4-wire SPI NOR flash setup, please refer to the details of the SPI pin correspondence in [SPI – Serial Peripheral Interface Bus Protocol](../../api_reference/peripherals/machine.SPI.md#Constructor). Since other peripherals like an LCD may also need to use SPI to communicate, it is essential for users to allocate hardware resources in advance and ensure that each device uses a different SPI channel to avoid conflicts with the NOR flash.
+For a 4-wire SPI NOR flash setup, please refer to the details of the SPI pin correspondence in [SPI – Serial Peripheral Interface Bus Protocol](../../api_reference/peripherals/machine/machine.SPI.md#Constructor). Since other peripherals like an LCD may also need to use SPI to communicate, it is essential for users to allocate hardware resources in advance and ensure that each device uses a different SPI channel to avoid conflicts with the NOR flash.
 
 Currently only the EC200U and EG915U series modules support the 6-wire SPI NOR flash scheme. The pin usage is as follows:
 
@@ -327,7 +327,7 @@ The SPI interface uses a generic SPI bus to communicate with the SD card, includ
 
 ##### Hardware Connection
 
-Refer to the hardware design manual for the SD card interface-related chapters for the hardware pin connections of the SDIO interface. Refer to [SPI – Serial Peripheral Interface Bus Protocol](../../api_reference/peripherals/machine.SPI.md#Constructor) for hardware pin connections of the SPI interface in the detail introduction of SPI pin correspondence .
+Refer to the hardware design manual for the SD card interface-related chapters for the hardware pin connections of the SDIO interface. Refer to [SPI – Serial Peripheral Interface Bus Protocol](../../api_reference/peripherals/machine/machine.SPI.md#Constructor) for hardware pin connections of the SPI interface in the detail introduction of SPI pin correspondence .
 
 ##### File System Type
 

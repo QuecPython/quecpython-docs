@@ -16,7 +16,7 @@ QuecPython 设备时间功能应用如下图所示：
 
 RTC 可以提供独立于操作系统的时间计时服务，即使设备关机（不断电）也能保持时间的准确性。
 
-在 QuecPython 中内置 RTC 实时时钟，可以使用 `machine` 模块访问 RTC 实时时钟。对于 RTC 的所有用法参见 [class RTC – 实时时钟](../../api_reference/peripherals/machine.RTC.md)章节，下面主要介绍常用操作与注意事项。
+在 QuecPython 中内置 RTC 实时时钟，可以使用 `machine` 模块访问 RTC 实时时钟。对于 RTC 的所有用法参见 [class RTC – 实时时钟](../../api_reference/peripherals/machine/machine.RTC.md)章节，下面主要介绍常用操作与注意事项。
 
 > QuecPython 支持多种型号模组，不同模组 RTC 时间精度有所差异，对于时间精度要求较高的，可以根据各芯片硬件手册进行选择。
 > QuecPython 模组 RTC 时间配置以及 ALARM 配置会擦写 FLASH，不宜频繁调用。
@@ -274,7 +274,7 @@ utime.sleep_us(1000*1000)
 
 ### 系统定时器(Timer)
 
-系统定时器用于定时或者周期性执行某任务，该定时器基于硬件定时器功能实现，一般最多可以创建4个定时器。QuecPython 设备对于系统定时器的所有用法参见 [class Timer - 硬件定时器](../../api_reference/peripherals/machine.Timer.md) 章节。
+系统定时器用于定时或者周期性执行某任务，该定时器基于硬件定时器功能实现，一般最多可以创建4个定时器。QuecPython 设备对于系统定时器的所有用法参见 [class Timer - 硬件定时器](../../api_reference/peripherals/machine/machine.Timer.md) 章节。
 
 ```python
 from machine import Timer

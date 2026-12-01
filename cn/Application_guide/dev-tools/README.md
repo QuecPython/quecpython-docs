@@ -4,11 +4,13 @@
 
 本系列是 QuecPython 工具教程类文档，主要包含以下内容：
 
+## 目录
+
 - [QPYcom 使用教程](./QPYcom/README.md)
-- [Thonny IDE 使用教程](./Thonny/README.md)
-- [DTU Tool 使用教程](./DTU-Tool/README.md)
-- [OpenClaw 技能配置和使用教程](./Openclaw/README.md)
-- [产测工具使用教程](./FactoryTool/README.md)
+- [Thonny IDE 使用教程](./Thonny.md)
+- [DTU Tool 使用教程](./DTU-Tool.md)
+- [OpenClaw 技能配置和使用教程](./Openclaw.md)
+- [产测工具使用教程](./FactoryTool.md)
 - [各平台Log工具使用教程](./LogTool/README.md)
-- [VSCode 插件使用教程](./VSCode-Plugin-quecpython/README.md)
-- [QMulti_DL 批量烧录工具使用教程](./QMulti-DL/README.md)
+- [VSCode 插件使用教程](./VSCode-Plugin-quecpython.md)
+- [QMulti_DL 批量烧录工具使用教程](./QMulti-DL.md)

@@ -18,15 +18,15 @@ GPIO output current capability: 4mA
 
 For specific pins that can be used as GPIO, please refer to the Section machine.Pin on the wiki.
 
-> Specific link: [GPIO pin description](../../api_reference/peripherals/machine.Pin.md)
+> Specific link: [GPIO pin description](../../api_reference/peripherals/machine/machine.Pin.md)
 
 ###  **Which pins can be used as external interrupts?**
 
 The external interrupt number will go along with the number of GPIO pins.  For details, please refer to machine.Pin and machine.Extlnt on the GPIO pin wiki.
 
-> Specific link: [GPIO pin description](../../api_reference/peripherals/machine.Pin.md);
+> Specific link: [GPIO pin description](../../api_reference/peripherals/machine/machine.Pin.md);
 >
-> [Extlnt-External Interrupt Description](../../api_reference/peripherals/machine.ExtInt.md)
+> [Extlnt-External Interrupt Description](../../api_reference/peripherals/machine/machine.ExtInt.md)
 
 ###  **Which pins can be used as wake-up interrupts?**
 
@@ -44,7 +44,7 @@ Script control stage: Once the script starts to set the GPIO, the level status o
 
 ### **How to query the quantity of BSP peripheral resources in module？**
 
-Check the Chapter [machine](../../../API_reference/en/peripherals/machine.md) in wiki under the official website documentation center, including pins. This chapter includes an introduction to peripheral resources like interrupt serial ports.
+Check the Chapter [machine](../../api_reference/peripherals/machine/README.md) in wiki under the official website documentation center, including pins. This chapter includes an introduction to peripheral resources like interrupt serial ports.
 
 ### **What is the maximum driving pixel supported by current LCD peripherals?**
 

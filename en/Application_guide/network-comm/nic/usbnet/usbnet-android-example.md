@@ -3,7 +3,7 @@
 This section takes QuecPython EC200UEU_AB EVB as an example to demonstrate how to use a USB network adapter on an Android phone.
 
 > The ECM mode can be directly loaded and used in Linux, Android, or IOS without a driver. 
-> In ECM mode,  the MAC address of some module models may not be recognized by the phone. In such cases, you can refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc.USBNET.md) section on the Wiki and update the available MAC address with MAC configuration interface .
+> In ECM mode,  the MAC address of some module models may not be recognized by the phone. In such cases, you can refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc/misc.USBNET.md) section on the Wiki and update the available MAC address with MAC configuration interface .
 
 1. Prepare the development environment  
 
@@ -17,7 +17,7 @@ This section takes QuecPython EC200UEU_AB EVB as an example to demonstrate how t
 
 3. Write a startup script for the USB network adapter
 
-   Please refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc.USBNET.md) section on the Wiki for specific USB network adapter interface.  
+   Please refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc/misc.USBNET.md) section on the Wiki for specific USB network adapter interface.  
    Create a new file named `main.py` and enter the following content:
 
    ```python
