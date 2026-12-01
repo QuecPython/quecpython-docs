@@ -4,7 +4,6 @@
 
 ## 目录
 
-- [豆包 RTC AI 聊天机器人](./AIChatBot-Volcengine-webRTC/README.md)
 - [基于websocket的小智 AI 聊天机器人](./xiaozhi_AI/README.md)
 - [基于MQTT+UDP的小智AI聊天机器人](./xiaozhi_AI_mqtt/README.md)
 - [AIbox](./AIbox/README.md)
