@@ -4,7 +4,6 @@ To facilitate your application development and accelerate your project implement
 
 ## Contents
 
-- [Doubao RTC AI chatbot](./AIChatBot-Volcengine-webRTC/README.md)
 - [Xiaozhi AI chatbot based on websocket](./xiaozhi_AI/README.md)
 - [XiaoZhi_AI_chatbot_mqtt](./xiaozhi_AI_mqtt/README.md)
 - [AIbox](./AIbox/README.md)

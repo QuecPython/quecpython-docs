@@ -83,8 +83,6 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
 <details>
     <summary>产品方案</summary>
 
-- [豆包 RTC AI 聊天机器人](solutions/AIChatBot-Volcengine-webRTC/README.md)
-
 - [基于websocket的小智 AI 聊天机器人](solutions/xiaozhi_AI/README.md)
 
 - [基于MQTT+UDP的小智 AI 聊天机器人](solutions/xiaozhi_AI_mqtt/README.md)
