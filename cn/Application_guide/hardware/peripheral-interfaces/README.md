@@ -4,7 +4,9 @@
 
 本系列包括：
 
-- [GPIO](./GPIO.md)
+## 目录
+
+- [GPIO](./GPIO/README.md)
 - [UART](./UART.md)
 - [SPI](./SPI.md)
 - [IIC](./IIC.md)

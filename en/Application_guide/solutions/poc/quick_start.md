@@ -47,7 +47,7 @@ Connect the hardware according to the following diagram:
 
 After completing the hardware connection work, long press the button labeled `PWK` on the development board until the network light flashes or a COM port containing the words `Quectel USB`appears in the port list of the computer device manager, indicating successful boot.
 
-![comport.png](./../../media/solutions/poc/comport.png) 
+![comport.png](../../media/solutions/poc/comport.png) 
 
 ### Download firmware
 

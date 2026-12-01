@@ -17,7 +17,7 @@ QuecPython Development Board is an embedded iot development platform launched by
 - Low power consumption: Supports hibernation mode, suitable for battery-powered scenarios.
 
 
-## Directory structure
+## Contents
 
 - [BG95 EVB Introduction](./bg95-evb.md)
 - [BG95/EG915U/EG912U Core EVB Introduction](./bg-eg-core-evb.md)

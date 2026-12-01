@@ -8,7 +8,7 @@ Please refer to [Getting Started](../../../../Getting_started/README.md) for set
 
 To use the external Ethernet feature, you need to prepare an external Ethernet NIC, cable, router, and DuPont wires.
 
-Connect the module to the Ethernet NIC with DuPont wires according to your actual needs (Refer to [ethernet - Ethernet Driver](../../../../api_reference/peripherals/ethernet.md) for specific interface configuration parameters), and then connect the Ethernet NIC to the router with a cable.
+Connect the module to the Ethernet NIC with DuPont wires according to your actual needs (Refer to [ethernet - Ethernet Driver](../../../../api_reference/peripherals/ethernet/README.md) for specific interface configuration parameters), and then connect the Ethernet NIC to the router with a cable.
 
 | Ethernet Chip Model | Ethernet Module Picture | Hardware Connection Picture | Chip Manual | Code Example |
 | ---- | ---- | ---- | ---- | ---- |
@@ -26,7 +26,7 @@ Connect the module to the Ethernet NIC with DuPont wires according to your actua
 
 Ethernet NIC is not enabled by default and needs to be manually enabled. The following is the process of initializing the Ethernet NIC and obtaining IP information through DHCP for external communication.
 
-The following example demonstrates the initialization process for the W5500 Ethernet NIC. For other Ethernet NICs, you can call the corresponding class in the [ethernet - Ethernet Driver](../../../../api_reference/peripherals/ethernet.md). Please refer to the specific model class for parameter configuration.
+The following example demonstrates the initialization process for the W5500 Ethernet NIC. For other Ethernet NICs, you can call the corresponding class in the [ethernet - Ethernet Driver](../../../../api_reference/peripherals/ethernet/README.md). Please refer to the specific model class for parameter configuration.
 
 ```python
 # First, import the ethernet package.

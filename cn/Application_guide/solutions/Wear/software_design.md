@@ -347,7 +347,7 @@ class UI(Abstract):
 
 创建一个手表方案，选择一个适合的布局摸板和背景设计。 该阶段将从空白布局开始设计，即选择空白摸板，设置分辨率为 240*280。
 
-![](../../media/solutions/wear/image-20231124113050485.png)
+![](../../media/solutions/Wear/image-20231124113050485.png)
 
 #### 界面绘制
 
@@ -355,7 +355,7 @@ class UI(Abstract):
 
 1. 顶部栏
 
-![](../../media/solutions/wear/image-20231124113553528.png)	
+![](../../media/solutions/Wear/image-20231124113553528.png)	
 
 - **组件：** obj， img， label。
 - **运营商和信号(盒子1)：** 是一个obj， 里面又一个img显示信号， label显示运营商， 布局中他是靠左对齐的， 兵器img和label之间有个4px的间隔。
@@ -502,7 +502,7 @@ main_top_cont_2_img_bat = lv_img(
 
 2. 时间栏
 
-![image-20231124131736253](../../media/solutions/wear/image-20231124131736253.png)	
+![image-20231124131736253](../../media/solutions/Wear/image-20231124131736253.png)	
 
 - **时间栏**
   - 大小是116px * 200px。

@@ -21,7 +21,7 @@ The temperature and humidity sensor uses high-precision sensing technology to mo
 
 This section demonstrates how to debug a temperature and humidity sensor based on the LTE OPEN-EVB_V1.1, EC600U TE-A module and HDC1080 sensor.
 
-See [HDC1080 Sensor Hardware Connection](./hdc1080.md) for details.
+See [HDC1080 Sensor Hardware Connection](./HDC1080.md) for details.
 
 ## Software Design
 
@@ -179,3 +179,7 @@ if __name__ == "__main__":
 Download the experimental code to the module and run it. You can use objects with different temperatures and humidity to contact the sensor and observe the changes in the measured values. The printed results are shown in the following figure.
 
 ![image-20230629150837260](../../../media/hardware/sensors/htsensor_5.jpg)
+
+## Contents
+
+- [HDC1080](./HDC1080.md)

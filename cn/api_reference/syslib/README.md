@@ -4,7 +4,7 @@
 
 本文描述了 QuecPython 系统功能库中的模块。
 
-## QuecPython 系统功能库列表
+## 目录
 
 - [modem - 设备相关](./modem.md)
 - [example - 执行Python脚本](./example.md)
@@ -18,4 +18,4 @@
 - [app_fota - 用户文件升级相关功能](./app_fota.md)
 - [ql_fs - 高级文件操作](./ql_fs.md)
 - [securedata - 安全数据区相关功能](./securedata.md)
-- [pm - 低功耗相关功能](./pm.md)
+- [pm - 低功耗相关功能](./pm/README.md)

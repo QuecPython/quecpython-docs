@@ -4,8 +4,8 @@
 
 本文描述了 QuecPython 外设接口库中的模块。
 
-## QuecPython 外设接口库列表
+## 目录
 
-- [machine - 硬件相关功能](./machine.md)
-- [misc - 其他](./misc.md)
-- [ethernet - 以太网相关功能](./ethernet.md)
+- [machine - 硬件相关功能](./machine/README.md)
+- [misc - 其他](./misc/README.md)
+- [ethernet - 以太网相关功能](./ethernet/README.md)

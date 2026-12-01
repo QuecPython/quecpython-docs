@@ -36,7 +36,7 @@ The EC800X_pico series development board is a low-cost yet flexible development 
 
 The main interface layout of the development board is shown in the figure below.
 
-![](./media/ec800x-pico-evb/pin.png)
+![](../../cn/dev_board_guide/media/ec800x-pico-evb/pin.png)
 
 | Pin No. | Pin Definition |        Description        |                        DC Characteristics                        |
 | :-----: | :------------: | :-----------------------: | :--------------------------------------------------------------: |

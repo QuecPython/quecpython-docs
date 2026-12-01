@@ -286,7 +286,7 @@ d）烧录完成，重启设备运行已烧录的固件。
 
 采用的是SPI通信总线，具体选用哪一路SPI引脚需要根据硬件资源支持和用户使用情况决定。
 
-针对4线SPI NOR flash方案，引脚细节可以参考[class SPI – SPI通信](../../api_reference/peripherals/machine.SPI.md)中关于SPI引脚对应关系的介绍。由于可能会有其他外设如LCD也需要使用SPI通信，这时需要用户提前分配好硬件资源，各自使用不同的SPI通道，避免和NOR flash冲突的情况。
+针对4线SPI NOR flash方案，引脚细节可以参考[class SPI – SPI通信](../../api_reference/peripherals/machine/machine.SPI.md)中关于SPI引脚对应关系的介绍。由于可能会有其他外设如LCD也需要使用SPI通信，这时需要用户提前分配好硬件资源，各自使用不同的SPI通道，避免和NOR flash冲突的情况。
 
 针对6线SPI NOR flash方案，当前仅ECx00U & EGx00U & ECx00G系列支持，引脚使用情况，需要参考如下表格：
 
@@ -352,7 +352,7 @@ SPI接口方式，使用通用的SPI总线与SD卡进行通信，包括初始化
 
 ##### 硬件连接
 
-SDIO接口的硬件引脚使用参考硬件设计手册SD卡接口相关章节。SPI接口的硬件引脚使用参考[class SPI – SPI通信](../../api_reference/peripherals/machine.SPI.md)中关于SPI引脚对应关系的介绍。
+SDIO接口的硬件引脚使用参考硬件设计手册SD卡接口相关章节。SPI接口的硬件引脚使用参考[class SPI – SPI通信](../../api_reference/peripherals/machine/machine.SPI.md)中关于SPI引脚对应关系的介绍。
 
 ##### 文件系统类型
 

@@ -249,7 +249,7 @@ CATStudio工具支持导出pacp文件，下面说明如何通过CATStudio工具�
 
 **步骤1：导出AP和CP Log**
 
-先按照前面[AP和CP日志抓取](./ASR.html#AP和CP日志抓取)章节的步骤，将Log文件导出备用。
+先按照前面[AP和CP日志抓取](ASR.md#AP和CP日志抓取)章节的步骤，将Log文件导出备用。
 
 **步骤2：选择功能类型**
 

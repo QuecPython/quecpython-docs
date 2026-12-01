@@ -10,6 +10,8 @@ This solution is based on the EC200U-EU QuecPython standard development board an
 
 ------
 
+## Contents
+
 - [Development resource](./dev_resources.md)
 - [Quick start](quick_start.md)
 - [Software design](./software_design.md)

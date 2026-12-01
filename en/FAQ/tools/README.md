@@ -4,7 +4,9 @@ This section mainly introduces some issues and solutions in getting started, bui
 
 See following chain for specific. 
 
+## Contents
+
 *   [FAQ on EVB](./evb.md)
-*   [FAQ on QPYcom](./qpycom.md)
+*   [FAQ on QPYcom](./QPYcom.md)
 *   [FAQ on QFlash](./qflash.md)
 *   [FAQ on Modules underlying log](./logFile.md)

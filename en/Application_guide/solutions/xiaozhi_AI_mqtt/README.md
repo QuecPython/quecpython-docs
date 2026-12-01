@@ -11,6 +11,8 @@ The Xiaozhi AI chatbot solution has the following features:
 
 ------
 
+## Contents
+
 - [Summary of Development Resources](./dev_resources.md)
 - [Quick Start](./quick_start.md)
 - [Software Design Explanation](./software_design.md)

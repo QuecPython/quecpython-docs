@@ -4,6 +4,8 @@
 
 本系列文档将从以下几个方便对 QPYcom 工具的使用做介绍：
 
+## 目录
+
 - [QPYcom 图形化界面介绍](./qpycom-gui.md)
 - [QPYcom 固件&脚本下载](./qpycom-dw.md)
 - [QPYcom REPL 命令交互](./qpycom-repl.md)

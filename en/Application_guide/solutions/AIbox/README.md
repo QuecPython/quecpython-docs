@@ -17,6 +17,8 @@ The AIbox chatbot solution has the following features:
 
 ---
 
+## Contents
+
 - [Development resources](./dev_resources.md)
 - [Quick start](./quick_start.md)
 - [Software design](./software_design.md)

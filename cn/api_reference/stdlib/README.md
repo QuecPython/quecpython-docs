@@ -12,7 +12,7 @@
 help('modules')
 ```
 
-## QuecPython 标准库列表
+## 目录
 
 - [uos - 基本系统服务](./uos.md)
 - [gc - 内存相关功能](./gc.md)

@@ -4,8 +4,8 @@
 
 本文描述了 QuecPython 多媒体库中的模块。
 
-## QuecPython 多媒体库列表
+## 目录
 
-- [camera - 摄像头](./camera.md)
-- [audio - 音频播放](./audio.md)
+- [camera - 摄像头](./camera/README.md)
+- [audio - 音频播放](./audio/README.md)
 - [qrcode - 二维码显示](./qrcode.md)

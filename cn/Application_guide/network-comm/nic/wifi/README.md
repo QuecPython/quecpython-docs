@@ -453,3 +453,8 @@ nic.status([param])
 **3. 支持哪些 Wi-Fi 芯片？**
 
 当前通过串口外挂 Wi-Fi 芯片支持 ESP8266/ESP8285/FC41D，SDIO 外挂 Wi-Fi 芯片支持 ASR5803，内置 Wi-Fi 芯片支持 FCM360W。
+
+## 目录
+
+- [AP 模式](./wifi-ap-example.md)
+- [Station 模式](./wifi-station-example.md)

@@ -320,7 +320,7 @@ The following text takes the application of wearable solutions as an example to 
 
 Create a watch plan and choose a suitable layout template and background design. This stage will start with a blank layout design, selecting a blank template and setting the resolution to 240 * 280.
 
-![](../../media/solutions/wear/image-20231124113050485.png)
+![](../../media/solutions/Wear/image-20231124113050485.png)
 
 #### Screen drawing
 
@@ -328,7 +328,7 @@ This section mainly draws the dial homepage, explains the page layout, and how t
 
 1. top bar
 
-![](../../media/solutions/wear/image-20231124113553528.png)	
+![](../../media/solutions/Wear/image-20231124113553528.png)	
 
 - **component：** obj， img， label。
 - **Operator and Signal (Box 1):** is an obj with another img display signal inside, The label displays the operator, which is aligned to the left in the layout, with a 4px gap between the weapon img and the label.
@@ -417,7 +417,7 @@ main_top_cont_2_img_bat = lv_img(
 
 2. Time Section
 
-![image-20231124131736253](../../media/solutions/wear/image-20231124131736253.png)
+![image-20231124131736253](../../media/solutions/Wear/image-20231124131736253.png)
 
 - Time Section
   - Size 116px * 200px

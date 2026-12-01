@@ -90,7 +90,7 @@ Type-A 接口的 USB 电气属性如下：
 
 驱动程序（device driver）是一种可以使计算机和设备通信的特殊程序，操作系统只能通过这个接口，才能控制硬件设备的工作。
 
-详细安装请参考[快速入门文档](../../Getting_started/readme.md)
+详细安装请参考[快速入门文档](../../Getting_started/README.md)
 
 **目前QuecPython主要生成如下类型的串口和设备类型（以EC600M为例，其它平台类似）：**
 
@@ -185,7 +185,7 @@ REPL，全称 Read-Eval-Print Loop（读取-评估-打印循环），是一种�
 
 总的来说，USB模拟REPL的原理是通过USB接口，提供一种实时的交互式编程和调试环境，它的主要应用是在实时编程和测试、设备配置和管理，以及故障排查和调试等方面。
 
-> 在QuecPython系列部分模组中REPL口也可以通过[machine.UART](../../api_reference/peripherals/machine.UART.md#machine.UART)初始化UART3来实现普通串口功能。当我们使用UART3时，该REPL口为普通串口功能，关闭UART3时，该口自动恢复为REPL。
+> 在QuecPython系列部分模组中REPL口也可以通过[machine.UART](../../api_reference/peripherals/machine/machine.UART.md#machine.UART)初始化UART3来实现普通串口功能。当我们使用UART3时，该REPL口为普通串口功能，关闭UART3时，该口自动恢复为REPL。
 
 
 
@@ -221,7 +221,7 @@ Modem 是Modulator（调制器）与Demodulator（解调器）的简称，原本
 
 综上，蜂窝通信模组的USB模拟ECM和RNDIS接口，提供了一种高效的方式，实现设备间的网络通信和设备的远程管理。
 
-具体使用请参考 **[网络应用文档-USB网卡](../../api_reference/peripherals/misc.USBNET.md)**。
+具体使用请参考 **[网络应用文档-USB网卡](../../api_reference/peripherals/misc/misc.USBNET.md)**。
 
 
 
@@ -244,7 +244,7 @@ Modem 是Modulator（调制器）与Demodulator（解调器）的简称，原本
 
 ### 插拔检测
 
-USB拔插检测接口请参考[misc.USB](../../api_reference/peripherals/misc.USB.md)
+USB拔插检测接口请参考[misc.USB](../../api_reference/peripherals/misc/misc.USB.md)
 
 蜂窝通信模组作为一个USB设备（或称为USB从设备，USB Device），可以通过USB接口连接到主机（比如PC或嵌入式主控板）。在这种情况下，插拔检测通常由主机端进行，但模组自身也应能够识别这些连接和断开事件。
 

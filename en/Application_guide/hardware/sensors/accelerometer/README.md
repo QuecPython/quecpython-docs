@@ -407,7 +407,7 @@ class lis2dh12(object):
 >
 > - The parameter of `int_enable` needs to be determined according to the datasheet and specific application scenarios. For example, if you want to avoid frequent false triggering of the interrupt, the parameters `int_ths` and `duration` must be set greater, and the values depend on the test results.
 > - When the three-axis sensor is placed vertically with the z-axis upwards and there is no external force, the acceleration of the `x`, `y`, and `z` axes is basically (0,0,1), in units of `G`. This can be used to determine whether the sensor reading and acceleration calculation are normal.
-> - It is recommended to use [external interrupt](../../../../api_reference/peripherals/machine.ExtInt.md) to handle interrupts, rather than polling the interrupt register of the sensor. The latter method will prevent entering low-power mode.
+> - It is recommended to use [external interrupt](../../../../api_reference/peripherals/machine/machine.ExtInt.md) to handle interrupts, rather than polling the interrupt register of the sensor. The latter method will prevent entering low-power mode.
 
 The main program code is designed as follows:
 
@@ -439,3 +439,7 @@ if __name__ == "__main__":
 Download the experimental code to the module and run it. When you click the sensor, you can see the content in the figure below printed on the "REPL" interface. The tuples in parentheses are the accelerations of the three axes at the moment of triggering, in units of `G`.
 
 ![image-20230630145011109](../../../media/hardware/sensors/gsensor_4.png)
+
+## Contents
+
+- [LIS2DH12TR](./LIS2DH12TR.md)

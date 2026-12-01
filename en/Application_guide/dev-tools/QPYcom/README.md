@@ -4,6 +4,8 @@
 
 This series of documents will introduce the use of *QPYcom* from the following aspects:
 
+## Contents
+
 - [GUI](./qpycom-gui.md)
 - [Firmware&Script Download](./qpycom-dw.md)
 - [REPL](./qpycom-repl.md)

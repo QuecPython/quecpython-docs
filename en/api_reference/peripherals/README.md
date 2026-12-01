@@ -4,8 +4,8 @@
 
 This article describes the modules in the QuecPython peripheral interface library.
 
-## List of QuecPython peripheral interface libraries
+## Contents
 
-- [machine - Hardware related functions](./machine.md)
-- [misc - other](./misc.md)
-- [ethernet - Ethernet related functions](./ethernet.md)
+- [machine - Hardware related functions](./machine/README.md)
+- [misc - other](./misc/README.md)
+- [ethernet - Ethernet related functions](./ethernet/README.md)

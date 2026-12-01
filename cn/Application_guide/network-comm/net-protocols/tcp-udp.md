@@ -725,7 +725,7 @@ eth.set_up()
 print('Ethernet nic enabled.')
 ```
 
-> - [点此查看](../../../api_reference/peripherals/ethernet.md)以太网相关的接口用法。
+> - [点此查看](../../../api_reference/peripherals/ethernet/README.md)以太网相关的接口用法。
 > - 关于以太网卡更多的编程应用指导，请查看相关文档。
 
 

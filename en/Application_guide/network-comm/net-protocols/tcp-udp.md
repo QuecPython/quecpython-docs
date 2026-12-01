@@ -768,7 +768,7 @@ eth.set_up()
 print('Ethernet nic enabled.')
 ```
 
-> - [Click here](../../../api_reference/peripherals/ethernet.md) to view the usage of Ethernet-related interfaces.
+> - [Click here](../../../api_reference/peripherals/ethernet/README.md) to view the usage of Ethernet-related interfaces.
 > - For more NIC programming application notes, please refer to the relevant documentation.
 
 

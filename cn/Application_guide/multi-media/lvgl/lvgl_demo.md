@@ -38,7 +38,7 @@
 
 ### LCD初始化
 
-LCD的初始化部分参见wiki：[machine LCD](../../../api_reference/peripherals/machine.LCD.md)
+LCD的初始化部分参见wiki：[machine LCD](../../../api_reference/peripherals/machine/machine.LCD.md)
 
 本示例使用的是分辨率240*320的ST7789屏。以下为LCD初始化部分代码：
 

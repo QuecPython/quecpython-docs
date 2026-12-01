@@ -15,7 +15,6 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 
 - [Hardware Platform Support](background/hardware-platform.md)
 
-- [Project Development Process](background/project-dev.md)
 
   </details>
 
@@ -54,8 +53,8 @@ QuecPython Application Guide is a guide on how to use the commonly used function
     <summary>Hardware Function</summary>
 
 - [Peripheral Interface](hardware/peripheral-interfaces/README.md)
-- [USB Interface](hardware/USB-interfaces.md)
-- [Display Device](hardware/display.md)
+- [USB Application Guide](hardware/USB-interfaces.md)
+- [Display Device](hardware/display/README.md)
 - [Sensor](hardware/sensors/README.md)
 - [Audio Driver](hardware/audio-driver.md)
   </details>
@@ -66,7 +65,7 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 - [Network Interface Card](network-comm/nic/README.md)
 - [Network Protocol](network-comm/net-protocols/README.md)
 - [SIM Card](network-comm/sim/README.md)
-- [eSIM](network-comm/esim/README.md)
+- [eSIM](network-comm/esim.md)
 - [Voice Call](network-comm/phone.md)
 - [SMS](network-comm/sms.md)
   </details>
@@ -83,13 +82,16 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 <details>
     <summary>Development Tool</summary>
 
+## Contents
+
 - [QPYcom User Guide](dev-tools/QPYcom/README.md)
-- [Thonny IDE User Guide](dev-tools/Thonny/README.md)
-- [DTU Tool User Guide](dev-tools/DTU-Tool/README.md)
-- [Factory Tool User Guide](dev-tools/FactoryTool/README.md)
+- [Thonny IDE User Guide](dev-tools/Thonny.md)
+- [DTU Tool User Guide](dev-tools/DTU-Tool.md)
+- [Factory Tool User Guide](dev-tools/FactoryTool.md)
 - [Log Tool User Guide](dev-tools/LogTool/README.md)
-- [OpenClaw Skill Configuration and Usage Tutorial](./dev-tools/Openclaw/README.md)
-- [VSCode Plugin User Guide](dev-tools/VSCode-Plugin-quecpython/README.md)
+- [OpenClaw Skill Configuration and Usage Tutorial](dev-tools/Openclaw.md)
+- [VSCode Plugin User Guide](dev-tools/VSCode-Plugin-quecpython.md)
+- [Multimedia](./multi-media/README.md)
   </details>
 
 <details>
@@ -105,7 +107,7 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 
 - [Smart Agriculture Central Control Panel](solutions/Agriculture-Control-Panel/README.md)
 
-- [Wearable Solution](solutions/Wear/readme.md)
+- [Wearable Solution](solutions/Wear/README.md)
 
 - [Electricity Meter](solutions/electricity-meter/README.md)
 
@@ -119,7 +121,7 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 
 - [Coze Platform Websocket Quecpython Access](solutions/CozeWebsocket/README.md)
 
-- [QuecDuion Development Kit](solutions/QuecDuion/README.md)
+- [QuecDuion Development Kit](solutions/QuecDuion.md)
 
   </details>
 

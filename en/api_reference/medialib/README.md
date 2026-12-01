@@ -4,8 +4,8 @@
 
 This article describes the modules in the QuecPython multimedia library.
 
-## List of QuecPython multimedia libraries
+## Contents
 
-- [camera - camera](./camera.md)
-- [audio - audio playback](./audio.md)
+- [camera - camera](./camera/README.md)
+- [audio - audio playback](./audio/README.md)
 - [qrcode - Two-dimensional code display](./qrcode.md)

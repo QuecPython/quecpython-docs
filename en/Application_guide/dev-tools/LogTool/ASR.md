@@ -211,7 +211,7 @@ Pcap files are commonly used for storing network data and are typically used wit
 
 **Step 1: Export AP and CP Logs**
 
-Follow the steps in the [Capture AP and CP Logs](./ASR.html#Capture AP and CP Logs) section to export log files for later use.
+Follow the steps in the [Capture AP and CP Logs](ASR.md#Capture AP and CP Logs) section to export log files for later use.
 
 **Step 2: Select Configuration File**
 

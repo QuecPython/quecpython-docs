@@ -64,7 +64,7 @@ SPI 接口硬件连接图如下所示：
 **硬件结构**
 
 RMII 接口的硬件连接图如下所示:  
-![](../../../media/network-comm/nic/network_eth_RMII.png)
+![](../../../media/network-comm/nic/network_eth_rmii.png)
 
 |  引脚   | 说明 |
 | ---- | ------- |
@@ -120,7 +120,7 @@ QuecPython 下以太网卡配置不同的工作方式，具有不同的工作流
 
 ### 各平台接口支持情况
 
-下表是各平台型号对于 SPI 接口以太网及 RMII 接口 PHY 适配支持情况。不同平台对于支持以太网卡型号目前不一致，请参考[ethernet - 以太网相关功能](../../../../api_reference/peripherals/ethernet.md)，进行以太网卡选型。
+下表是各平台型号对于 SPI 接口以太网及 RMII 接口 PHY 适配支持情况。不同平台对于支持以太网卡型号目前不一致，请参考[ethernet - 以太网相关功能](../../../../api_reference/peripherals/ethernet/README.md)，进行以太网卡选型。
 
 |  型号\接口类型   | SPI-ETHERNET | RMII-PHY |
 | :-: | :-: | :-: |
@@ -144,7 +144,7 @@ QuecPython 对于外挂 RMII 接口 PHY 设备或者外挂 SPI 接口太网卡�
 
 ### 选择以太网卡
 
-以太网均被包含在 ethernet 模块中，不同类型网卡加载有所区别，各模块加载参数也有所差异，请参考[ethernet - 以太网相关功能](../../../../api_reference/peripherals/ethernet.md) 查看各网卡初始化传参含义。各以太网卡加载方式如下所示：
+以太网均被包含在 ethernet 模块中，不同类型网卡加载有所区别，各模块加载参数也有所差异，请参考[ethernet - 以太网相关功能](../../../../api_reference/peripherals/ethernet/README.md) 查看各网卡初始化传参含义。各以太网卡加载方式如下所示：
 
 **加载 W5500**
 为了方便W5500适配，对于W5500接口设置较多自定义参数，方便灵活对接。
@@ -177,10 +177,10 @@ nic = ethernet.YT8512H(mac, ip='', subnet='', gateway='')
 | `ip` | 以太网卡的 `ip` 地址，若值为空字符串''，表示使用默认值`192.168.1.100`。 | 均适配该参数 | 用于初始化配置网卡 ip 相关信息 |
 | `subnet` | 以太网卡的子网掩码地址，若值为空字符串''，表示使用默认值`255.255.255.0`。 | 均适配该参数 | 用于初始化配置网卡 ip 相关信息 |
 | `gateway` | 以太网卡的网关地址，若值为空字符串''，表示将 `ip` 地址的最后一位替换成`1`作为网关。 | 均适配该参数 | 用于初始化配置网卡 ip 相关信息 |
-| `spi_port` | [SPI端口](../../../../api_reference/peripherals/machine.SPI.md)，默认值为`-1`，表示使用上次配置的值，程序中默认配置为 `SPI1` 端口。 | W5500/DM9051/CH395均适配 |  SPI-ETHERNET 外挂设备均适配 SPI 可选接口。RMII 接口使用接口是固定的，无需适配。 |
-| `spi_cs_pin` | SPI 片选[GPIO管脚](../../../../api_reference/peripherals/machine.Pin.md)，默认值为`-1`，表示使用上次配置的值，程序中默认配置参考 API参考手册内具体型号。 | W5500/DM9051/CH395已适配 | SPI-ETHERNET 外挂设备均适配 SPI CS 可选PIN脚。RMII 使用接口是固定的，无需适配。 |
-| `extint_pin` | 外部中断[GPIO管脚](../../../../api_reference/peripherals/machine.Pin.md)，默认值为`-1`，表示上次配置的值，程序中默认配置参考 API参考手册内具体型号。 | W5500/CH395已适配 | DM9051尚未适配中断方式数据处理。<br/> YT8512/SZ18201/JL1101 RMII 接口内部固定中断脚，不可更改。|
-| `reset_pin` | 重置[GPIO管脚](../../../../api_reference/peripherals/machine.Pin.md)，默认值为`-1`, 表示上次配置的值，程序中默认配置参考 API参考手册内具体型号。 | W5500/CH395 已适配 | DM9051 尚未适配。<br/> YT8512/SZ18201/JL1101 RMII 接口内部固定 RST 脚，不可更改。 |
+| `spi_port` | [SPI端口](../../../../api_reference/peripherals/machine/machine.SPI.md)，默认值为`-1`，表示使用上次配置的值，程序中默认配置为 `SPI1` 端口。 | W5500/DM9051/CH395均适配 |  SPI-ETHERNET 外挂设备均适配 SPI 可选接口。RMII 接口使用接口是固定的，无需适配。 |
+| `spi_cs_pin` | SPI 片选[GPIO管脚](../../../../api_reference/peripherals/machine/machine.Pin.md)，默认值为`-1`，表示使用上次配置的值，程序中默认配置参考 API参考手册内具体型号。 | W5500/DM9051/CH395已适配 | SPI-ETHERNET 外挂设备均适配 SPI CS 可选PIN脚。RMII 使用接口是固定的，无需适配。 |
+| `extint_pin` | 外部中断[GPIO管脚](../../../../api_reference/peripherals/machine/machine.Pin.md)，默认值为`-1`，表示上次配置的值，程序中默认配置参考 API参考手册内具体型号。 | W5500/CH395已适配 | DM9051尚未适配中断方式数据处理。<br/> YT8512/SZ18201/JL1101 RMII 接口内部固定中断脚，不可更改。|
+| `reset_pin` | 重置[GPIO管脚](../../../../api_reference/peripherals/machine/machine.Pin.md)，默认值为`-1`, 表示上次配置的值，程序中默认配置参考 API参考手册内具体型号。 | W5500/CH395 已适配 | DM9051 尚未适配。<br/> YT8512/SZ18201/JL1101 RMII 接口内部固定 RST 脚，不可更改。 |
 | `work_mode` | 以太网工作模式配置，默认为终端模式，`0`/`1` 分别表示终端模式/网关模式。终端模式表示该模块作为终端设备连接供网设备上网。网关模式表示该模块作为网关，为外部设备提供网络访问，通过`4G`上网。 | W5500/DM9051/CH395 均适配 | YT8512/SZ18201/JL1101 尚未适配，不限制工作默认配置，自行调用接口确认工作模式。 |
 
 ### 获取动态 IP 地址
@@ -284,3 +284,8 @@ nic.set_default_NIC(ip)
 **5. 以太网芯片支持的传输速率是多少？**
 
 > 目前均支持10 Mbps和100 Mbps 。
+
+## 目录
+
+- [模组通过 4G 转以太网为外部设备提供网络](./ethernet-lan-example.md)
+- [模组通过以太网卡访问网络](./ethernet-wan-example.md)

@@ -72,7 +72,7 @@ print("hello world")
 
 <img src="media/readme/QPYcom11.png" alt="image-2021081301" style="zoom:150%;" />
 
-添加成功后会显示准备好进行传输的`helloword.py`文件，点击右下角<img src="media\readme\QPYcom17.png"/>会出现“下载脚本“与”下载固件”，选择**下载脚本**进行传输
+添加成功后会显示准备好进行传输的`helloword.py`文件，点击右下角<img src="media/readme/QPYcom17.png"/>会出现“下载脚本“与”下载固件”，选择**下载脚本**进行传输
 
 <img src="media/readme/QPYcom12.jpg" alt="image-2021081301" style="zoom:150%;" />
 
@@ -93,7 +93,7 @@ example.exec("/usr/hello world.py") # filePath为要执行的脚本文件路径
 
 **方法二**：通过GUI工具执行脚本
 
-在工具的文件页面选择要执行的`helloworld.py`脚本文件然后点击<img src="media\readme\QPYcom18.png"/>按钮运行
+在工具的文件页面选择要执行的`helloworld.py`脚本文件然后点击<img src="media/readme/QPYcom18.png"/>按钮运行
 
 <img src="media/readme/QPYcom14.png" alt="image-2021081301" style="zoom:150%;" />
 

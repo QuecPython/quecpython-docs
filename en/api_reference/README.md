@@ -28,7 +28,7 @@ QuecPython integrates various commonly used components for embedded IoT projects
 
 ![](./media/README/QuecPython_Architecture.png)
 
-## QuecPython API Reference Manual
+## Contents
 
 - [Python Standard Library](./stdlib/README.md)
 - [Cellular Communication](./iotlib/README.md)
@@ -38,6 +38,9 @@ QuecPython integrates various commonly used components for embedded IoT projects
 - [Wi-Fi](./wifilib/README.md)
 - [Bluetooth](./btlib/README.md)
 - [Network Applications](./networklib/README.md)
+- [AI Chatbot](./ailib/README.md)
 - [Positioning Applications](./gnsslib/README.md)
+- [QuecPython IoT Connection](./cloudlib/README.md)
+- [Industry Applications](./industry/README.md)
 - [Open Source Components](./componentlib/README.md)
-- [Error Code List](./errcode/README.md)
+- [Error Code List](./errcode.md)

@@ -12,6 +12,8 @@ Meter solution based on QuecPython_EG91X C1-P02 EVB, Has the following character
 
 ------
 
+## Contents
+
 - [Development resources](./dev_resources.md)
 - [Quick start](./quick_start.md)
 - [Software design](./software_design.md)

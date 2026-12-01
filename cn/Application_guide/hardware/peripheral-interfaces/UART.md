@@ -230,7 +230,7 @@ DMA传输本身并不会中断程序，但它会占用系统资源：比如IO或
 
 ## 支持情况
 
-QuecPython各模组支持情况见[machine.UART](../../../api_reference/peripherals/machine.UART.md#machine.UART)
+QuecPython各模组支持情况见[machine.UART](../../../api_reference/peripherals/machine/machine.UART.md#machine.UART)
 
 ## 数据流
 
@@ -270,7 +270,7 @@ RX通信：接收数据满64字节或超时->触发中断->触发回调函数发
 4. [中断](#中断)
 5. [RS485控制](#RS485控制)
 
-详细API介绍请参考[machine.UART](../../../api_reference/peripherals/machine.UART.md)
+详细API介绍请参考[machine.UART](../../../api_reference/peripherals/machine/machine.UART.md)
 
 ### 创建对象
 
@@ -280,7 +280,7 @@ UART通信参数在这一步骤中配置。包括波特率、数据位、奇偶�
 class machine.UART(UART.UARTn, baudrate, databits, parity, stopbits, flowctl)
 ```
 
-参数介绍以及引脚对应关系请参考[machine.UART](../../../api_reference/peripherals/machine.UART.md#machine.UART)
+参数介绍以及引脚对应关系请参考[machine.UART](../../../api_reference/peripherals/machine/machine.UART.md#machine.UART)
 
 创建对象时，需注意以下几点：
 
@@ -303,7 +303,7 @@ msg = "This is a test string"
 uart.write(msg)
 ```
 
-API介绍请参考[machine.UART.write](../../../api_reference/peripherals/machine.UART.md#uart.write)
+API介绍请参考[machine.UART.write](../../../api_reference/peripherals/machine/machine.UART.md#uart.write)
 
 ### 接收数据
 
@@ -322,7 +322,7 @@ msg = uart.read(msg_len)
 
  **3. 数据格式：** 接收的数据格式必须符合发送端的设置。这包括数据的编码方式（例如ASCII、UTF-8、二进制等）、数据位的数量、起始位、停止位和奇偶校验位等。 
 
-API介绍请参考[machine.UART.read](../../../api_reference/peripherals/machine.UART.md#uart.read)
+API介绍请参考[machine.UART.read](../../../api_reference/peripherals/machine/machine.UART.md#uart.read)
 
 ### 中断
 
@@ -339,7 +339,7 @@ def uart_call(para):
 uart1.set_callback(uart_call)
 ```
 
-API介绍请参考[machine.UART.setCallback](../../../api_reference/peripherals/machine.UART.md#uart.set_callback)
+API介绍请参考[machine.UART.setCallback](../../../api_reference/peripherals/machine/machine.UART.md#uart.set_callback)
 
 > 未避免中断长时间执行，请在回调函数中以发送信号量等方式，告知其它线程读取串口数据
 
@@ -347,7 +347,7 @@ API介绍请参考[machine.UART.setCallback](../../../api_reference/peripherals/
 
  控制485通信方向，串口发送数据之前和之后进行拉高拉低指定GPIO，用来指示485通信的方向。 
 
-API介绍请参考[machine.UART.control_485](../../../api_reference/peripherals/machine.UART.md#uart.control_485)
+API介绍请参考[machine.UART.control_485](../../../api_reference/peripherals/machine/machine.UART.md#uart.control_485)
 
 ## 应用示例
 
@@ -365,7 +365,7 @@ API介绍请参考[machine.UART.control_485](../../../api_reference/peripherals/
 
 QuecPython提供了简化的方法来在通信模组上使用 Python 进行 UART 通信。对于实时应用或需要高效处理 UART 信息的场景，使用回调函数（基于中断）进行 UART 读取是一种非常有效的方法。 
 
- 实验前需了解UART QuecPython接口，请参考[machine.UART](../../../api_reference/peripherals/machine.UART.md)
+ 实验前需了解UART QuecPython接口，请参考[machine.UART](../../../api_reference/peripherals/machine/machine.UART.md)
 
 实验步骤：
 
@@ -575,7 +575,7 @@ RS-485 可以在半双工模式下工作，这意味着它可以在同一时间�
 
 在发送数据之前，GPIO 被设置为 "高"，然后发送数据。数据发送完毕后，GPIO 被设置为 "低"，从而切换到接收模式。 
 
-QuecPython支持在UART中加入GPIO控制方向的传输。[uart.control_485](../../../api_reference/peripherals/machine.UART.md#uart.control_485) 可以控制485通信方向，串口发送数据之前和之后进行拉高拉低指定GPIO，用来指示485通信的方向。 
+QuecPython支持在UART中加入GPIO控制方向的传输。[uart.control_485](../../../api_reference/peripherals/machine/machine.UART.md#uart.control_485) 可以控制485通信方向，串口发送数据之前和之后进行拉高拉低指定GPIO，用来指示485通信的方向。 
 
 当方向设置为1时表示： 串口发送数据之前由低拉高、发送数据之后再由高拉低 
 

@@ -24,3 +24,10 @@ The Hua series DTU products are equipped with the Mobile EC800G-CN module, which
 
 - [Software design](./software_design.md)
 
+## Contents
+
+- [Development Resources Summary](./dev_resources.md)
+- [Device development based on MQTT protocol](./mqtt_demo.md)
+- [Quick start](./quick_start.md)
+- [Software design explanation](./software_design.md)
+- [Device development based on TCP protocol](./tcp_demo.md)

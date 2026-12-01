@@ -16,6 +16,8 @@ The smart agriculture control panel solution is based on the U-235 standard deve
 
 
 
+## Contents
+
 - [Development resources](./dev_resources.md)
 - [Quick start](./quick_start.md)
 - [Software design](./software_design.md)

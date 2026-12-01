@@ -4,11 +4,13 @@ To facilitate software development with QuecPython, QuecPython team provides sev
 
 This series of documents will introduce the use of QuecPython tools, including the following chapters:
 
+## Contents
+
 - [QPYcom User Guide](./QPYcom/README.md)
-- [Thonny IDE User Guide](./Thonny/README.md)
-- [DTU Tool User Guide](./DTU-Tool/README.md)
-- [Factory Tool User Guide](./FactoryTool/README.md)
-- [OpenClaw Skill Configuration and Usage Tutorial](./Openclaw/README.md)
+- [Thonny IDE User Guide](./Thonny.md)
+- [DTU Tool User Guide](./DTU-Tool.md)
+- [Factory Tool User Guide](./FactoryTool.md)
+- [OpenClaw Skill Configuration and Usage Tutorial](./Openclaw.md)
 - [Log Tool User Guide](./LogTool/README.md)
-- [VSCode Plugin User Guide](./VSCode-Plugin-quecpython/README.md)
-- [QMulti-DL User Guide](./QMulti-DL/README.md)
+- [VSCode Plugin User Guide](./VSCode-Plugin-quecpython.md)
+- [QMulti-DL User Guide](./QMulti-DL.md)

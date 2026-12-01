@@ -244,7 +244,7 @@ Application：
 
 ## Supported situation 
 
-For support of individual QuecPython module, see  [machine.UART](../../../api_reference/peripherals/machine.UART.md#machine.UART).
+For support of individual QuecPython module, see  [machine.UART](../../../api_reference/peripherals/machine/machine.UART.md#machine.UART).
 
 ## Data flow 
 
@@ -284,7 +284,7 @@ In this chapter, it will illustrate how to communicate between QuecPython Series
 4. [Interrupt](UART.md#Interrupt)
 5. [RS485 control](UART.md#RS485-control)
 
-For specific API, see [machine.UART](../../../api_reference/peripherals/machine.UART.md).
+For specific API, see [machine.UART](../../../api_reference/peripherals/machine/machine.UART.md).
 
 ### Create object 
 
@@ -294,7 +294,7 @@ The UART communication parameters will be configured in this step, including bau
 class machine.UART(UART.UARTn, baudrate, databits, parity, stopbits, flowctl
 ```
 
-About parameters introduction and pin mapping, see [machine.UART](../../../api_reference/peripherals/machine.UART.md#machine.UART).
+About parameters introduction and pin mapping, see [machine.UART](../../../api_reference/peripherals/machine/machine.UART.md#machine.UART).
 
 When creating objects, please pay attention to following aspects. 
 
@@ -315,7 +315,7 @@ msg = "This is a test string"
 uart.write(msg)
 ```
 
-About API, see [machine.UART.write](../../../api_reference/peripherals/machine.UART.md#uart.write)
+About API, see [machine.UART.write](../../../api_reference/peripherals/machine/machine.UART.md#uart.write)
 
 ### Receive data
 
@@ -334,7 +334,7 @@ In terms of receiving data, following aspects shall be noted:
 
  **3. Data format**: The received data format shall be aligned with the settings in Tx, including data coding (ASCII, UTF-8 and binary), data bit quantity, start bit, stop bit and parity check bit. 
 
-For API introduction, please refer to [machine.UART.read](../../../api_reference/peripherals/machine.UART.md#uart.read).
+For API introduction, please refer to [machine.UART.read](../../../api_reference/peripherals/machine/machine.UART.md#uart.read).
 
 ### Interrupt
 
@@ -351,7 +351,7 @@ def uart_call(para):
 uart1.set_callback(uart_call)
 ```
 
-For API introduction, please refer to [machine.UART.setCallback](../../../api_reference/peripherals/machine.UART.md#uart.set_callback)
+For API introduction, please refer to [machine.UART.setCallback](../../../api_reference/peripherals/machine/machine.UART.md#uart.set_callback)
 
 > To avoid executing interrupt for a long time, it is needed to notify other threads to read serial port data by sending semaphore in callback. 
 
@@ -359,7 +359,7 @@ For API introduction, please refer to [machine.UART.setCallback](../../../api_re
 
 Control 485 communication direction: Pull up/down dedicated GPIO to notify 485 communication direction before and after transmitting data by serial port. 
 
-For API introduction, please refer to [machine.UART.control_485](../../../api_reference/peripherals/machine.UART.md#uart.control_485).
+For API introduction, please refer to [machine.UART.control_485](../../../api_reference/peripherals/machine/machine.UART.md#uart.control_485).
 
 ## Applications 
 
@@ -375,7 +375,7 @@ For API introduction, please refer to [machine.UART.control_485](../../../api_re
 
 In terms of communication module, one simplified method is provided by QuecPython to carry out UART communication. For real-time application or scenario needs deal with UART info effectively, it is suggested to read UART via callback function. 
 
-Before that, it is necessary to learn about UART QuecPython Interface, see [machine.UART](../../../api_reference/peripherals/machine.UART.md)
+Before that, it is necessary to learn about UART QuecPython Interface, see [machine.UART](../../../api_reference/peripherals/machine/machine.UART.md)
 
 Procedure
 
@@ -583,7 +583,7 @@ This GPIO will be targeted at the line for "direction control". When the line is
 
 Before sending data, the GPIO will be set as HIGH and transmits data afterwards. Once former step is accomplished, the GPIO will be set as LOW and switched to Rx mode. 
 
-QuecPython supports the transfer of GPIO control directions in the UART. The [uart.control_485](../../../api_reference/peripherals/machine.UART.md#uart.control_485) can be applied to control 485 communication direction. The designated GPIO will be pulled up/down to indicate the communication direction of 485 before and after transmitting data via serial interface.  
+QuecPython supports the transfer of GPIO control directions in the UART. The [uart.control_485](../../../api_reference/peripherals/machine/machine.UART.md#uart.control_485) can be applied to control 485 communication direction. The designated GPIO will be pulled up/down to indicate the communication direction of 485 before and after transmitting data via serial interface.  
 
 Direction is set as 1: it will be pulled from low to high before transmitting data and pulled from high to low after transmitting data via serial interface. 
 

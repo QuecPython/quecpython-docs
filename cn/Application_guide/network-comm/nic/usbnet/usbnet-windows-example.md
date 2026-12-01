@@ -15,7 +15,7 @@
 
 3. 通过 QPYCOM 工具输入交互命令开启 USB 网卡
 
-   具体USBNET功能接口请参考 Wiki 上对应的 [USBNET章节](../../../../api_reference/peripherals/misc.USBNET.md)。  
+   具体USBNET功能接口请参考 Wiki 上对应的 [USBNET章节](../../../../api_reference/peripherals/misc/misc.USBNET.md)。  
 
    交互口输入以下命令。  
     ```python

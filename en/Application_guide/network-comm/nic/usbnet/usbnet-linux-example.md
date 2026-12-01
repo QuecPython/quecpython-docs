@@ -16,7 +16,7 @@ This section takes the QuecPython EC200UEU_AB EVB as an example to demonstrate t
 
 3. Write a startup script for the USB network adapter
 
-   Please refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc.USBNET.md) section on the Wiki for specific USB network adapter interface.  
+   Please refer to the corresponding [USBNET](../../../../api_reference/peripherals/misc/misc.USBNET.md) section on the Wiki for specific USB network adapter interface.  
    Create a new file named `main.py` and enter the following content:
 
    ```python

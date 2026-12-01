@@ -22,3 +22,12 @@ In network communication, an NIC serves as the bridge between the host and the m
 
 The following diagram illustrates the transmission process of a network request between two hosts in the TCP/IP model:
 ![](../../media/network-comm/nic/network_tcpip_flow.png)
+
+## Contents
+
+- [Cellular Network](./cellular/README.md)
+- [Ethernet NIC](./ethernet/README.md)
+- [6.7 Network Configuration](./network-config.md)
+- [Introduction to NICs Supported by QuecPython](./support.md)
+- [USB Network Adapter](./usbnet/README.md)
+- [Wi-Fi NIC](./wifi/README.md)

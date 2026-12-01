@@ -8,5 +8,9 @@ For products that have already been encapsulated (no download port reserved) or 
 
 This series of documents will focus on the principles and user guide of firmware download and OTA upgrade.
 
+## Contents
+
 - [Firmware Download](./firmware-burning.md)
 - [Firmware OTA Upgrade](./firmware-ota.md)
+- [Firmware OTA Delta Package Making Guide](./firmware-ota-delta-package-making.md)
+- [Frequently Asked Questions](./firmware-ota-issues.md)

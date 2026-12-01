@@ -166,7 +166,7 @@ In cellular communication modules, the principle of USB-REPL is to provide an in
 
 In general, the principle of USB-simulated REPL is to provide a real-time interactive programming and debugging environment through the USB interface. Its main applications are real-time programming and testing, device configuration and management, and troubleshooting and debugging.
 
-> Note: For some QuecPython modules, the REPL port can also be used as a regular serial port by initializing UART3 through *machine.UART()* in [machine.UART](../../api_reference/peripherals/machine.UART.md#machine.UART). When UART3 is enabled, the REPL port functions as a regular serial port, and when UART3 is disabled, the port automatically reverts to REPL.
+> Note: For some QuecPython modules, the REPL port can also be used as a regular serial port by initializing UART3 through *machine.UART()* in [machine.UART](../../api_reference/peripherals/machine/machine.UART.md#machine.UART). When UART3 is enabled, the REPL port functions as a regular serial port, and when UART3 is disabled, the port automatically reverts to REPL.
 
 ### Modem
 
@@ -220,7 +220,7 @@ The USB firmware download for modules includes the following steps:
 
 ### Plug-in/out Detection
 
-For the USB plug-in/out detection interface, please refer to [misc.USB](../../api_reference/peripherals/misc.USB.md).
+For the USB plug-in/out detection interface, please refer to [misc.USB](../../api_reference/peripherals/misc/misc.USB.md).
 
 As a USB device (also known as a slave device), the cellular communication module can be connected to the host (such as a PC or embedded control panel) via the USB interface. In this case, plug-in/out detection is usually performed by the host, but the module itself should also be able to identify these connection and disconnection events.
 

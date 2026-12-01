@@ -15,6 +15,8 @@ This AI chatbot solution is developed based on the Doubao Volcano RTC engine and
 
 ---
 
+## Contents
+
 - [Development_resources](./dev_resources.md)
 - [Quick start](./quick_start.md)
 - [Software design](./software_design.md)

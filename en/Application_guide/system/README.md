@@ -2,6 +2,8 @@
 
 This series of documents provides application guidance for QuecPython system-related functions, covering various sections such as system information, power management, memory and storage, file system, power and consumption, etc. The specific directory is as follows:
 
+## Contents
+
 - [Device Information](./info.md)
 - [Power Management](./power-manager.md)
 - [Memory Device](./memory-device.md)
