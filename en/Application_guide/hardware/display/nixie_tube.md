@@ -1,5 +1,5 @@
 
-## Digital Displays
+# Digital Displays
 
 Digital displays or LED dot matrix displays are common display solutions in embedded systems. This solution consumes fewer pins and memory resources compared to LCD screens, making it simpler to implement and suitable for applications that require single-digit or character displays, such as timers, counters, and status indicators.
 
@@ -22,7 +22,7 @@ Digital displays come in various types, including LED, LCD and VFD digital displ
    - **Features**: VFD digital displays are known for their high brightness, rich display colors, wide viewing angles, and fast response. However, they consume higher power and have a shorter lifespan compared to other types.
    - **Applications**: VFD digital displays are commonly used in household appliances and entertainment devices such as televisions, DVD players, and stereo systems.
 
-### Driver Block Diagram
+## Driver Block Diagram
 
 ![1687868024093](../../media/hardware/display/nixie_tube_controller.png)
 
@@ -39,7 +39,7 @@ In a basic digital display system, the relationship between these components can
 
 This is the working principle of a basic digital display system. Different digital display systems may have different specific implementations, but most systems follow this basic pattern.
 
-### Compatibility Information
+## Compatibility Information
 
 The QuecPython series modules is compatible with the following device:
 
@@ -47,7 +47,7 @@ The QuecPython series modules is compatible with the following device:
 | ------ | ------------------------------------------------------------ | --------- | ------------------ |
 | TM1650 | LED driver control chip with keyboard scanning, supports 8-segment × 4 digits and 7-segment × 4 digits | I2C       | [tm1650.py](../../media/hardware/display/tm1650.zip) |
 
-#### TM1650
+### TM1650
 
 TM1650 is a dedicated circuit for LED (light-emitting diode display) driver control with a keyboard scanning interface. It integrates MCU input/output control digital interface, data latch, LED driver, keyboard scanning, brightness adjustment, and other circuits.
 
@@ -82,7 +82,7 @@ utime.sleep(1)
 tube.circulate_show("AbCdEFH")
 ```
 
-### Frequently Asked Questions
+## Frequently Asked Questions
 
 - The digital display is not lit up: This may be a power supply issue, such as poor contact of the power line or insufficient power supply voltage. It may also be a problem with the digital display itself, such as internal circuit damage. In addition, if a controller-driven digital display is used, there may be issues with the driver program or the hardware of the controller.
 - The digital display does not display completely or displays incorrectly: This is usually a problem with the driver circuit or control program. For example, if the driver program does not set or update the display data correctly, it may result in display errors.

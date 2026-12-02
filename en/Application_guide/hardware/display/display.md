@@ -1,10 +1,10 @@
-## Displays
+# Displays
 
 Many applications require displaying information to users, making displays an important output device. The QuecPython series modules provide rich peripheral support for screen display applications, including interfaces such as `SPI` and `MIPI`.
 
 A display usually consists of two main parts: the `display panel` and the `driver IC`. The display panel (also known as the display substrate) determines the size, resolution, color, and other parameters of the display. The driver IC (also known as the screen controller) is matched with the display panel and packaged with the panel together. It communicates with the outside through certain interfaces and controls the display panel for display.
 
-### Types
+## Types
 
 Modern displays come in a wide variety of types, used in various devices and applications, from personal computers to commercial advertising screens, from smart phones to televisions, from gaming devices to embedded devices, etc. Here are some common types of displays:
 
@@ -27,7 +27,7 @@ Modern displays come in a wide variety of types, used in various devices and app
 
 These are some common types of displays in embedded systems. The display requirements in embedded systems may vary depending on specific applications and performance requirements, so choosing the appropriate type of display is crucial.
 
-### Driver Block Diagram
+## Driver Block Diagram
 
 The relationship between the MCU/CPU, driver IC, and interface is as follows:
 
@@ -40,7 +40,7 @@ The relationship between the MCU/CPU, driver IC, and interface is as follows:
 
 The MCU/CPU sends data and commands to the display chip through the display interface, and then the display chip drives the display panel to display the image according to the data and command information. This is the basic relationship between these components in an embedded system.
 
-### Compatibility Notes
+## Compatibility Notes
 
 Most screen controllers can support multiple display interfaces. For example, the [ILI9486](https://www.waveshare.net/w/upload/7/78/ILI9486_Datasheet.pdf) supports MCU interface (i.e., 8080 interface), SPI, RGB interface, and MIPI.
 
@@ -85,7 +85,7 @@ The MIPI features of the QuecPython series modules are:
 | UC1628 | Mono | SPI | 128\*64 | [UC1628.py](https://github.com/QuecPython/QuecPython_lib_bundles/tree/master/libraries/LCD/UC1628) | [UC1628.pdf](https://github.com/QuecPython/QuecPython_lib_bundles/tree/master/libraries/LCD/UC1628) |
 <font color='red'>**Note**</font>: When you use the LCD method, as long as the parameters are transmitted correctly, it is theoretically possible to support any SPI or MIPI screen.
 
-### Driver Structure
+## Driver Structure
 
 ![1686981785042](../../media/hardware/display/controller_structure.png)
 
@@ -93,7 +93,7 @@ The MIPI features of the QuecPython series modules are:
 
 <font color='purple'>**In terms of design, the only difference in driving different screens is the parameters in the scripts *lcd.lcd_init* or *lcd.mipi_init*.**</font>
 
-### Screen Classification
+## Screen Classification
 
 Classifying screens will help us understand the drivers better. Here, screens will be classified based on the colors they can display rather than the panel materials such as OLED or LCD. In general, the colors displayed on the screen determine the BPP (Bits Per Pixel), and different BPP values result in slightly different processing methods in the program. The following lists several ways in which GRAM is mapped to pixels:
 
@@ -122,11 +122,11 @@ When BPP < 8, one byte is mapped to multiple pixels, so it is not possible to di
 
 <font color='red'>**Note**</font>: For color screens, the driver only supports RGB565 color encoding.
 
-### Screen Controller Driver
+## Screen Controller Driver
 
 This section will implement display and other functions based on different screen controllers.
 
-#### Display Orientation
+### Display Orientation
 
 The screen display orientation is completely implemented by the screen hardware, and this function may vary on different screen controllers. There are a total of 8 possible display orientations, where the display can be rotated 0°, 90°, 180°, or 270°, and can be viewed from the top or bottom. The default orientation is 0° and top view. These 8 (4 × 2) different display orientations can also be represented as combinations of 3 binary switches: X-mirroring, Y-mirroring, and X/Y swapping.
 
@@ -150,7 +150,7 @@ The display orientation is also related to the screen panel used. You may encoun
 - The display orientation is set to L2R_U2D, but the screen does not match the corresponding display orientation in the table. This may be because the wiring on the screen panel has mirrored the X/Y direction. In this case, adjust the rotation according to the actual situation to achieve the desired display orientation.
 -  After rotating the screen, the displayed content disappears. This may be because the resolution of the screen panel is smaller than the resolution of the screen controller, causing the displayed area to not completely fall on the screen panel after rotation. In this case, you should consider setting the correct display area offset.
 
-### Common Screen Parameter Analysis
+## Common Screen Parameter Analysis
 
 The screen driver IC contains multiple registers that control various functions and settings. Here are some register parameters you may need to pay attention to:
 
@@ -172,15 +172,15 @@ The screen driver IC contains multiple registers that control various functions 
 
 <font color='red'>Note:</font> Each screen driver IC has its own register mapping and functionality. So when starting to use a new driver IC, you should read its datasheet to understand the details of its registers.
 
-### API Documentation
+## API Documentation
 
 For detailed API, please refer to [LCD - LCD Driver](../../../api_reference/peripherals/machine/machine.LCD.md).
 
 <font color='red'>**Note:**</font> This section provides information about the QuecPython LCD driver's related APIs. Before driving the screen, please read it carefully.
 
-### Screen Debugging
+## Screen Debugging
 
-#### SPI LCD
+### SPI LCD
 
 SPI LCD displays are LCD screens that communicate through SPI. The advantage of this type of display is its simple interface and fewer wires, making the hardware wiring more concise. They are very suitable for microcontrollers and other resource-limited systems.
 
@@ -190,7 +190,7 @@ Normally, the controller (such as a microcontroller) sends appropriate commands 
 
 This section will introduce the debugging of SPI LCD based on the QuecPython EVB driving the [st7789 (240*320)](../../../api_reference/peripherals/machine/machine.LCD.md#Methods) screen.
 
-##### Preparations
+#### Preparations
 
 Before implementing the LCD driver, we need some preparations. This part introduces the preparations needed for driving a screen. Ii is necessary to know with the LCD interface of QuecPython LCD driver, the parameters required by the interface. For the screen, you should know the ID, the type of the driver IC, and relevant commands.
 
@@ -228,7 +228,7 @@ init = (
 )
 ```
 
-###### Initialization Parameters
+##### Initialization Parameters
 
 This section is crucial and prone to errors, so please <font color='red'>**pay close attention**</font>.
 
@@ -238,7 +238,7 @@ The parameters in this section are primarily derived from the source code provid
 
 ![1688125456671](../../media/hardware/display/lcd_init_para.png)
 
-###### Parameters of Writing on Specific Screen Area
+##### Parameters of Writing on Specific Screen Area
 
 Different LCD screens have different ways of configuring the regions. After configuring these parameters, it is unnecessary to concern about the calling details of the low-level.
 
@@ -307,7 +307,7 @@ The example of C language to Python provided by the manufacture is as follows:
 
 !![1688124724127](../../media/hardware/display/lcd_invalid_para.png)
 
-###### Screen On/Off Parameters
+##### Screen On/Off Parameters
 
 Because the screen-on command varies from each LCD, users need to provide this parameter. This parameter depends on the specific screen being driven.
 
@@ -336,20 +336,20 @@ lcd_displayOFF_data = bytearray(lcd_displayOFF_data)
 
 ```
 
-##### Script Writing
+#### Script Writing
 
-###### Creating Objects
+##### Creating Objects
 
 ```
 from machine import LCD
 mipi_lcd = LCD()
 ```
 
-###### Introduction to SPI LCD Initialization Interfaces
+##### Introduction to SPI LCD Initialization Interfaces
 
 Please refer to [LCM Interface](../../../api_reference/peripherals/machine/machine.LCD.md#Interface-1:-The-device-connects-to-LCM-interfaces-of-modules) and [SPI LCD Interface](../../../api_reference/peripherals/machine/machine.LCD.md#Interface-2:-The-device-connects-to-module-SPI) for more information.
 
-###### Writing Initialization Parameters
+##### Writing Initialization Parameters
 
 Pass the parameters from the earlier preparation to *lcd.lcd_init* following the order provided in the interface documentation.
 
@@ -480,7 +480,7 @@ The effect is as follows:
 
 ![1688126689262](../../media/hardware/display/spilcd_show1.png)
 
-###### Area Write Screen
+##### Area Write Screen
 
 This interface is <font color='red'>very important</font> as it is used to draw UI on the screen.
 
@@ -501,7 +501,7 @@ The screen is displayed as follows:
 
 ![1688127026026](../../media/hardware/display/spilcd_show2.png)
 
-###### Clear Screen
+##### Clear Screen
 
 [Prototype of *lcd.lcd_clear*](../../../api_reference/peripherals/machine/machine.LCD.md#lcd.lcd_clear)
 
@@ -515,7 +515,7 @@ The screen is displayed as follows:
 
 ![1688127082390](../../media/hardware/display/spilcd_show3.png)
 
-###### Image Display
+##### Image Display
 
 [Prototype of *lcd.lcd_show_jpg*](../../../api_reference/peripherals/machine/machine.LCD.md#lcd.lcd_show_jpg)
 
@@ -531,7 +531,7 @@ The screen is displayed as follows:
 
 ![1688127171526](../../media/hardware/display/spilcd_show4.png)
 
-#### MIPI LCD
+### MIPI LCD
 
 The MIPI protocol is actually a series of interface protocols, including LCD, camera, etc. The MIPI interface used in LCDs is called DSI, which stands for Display Serial Interface. As the name suggests, this interface is a serial interface used for display modules. It is based on the MIPI protocol and is compatible with DPI (Display Pixel Interface), DBI (Display Bus Interface), and DCS (Display Command Set).
 
@@ -543,7 +543,7 @@ Since the relevant **[API](../../../api_reference/peripherals/machine/machine.LC
 
 <font color='red'>**Note:**</font> In actual use, LCD is often used in conjunction with UI([LVGL ](https://lvgl.100ask.net/master/index.html)).
 
-##### Preparations
+#### Preparations
 
 For the MIPI screen to be used, consult and read its datasheet and the technical manual of the driver IC to understand the characteristics of the screen and determine the initialization parameters of the screen (resolution, number of lanes, etc.). The <font color='red'>**initialization parameters**</font> of the screen can be obtained from the screen manufacturer.
 
@@ -553,16 +553,16 @@ For the MIPI screen to be used, consult and read its datasheet and the technical
 
 From the screen datasheet provided by the manufacturer, the screen resolution is 480*854, the driver IC is ST7701S, the interface is 2-LINE MIPI, the touch IC is GT911 and the touch interface is I2C.
 
-##### Script Writing
+#### Script Writing
 
-###### Creating LCD Object
+##### Creating LCD Object
 
 ```python
 from machine import LCD
 mipi_lcd = LCD()
 ```
 
-###### Introduction to MIPI Initialization Interface
+##### Introduction to MIPI Initialization Interface
 
 [Prototype of *lcd.mipi_init*](../../../api_reference/peripherals/machine/machine.LCD.md#lcd.mipi_init)
 
@@ -594,7 +594,7 @@ lcd.mipi_init(initbuf, **kwargs)
 | RstPolarity | int       | Reset polarity. Default value: 1.                            |
 
 
-###### Writing Initialization Parameters
+##### Writing Initialization Parameters
 
 This part is prone to errors and is very important. Please pay <font color='red'>**special attention**</font> to it.
 
@@ -665,7 +665,7 @@ The screen is displayed as follows:
 
 <font color='red'>Note:</font> The screen flickering is a normal phenomenon. The data in the display buffer is random data, which causes the screen to display random pixels, resulting in flickering. Clearing the screen will solve this problem.
 
-###### Area Screen Writing
+##### Area Screen Writing
 
 This interface <font color='red'>is very important</font> as it is used to draw UI on the screen.
 
@@ -706,7 +706,7 @@ mipilcd.lcd_write(test_buf1,10,10,20,20)
 
 ![1688106994170](../../media/hardware/display/mipi_lcd_3.png)
 
-###### Clear LCD Screen
+##### Clear LCD Screen
 
 [Prototype of *lcd.lcd_clear*](../../../api_reference/peripherals/machine/machine.LCD.md#lcd.lcd_clear)
 
@@ -720,7 +720,7 @@ The screen is displayed as follows:
 
 !![1688107261768](../../media/hardware/display/mipi_lcd_4.png)
 
-###### Image Displaying
+##### Image Displaying
 
 [Prototype of *lcd.lcd_show_jpg*](../../../api_reference/peripherals/machine/machine.LCD.md#lcd.lcd_show_jpg)
 
@@ -736,9 +736,9 @@ The screen is displayed as follows:
 
 ![1688123135485](../../media/hardware/display/mipi_lcd_5.png)
 
-### FAQs
+## FAQs
 
-#### Screen Flickering
+### Screen Flickering
 
 When initializing the display screen without writing any data, the phenomenon known as 'screen flickering' may occur. The main reasons for this may include:
 
@@ -749,7 +749,7 @@ When initializing the display screen without writing any data, the phenomenon kn
 
 To resolve this issue, you can try clearing the display buffer immediately after initializing the display by setting all pixels to the same color (usually black or white). This should eliminate the screen flickering. If the problem still exists, you may need to check your power supply and signal lines or investigate if there are any issues with the display driver program and hardware.
 
-#### Low Refresh Rate
+### Low Refresh Rate
 
 There can be several reasons for a low refresh rate on an LCD, including:
 
@@ -760,7 +760,7 @@ There can be several reasons for a low refresh rate on an LCD, including:
 5. **Signal interference or quality issues**: If using long data cables or if the signal quality is poor, it can lead to a lower refresh rate.  Please try replacing the data cables or improving the signal quality.
 6. **Application issues**: The running application may be consuming a significant amount of graphics resources, resulting in a lower refresh rate.  Please try closing unnecessary applications or reducing the graphics demands of the application.
 
-#### Screen Cannot Light Up
+### Screen Cannot Light Up
 
 There can be various reasons why an LCD screen cannot light up. Here are some common possibilities:
 

@@ -1,3 +1,5 @@
+# LIS2DH12TR Sensor
+
 ## Hardware Introduction
 
 This section demonstrates how to debug an accelerometer sensor based on LTE OPEN-EVB_V1.1, EC600U TE-A EVB, and LIS2DH12TR sensor.
