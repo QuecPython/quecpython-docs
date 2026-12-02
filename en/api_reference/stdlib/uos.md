@@ -1,4 +1,4 @@
-﻿# uos - Basic System Services
+# uos - Basic System Services
 
 `uos` module contains file system access and mounting building, and realizes subsets of the corresponding CPython module. See CPython file [os](https://docs.python.org/3.5/library/os.html#module-os) for more detailed information.
 

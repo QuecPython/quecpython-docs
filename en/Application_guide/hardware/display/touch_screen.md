@@ -1,9 +1,9 @@
 
-## Touch Screen
+# Touch Screen
 
 In embedded devices, a touchscreen is a common input device used to replace a mouse or other pointing devices for interacting with and controlling the device's interface. It is typically a flat surface on which users can touch and slide their fingers to perform corresponding actions.
 
-### Types
+## Types
 
 Here are some common types of touchscreens, along with their working principles, characteristics, and applications:
 
@@ -28,7 +28,7 @@ Here are some common types of touchscreens, along with their working principles,
 
 Each type of touchscreen has its advantages and suitable applications, and the choice of which type to use depends on specific application requirements.
 
-### Driver Block Diagram
+## Driver Block Diagram
 
 The relationship between the MCU/CPU, driver IC, and interface is as follows:
 
@@ -46,7 +46,7 @@ Therefore, the operation of this system can be simplified into the following ste
 
 Touch -> Touch Sensor -> Electrical Signal -> Touch Controller -> Data -> Interface -> Microprocessor or Microcontroller -> Commands
 
-### Compatibility Notes
+## Compatibility Notes
 
 For detailed interface description, please refer to [WIKI_Touch](../../../api_reference/peripherals/machine/machine.LCD.md).
 
@@ -60,19 +60,19 @@ The support status on QuecPython series modules is as follows:
 
 
 
-### Calibrating the Touch Screen
+## Calibrating the Touch Screen
 
 In practical applications, resistive touch screens need to be calibrated before use, while capacitive touch screens are usually calibrated by the control chip and do not require additional calibration steps. The calibration algorithm for resistive touch screens is already integrated in the driver. During the calibration process, the screen will light up four points, and you need to touch them one by one to calibrate. The collected data will be compared, and if the error is too large, the calibration will fail and you need to touch again.
 
 Calling the calibration function *xtp2046.adjust()* will start the calibration process on the screen. After the calibration is completed, the parameters will be saved in a file. The next time you initialize xtp2046, the calibration data will be read to avoid repeated calibration before each use.
 
-### Touch Screen Press
+## Touch Screen Press
 
 Whether it is a resistive or capacitive touch screen, the touch controller chip usually has an interrupt pin to notify touch events, and the level can be read through this pin interrupt. However, the signal provided by the touch controller is often less accurate than the judgment made by the program through the register. When creating a touch object, you need to pass in the interrupt pin number.
 
 For resistive touch screens, the criterion for judging a press is that the pressure in the Z direction is greater than the configured threshold; for capacitive touch screens, it is judged that at least one touch point exists.
 
-### Touch Screen Rotation
+## Touch Screen Rotation
 
 The touch screen has 8 directions, just like the display screen. It is defined in the parameters when creating the touch object (x_inv, y_inv, xy_swap). The rotation is achieved through software calculation.
 
@@ -82,7 +82,7 @@ The resolution setting of the touch screen is also important because the rotatio
 
 **When using a resistive touch screen, the resistance values in each direction may not be evenly distributed, which may cause inaccurate touch positions after rotation calculation. Therefore, it is recommended not to rotate the resistive touch screen after calibration.**
 
-### Example
+## Example
 
 QuecPython has already adapted three touch drivers, which can be <font color='red'>**used directly**</font>.
 
@@ -100,9 +100,9 @@ The effect is as follows:
 
 ![1688129750452](../../media/hardware/display/touch_resulut_show.png)
 
-### Common Issues
+## Common Issues
 
-#### Inaccurate Touch
+### Inaccurate Touch
 
 Inaccurate touch may be caused by the following reasons:
 
@@ -112,7 +112,7 @@ Inaccurate touch may be caused by the following reasons:
 4. **Electromagnetic Interference**: In certain environments, electromagnetic interference may cause inaccurate touch positioning. This may require changing the device's operating environment or adding electromagnetic shielding measures.
 5. **Software Issues**: In some cases, issues with the application may affect the accuracy of touch. For example, some applications may not handle touch input correctly, resulting in deviation in touch positioning.
 
-#### Touch Malfunction
+### Touch Malfunction
 
 There can be several reasons for touch screen malfunction:
 
@@ -122,7 +122,7 @@ There can be several reasons for touch screen malfunction:
 4. **Power Issues**: The power supply to the touch screen may be unstable or insufficient, which can cause touch screen malfunction.
 5. **Environmental Factors**: Extreme environmental conditions such as temperature, humidity, static electricity, etc., can also affect the normal operation of the touch screen.
 
-#### Touch Response Delay
+### Touch Response Delay
 
 Several factors can cause touch response delay:
 

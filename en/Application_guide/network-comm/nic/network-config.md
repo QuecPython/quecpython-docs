@@ -1,4 +1,4 @@
-# 6.7 Network Configuration
+# Network Configuration
 
 > This section introduces how to configure and connect to the network in the QuecPython solution. QuecPython supports multiple types of NICs, each with different usage methods. This chapter will introduce them one by one to facilitate the understanding of network configuration applications.
 

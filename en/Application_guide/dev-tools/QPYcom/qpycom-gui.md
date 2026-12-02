@@ -1,4 +1,4 @@
-# GUI
+# QPYcom GUI
 
 ## Tool Acquisition
 

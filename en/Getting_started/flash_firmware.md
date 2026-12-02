@@ -1,4 +1,4 @@
-## Flash Firmware
+# Flash Firmware
 
 ### Get Firmware
 

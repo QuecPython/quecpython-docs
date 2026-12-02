@@ -5,5 +5,3 @@ Multimedia is the integration of various media types, including text, sound, and
 ## Contents
 
 - [Graphical User Interface (GUI)](./lvgl/README.md)
-- QR Code (pending release)
-- Audio (pending release)

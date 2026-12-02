@@ -1,4 +1,4 @@
-# audio - Audio Playback
+# class Audio - Audio Playback
 
 Class feature: Audio playback.
 

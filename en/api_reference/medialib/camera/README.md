@@ -1,4 +1,4 @@
-# camera  - Camera Driver
+# camera - Camera Driver
 
 Module feature: Camera preview, camera decoder, and camera capture.
 
