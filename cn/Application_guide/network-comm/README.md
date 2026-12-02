@@ -14,9 +14,9 @@
 
 ## 目录
 
+- [网卡应用指导](./nic/README.md)
+- [网络协议应用指导](./net-protocols/README.md)
 - [SIM 卡应用指导](./sim/README.md)
 - [eSIM 应用指导](./esim.md)
-- [网卡应用应用指导](./nic/README.md)
-- [网络协议应用指导](./net-protocols/README.md)
 - [电话应用指导](./phone.md)
 - [短信应用指导](./sms.md)

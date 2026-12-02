@@ -60,6 +60,12 @@ QuecPython Application Guide is a guide on how to use the commonly used function
   </details>
 
 <details>
+    <summary>Multimedia</summary>
+
+- [GUI](multi-media/lvgl/README.md)
+  </details>
+
+<details>
     <summary>Network and Communication</summary>
 
 - [Network Interface Card](network-comm/nic/README.md)
@@ -82,8 +88,6 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 <details>
     <summary>Development Tool</summary>
 
-## Contents
-
 - [QPYcom User Guide](dev-tools/QPYcom/README.md)
 - [Thonny IDE User Guide](dev-tools/Thonny.md)
 - [DTU Tool User Guide](dev-tools/DTU-Tool.md)
@@ -91,19 +95,19 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 - [Log Tool User Guide](dev-tools/LogTool/README.md)
 - [OpenClaw Skill Configuration and Usage Tutorial](dev-tools/Openclaw.md)
 - [VSCode Plugin User Guide](dev-tools/VSCode-Plugin-quecpython.md)
-- [Multimedia](./multi-media/README.md)
+- [QMulti-DL User Guide](dev-tools/QMulti-DL.md)
   </details>
 
 <details>
     <summary>Product Solution</summary>
-
-- [DTU Solution](solutions/DTU/README.md)
 
 - [Xiaozhi AI chatbot based on websocket](solutions/xiaozhi_AI/README.md)
 
 - [Xiaozhi AI chatbot based on MQTT+UDP](solutions/xiaozhi_AI_mqtt/README.md)
 
 - [AIbox](solutions/AIbox/README.md)
+
+- [DTU Solution](solutions/DTU/README.md)
 
 - [Smart Agriculture Central Control Panel](solutions/Agriculture-Control-Panel/README.md)
 
@@ -118,6 +122,12 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 - [Smart Meter Solution Based on EG912U](solutions/meter-box/README.md)
 
 - [Smart Tracker Solution Based on BG95M3](solutions/tracker_box(BG95M3)/README.md)
+
+- [SensorHub](solutions/SensorHub/README.md)
+
+- [DTU based on EG912U Solution](solutions/DTU-EG912U/README.md)
+
+- [Poc](solutions/poc/README.md)
 
 - [Coze Platform Websocket Quecpython Access](solutions/CozeWebsocket/README.md)
 

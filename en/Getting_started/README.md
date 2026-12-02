@@ -19,11 +19,11 @@ Quectel provides step-by-step user guides, operation instructions, and instructi
 
 ## Contents
 
-- [REPL Debugging](./REPL_dev.md)
-- [Implement Script Auto-Start with main.py](./auto_run.md)
-- [Driver Preparation](./driver_prepare.md)
-- [Developing the First Script](./first_python.md)
-- [Firmware Flashing](./flash_firmware.md)
-- [Cellular Infrastructure Development](./network-dev.md)
-- [Development Preparation](./prepare.md)
-- [Obtaining Tools](./tools_prepare.md)
+- [Preparation](./prepare.md)
+- [Driver Installation](./driver_prepare.md)
+- [Tools Installation](./tools_prepare.md)
+- [Flash Firmware](./flash_firmware.md)
+- [REPL](./REPL_dev.md)
+- [Develop Your First Python Script](./first_python.md)
+- [Script Auto-start](./auto_run.md)
+- [Cellular Basics Development](./network-dev.md)

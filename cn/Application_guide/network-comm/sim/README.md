@@ -68,13 +68,13 @@ QuecPython所有模组都支持卡片式SIM卡，部分平台的模组支持eSIM
 
 ## 目录
 
-- [常见异常处理](./Common-exception-handling.md)
-- [常见问题解答](./Frequently-Asked-Questions.md)
-- [SIM卡API说明](./Quecpython-SIM-function-application-example.md)
-- [APDU](./SIM-APDU.md)
-- [SIM卡文件系统](./SIM-card-file-system.md)
+- [专业术语说明](./SIM-card-terminology.md)
 - [硬件结构](./SIM-card-hardware-structure.md)
 - [初始化流程](./SIM-card-initialization-process.md)
-- [专业术语说明](./SIM-card-terminology.md)
+- [SIM卡文件系统](./SIM-card-file-system.md)
+- [APDU](./SIM-APDU.md)
 - [双卡功能](./SIM-dual-SIM-capability.md)
+- [SIM卡API说明](./Quecpython-SIM-function-application-example.md)
+- [常见异常处理](./Common-exception-handling.md)
+- [常见问题解答](./Frequently-Asked-Questions.md)
 - [SIM卡异常](./Troubleshoot-SIM-card-abnormalities.md)

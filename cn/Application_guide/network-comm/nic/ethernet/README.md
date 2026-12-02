@@ -287,5 +287,5 @@ nic.set_default_NIC(ip)
 
 ## 目录
 
-- [模组通过 4G 转以太网为外部设备提供网络](./ethernet-lan-example.md)
 - [模组通过以太网卡访问网络](./ethernet-wan-example.md)
+- [模组通过 4G 转以太网为外部设备提供网络](./ethernet-lan-example.md)

@@ -16,7 +16,7 @@ You can access each section through the following links:
 
 - [Network Interface Card](./nic/README.md)
 - [Network Protocol](./net-protocols/README.md)
-- [Sim Card](./sim/README.md)
+- [SIM Card](./sim/README.md)
 - [eSIM](./esim.md)
 - [Voice Call](./phone.md)
 - [SMS](./sms.md)

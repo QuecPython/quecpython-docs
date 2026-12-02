@@ -20,7 +20,7 @@
 
 本章节主要基于 LTE OPEN-EVB_V1.1和EC600U TE-A和LIS2DH12TR传感器模块，演示如何调试一款加速度传感器。
 
-详见[LIS2DH12TR传感器硬件连接](./lis2dh12tr.md)。
+详见[LIS2DH12TR传感器硬件连接](./LIS2DH12TR.md)。
 
 ## 软件设计
 

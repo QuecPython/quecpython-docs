@@ -8,6 +8,6 @@
 
 - [TCP/UDP 协议应用指导](./tcp-udp.md)
 - [HTTP 协议应用指导](./http.md)
-- [MQTT 协议应用指导](./mqtt.md)
 - [FTP 协议应用指导](./ftp.md)
+- [MQTT 协议应用指导](./mqtt.md)
 - [LWM2M 协议应用指导](./lwm2m.md)

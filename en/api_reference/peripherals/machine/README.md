@@ -30,16 +30,16 @@ This module contains features related to the hardware on a particular circuit bo
 
 ## Contents
 
+- [Pin - Control I/O Pins](./machine.Pin.md)
+- [UART - Duplex Serial Communication Bus](./machine.UART.md)
+- [Timer - Control Hardware Timers](./machine.Timer.md)
 - [ExtInt - External Interrupt](./machine.ExtInt.md)
+- [RTC – Real Time Clock](./machine.RTC.md)
 - [I2C – Two-wire Serial Protocol](./machine.I2C.md)
 - [I2C_simulation - Software Implementation of I2C Protocol](./machine.I2C_simulation.md)
-- [KeyPad - Matrix Keyboard](./machine.KeyPad.md)
-- [LCD - LCD Driver](./machine.LCD.md)
-- [class OneWire – One-Wire Protocol](./machine.OneWire.md)
-- [Pin - Control I/O Pins](./machine.Pin.md)
-- [RTC – Real Time Clock](./machine.RTC.md)
 - [SPI – Serial Peripheral Interface Bus Protocol](./machine.SPI.md)
 - [class SoftSPI – Software Implementation of SPI Bus Protocol](./machine.SoftSPI.md)
-- [Timer - Control Hardware Timers](./machine.Timer.md)
-- [UART - Duplex Serial Communication Bus](./machine.UART.md)
+- [LCD - LCD Driver](./machine.LCD.md)
 - [class WDT – Watchdog Timer](./machine.WDT.md)
+- [KeyPad - Matrix Keyboard](./machine.KeyPad.md)
+- [class OneWire – One-Wire Protocol](./machine.OneWire.md)

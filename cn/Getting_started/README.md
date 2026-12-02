@@ -21,11 +21,11 @@ QuecPython模组具有以下优势
 
 ## 目录
 
-- [REPL调试](./REPL_dev.md)
-- [导入QuecPython内置的系统延时模块](./auto_run.md)
-- [驱动准备](./driver_prepare.md)
-- [开发第一个脚本](./first_python.md)
-- [固件烧录](./flash_firmware.md)
-- [蜂窝基础开发](./network-dev.md)
 - [开发准备](./prepare.md)
-- [获取工具](./tools_prepare.md)
+- [驱动安装](./driver_prepare.md)
+- [工具安装](./tools_prepare.md)
+- [烧录固件](./flash_firmware.md)
+- [REPL调试](./REPL_dev.md)
+- [开发第一个脚本](./first_python.md)
+- [脚本自启动](./auto_run.md)
+- [蜂窝基础开发](./network-dev.md)

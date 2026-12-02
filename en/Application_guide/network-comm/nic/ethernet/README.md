@@ -279,5 +279,5 @@ The following takes the QuecPython EC600NCN_LE EVB (referred to as the EVB) conn
 
 ## Contents
 
-- [Module Provides Network Access to External Devices via 4G-to-Ethernet](./ethernet-lan-example.md)
 - [Module Accesses the Network via Ethernet NIC](./ethernet-wan-example.md)
+- [Module Provides Network Access to External Devices via 4G-to-Ethernet](./ethernet-lan-example.md)

@@ -58,13 +58,13 @@ All QuecPython modules support card SIMs, and some platforms' modules support eS
 
 ## Contents
 
-- [Handle Common Exception](./Common-exception-handling.md)
-- [Frequently Asked Questions](./Frequently-Asked-Questions.md)
-- [SIM Card API Documentation](./Quecpython-SIM-function-application-example.md)
-- [APDU](./SIM-APDU.md)
-- [SIM Card File System](./SIM-card-file-system.md)
+- [Glossary of Terms](./SIM-card-terminology.md)
 - [Hardware Structure](./SIM-card-hardware-structure.md)
 - [Initialization Process](./SIM-card-initialization-process.md)
-- [Glossary of Terms](./SIM-card-terminology.md)
+- [SIM Card File System](./SIM-card-file-system.md)
+- [APDU](./SIM-APDU.md)
 - [Dual SIM Functionality](./SIM-dual-SIM-capability.md)
+- [SIM Card API Documentation](./Quecpython-SIM-function-application-example.md)
+- [Handle Common Exception](./Common-exception-handling.md)
+- [Frequently Asked Questions](./Frequently-Asked-Questions.md)
 - [SIM Card Abnormalities](./Troubleshoot-SIM-card-abnormalities.md)

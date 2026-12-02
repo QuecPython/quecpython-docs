@@ -14,7 +14,7 @@ Before diving into the formal learning of QuecPython, we need to briefly introdu
 
 ## Contents
 
-- [Introduction to QuecPython](./about-qpy.md)
-- [Hardware Platform Support](./hardware-platform.md)
 - [Introduction to IoT and Low Code Development](./iot-and-low-code.md)
 - [Introduction to Wireless Communication Modules](./wireless-modules.md)
+- [Introduction to QuecPython](./about-qpy.md)
+- [Hardware Platform Support](./hardware-platform.md)

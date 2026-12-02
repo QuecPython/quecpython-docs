@@ -180,6 +180,6 @@ USBNET.close()
 
 ## 目录
 
-- [Android 系统使用 USB 网卡](./usbnet-android-example.md)
-- [Linux 系统使用 USB 网卡](./usbnet-linux-example.md)
 - [Windows 系统使用 USB 网卡](./usbnet-windows-example.md)
+- [Linux 系统使用 USB 网卡](./usbnet-linux-example.md)
+- [Android 系统使用 USB 网卡](./usbnet-android-example.md)

@@ -181,6 +181,6 @@ USBNET.close()
 
 ## Contents
 
-- [Apply USB Network Adapter on Android](./usbnet-android-example.md)
-- [Apply USB Network Adapter on Linux](./usbnet-linux-example.md)
 - [Apply USB Network Adapter on Windows](./usbnet-windows-example.md)
+- [Apply USB Network Adapter on Linux](./usbnet-linux-example.md)
+- [Apply USB Network Adapter on Android](./usbnet-android-example.md)
