@@ -51,11 +51,11 @@ Taking the LTE network as an example, the networking mode of terminal devices is
 
 ## Contents
 
-- [FAQ](./FAQ.md)
-- [Cellular Network API](./api-instruction.md)
-- [Scenario Instructions](./application.md)
 - [Basic Concepts of Cellular Network](./common-concepts.md)
-- [Handle Network Exceptions](./exception-handling.md)
 - [Hardware Structure and Data Flow of Cellular NIC](./hardware-arch.md)
 - [Cellular NIC Initialization Process](./initialization.md)
+- [Cellular Network API](./api-instruction.md)
 - [Unique Mechanisms of QuecPython Cellular NIC](./mechanism.md)
+- [Scenario Instructions](./application.md)
+- [Handle Network Exceptions](./exception-handling.md)
+- [FAQ](./FAQ.md)

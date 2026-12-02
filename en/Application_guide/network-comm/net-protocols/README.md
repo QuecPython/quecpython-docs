@@ -8,6 +8,6 @@ The contents for this section is as follows:
 
 - [TCP/UDP Application Guide](./tcp-udp.md)
 - [HTTP Application Guide](./http.md)
-- [MQTT Application Guide](./mqtt.md)
 - [FTP Application Guide](./ftp.md)
+- [MQTT Application Guide](./mqtt.md)
 - [LwM2M Application Guide](./lwm2m.md)

@@ -20,7 +20,7 @@ The accelerometer sensors include angular acceleration sensors (gyroscopes) and 
 
 This section demonstrates how to debug an accelerometer sensor based on the LTE OPEN-EVB_V1.1, EC600U TE-A and LIS2DH12TR sensor module.
 
-See [LIS2DH12TR Sensor Hardware Connection](./lis2dh12tr.md) for details.
+See [LIS2DH12TR Sensor Hardware Connection](./LIS2DH12TR.md) for details.
 
 ## Software Design
 

@@ -15,7 +15,7 @@ QuecPython 是一种全新的物联网开发方式，它是移远通信为客户
 
 ## 目录
 
-- [QuecPython 简介](./about-qpy.md)
-- [QuecPython 硬件平台支持](./hardware-platform.md)
 - [物联网和低代码开发](./iot-and-low-code.md)
 - [无线通信模块简介](./wireless-modules.md)
+- [QuecPython 简介](./about-qpy.md)
+- [QuecPython 硬件平台支持](./hardware-platform.md)

@@ -4,9 +4,8 @@ Quecpython now supports various sensors, including temperature and humidity sens
 
 ## Contents
 
-- [Temperature and Humidity Sensor](./humiture/README.md)
-
 - [Accelerometer Sensor](./accelerometer/README.md)
 
-- [Ambient Light Sensor](./light-sensor/README.md)
+- [Temperature and Humidity Sensor](./humiture/README.md)
 
+- [Ambient Light Sensor](./light-sensor/README.md)

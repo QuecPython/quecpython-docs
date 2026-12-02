@@ -7,11 +7,11 @@ Quecpython LVGL is a powerful tool with beautiful interfaces, low resource consu
 ## Contents
 
 - [LVGL](./lvgl.md)
-- [LVGL - Application Scenarios](./lvgl_application_scenarios.md)
+- [LVGL - Workflow](./lvgl_flow.md)
 - [LVGL - Widgets](./lvgl_control.md)
 - [LVGL - Demo](./lvgl_demo.md)
-- [LVGL - Workflow](./lvgl_flow.md)
 - [LVGL - Font Library](./lvgl_fontlib.md)
-- [LVGL - Notice for Use](./lvgl_notes.md)
 - [LVGL-UI Tool](./lvgl_ui_tool.md)
+- [LVGL - Application Scenarios](./lvgl_application_scenarios.md)
+- [LVGL - Notice for Use](./lvgl_notes.md)
 - [Startup Logo](./startup_logo.md)

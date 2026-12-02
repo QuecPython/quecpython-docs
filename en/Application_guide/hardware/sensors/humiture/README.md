@@ -182,4 +182,4 @@ Download the experimental code to the module and run it. You can use objects wit
 
 ## Contents
 
-- [HDC1080](./HDC1080.md)
+- [HDC1080](./hdc1080.md)

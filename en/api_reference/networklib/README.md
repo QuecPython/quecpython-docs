@@ -12,6 +12,5 @@ This article describes the modules in the QuecPython web application library.
 - [uwebsocket - websocket client](./uwebsocket.md)
 - [uping - Sends ping packets](./uping.md)
 - [ntptime - Network Time synchronization](./ntptime.md)
-- [lwm2m - Light Weight Machine-To-Machine](./Lwm2m.md)
 - [ftp - ftp client](./ftp.md)
-
+- [lwm2m - Light Weight Machine-To-Machine](./Lwm2m.md)
