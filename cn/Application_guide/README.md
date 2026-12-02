@@ -74,10 +74,11 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
 - [QPYcom 使用教程](dev-tools/QPYcom/README.md)
 - [Thonny IDE 使用教程](dev-tools/Thonny.md)
 - [DTU Tool 使用教程](dev-tools/DTU-Tool.md)
+- [OpenClaw 技能配置和使用教程](dev-tools/Openclaw.md)
 - [产测工具使用教程](dev-tools/FactoryTool.md)
 - [各平台Log工具使用教程](dev-tools/LogTool/README.md)
-- [OpenClaw 技能配置和使用教程](dev-tools/Openclaw.md)
 - [VSCode 插件使用教程](dev-tools/VSCode-Plugin-quecpython.md)
+- [QMulti_DL 批量烧录工具使用教程](dev-tools/QMulti-DL.md)
   </details>
 
 <details>
@@ -104,6 +105,10 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
 - [基于EG912U的Smart meter解决方案](solutions/meter-box/README.md)
 
 - [基于BG95M3的Smart Tracker解决方案](solutions/tracker_box(BG95M3)/README.md)
+
+- [SensorHub](solutions/SensorHub/README.md)
+
+- [DTU(基于EG912U核心板)](solutions/DTU-EG912U/README.md)
 
 - [公网对讲机](solutions/poc/README.md)
 
