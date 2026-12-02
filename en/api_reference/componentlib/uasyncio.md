@@ -1,4 +1,4 @@
-#  uasyncio  – Asynchronous I/O Scheduler
+# uasyncio – Asynchronous I/O Scheduler
 
 `uasyncio` is an asynchronous I/O library in MicroPython, also a lightweight subset of `asyncio` . It provides abstractions similar to coroutines and event loops in the standard library for running multiple coroutines concurrently and managing the execution and suspension of coroutines. `uasyncio` , with a small code size and low memory footprint, is suitable for embedded systems and resource–constrained devices. It provides a set of APIs and tools to create and manage coroutines, network and protocol–related classes that support asynchronous I/O.
 
