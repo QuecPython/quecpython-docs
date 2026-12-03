@@ -14,7 +14,7 @@ Before introducing dual SIM functionality, let's briefly explain what standby an
 
 Dual SIM Single Standby (DSSS) refers to the UE that supports two SIM cards but can only use RF resources from one SIM card at any given time. When SIM card 1 is using RF resources, whether in standby or connected state, SIM card 2 cannot use RF resources and is considered to be in a powered-off state from the network's perspective.
 
-![](../../media/network-comm/sim/双卡单待.png)
+![](../../media/network-comm/sim/dual-sim-single-standby.png)
 
 ## Dual SIM Dual Standby
 
@@ -24,13 +24,13 @@ Dual SIM dual standby (DSDS) refers to the UE that supports two SIM cards and al
 
 In DSDS-SA mode, the device has only one set of RF resources that both SIM cards share. When one SIM card is in a connected state (making calls or using data services), the other SIM card cannot enter the connected state and cannot make calls or use data services. In other words, although both SIM cards are in standby state and can receive paging messages, only one active connection is allowed at a time. This mode is currently the most common dual SIM dual standby mode.
 
-![](../../media/network-comm/sim/双卡双待单通.png)
+![](../../media/network-comm/sim/dual-sim-dual-standby-single-pass.png)
 
 ### Dual SIM Dual Standby Dual Active
 
 Some devices have two sets of RF resources, with each SIM card using one set independently without affecting each other. In this type of device, both SIM cards can be in standby state simultaneously and can even be in a connected state at the same time. This means that one SIM card can be making calls or using data services while the other SIM card can also be using data services or making calls. This is known as dual SIM dual standby dual active mode.
 
-![](../../media/network-comm/sim/双卡双待双通.png)
+![](../../media/network-comm/sim/dual-sim-dual-standby-dual-pass.png)
 
 Although dual SIM dual standby dual active mode offers powerful functionality, it consumes more power due to the simultaneous use of two sets of RF resources, and the device cost is also higher. Therefore, this mode is not widely used.
 

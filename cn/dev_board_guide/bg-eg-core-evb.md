@@ -23,7 +23,7 @@ QuecPython BG&EG 系列核心板(PH-7(C4-P02))是专门针对 QuecPython 制造�
 
  开发板的功能主要组件、接口布局见下图。
 
-![](./media/bg-eg-core-evb/bg95核心板实物图.png)
+![](./media/bg-eg-core-evb/bg95-core-board-photo.png)
 
 - 充电与 USB：插入 Type-C 接口连接USB时，默认开启充电功能，且无法关闭，不使用充电功能无需理会。
 - GNSS：GNSS功能依模组型号而定，以BG95为例，核心板默认使用有源天线，且已默认开启对有源天线的供电。
@@ -41,7 +41,7 @@ QuecPython BG&EG 系列核心板(PH-7(C4-P02))是专门针对 QuecPython 制造�
 
 开发板主要管脚布局见下图
 
-![](./media/bg-eg-core-evb/bg95核心板pin定义.png)
+![](./media/bg-eg-core-evb/bg95-core-board-pin-definition.png)
 
 ## 快速入门
 

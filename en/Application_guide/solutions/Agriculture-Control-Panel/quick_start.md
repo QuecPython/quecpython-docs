@@ -153,7 +153,7 @@ This screen includes common equipment controls in agriculture. Including ventila
 
 The system settings screen is a key component for users to configure and personalize their agricultural management system, allowing them to adjust various system parameters to meet specific needs and preferences. Through these settings, users can ensure the efficient operation of the system while meeting their personal preferences and operating habits.
 
-<img src="../../media/solutions/Agriculture-Control-Panel/UI_Local _Settings_Interface.png" style="zoom: 115%;display: block; margin: 0 auto;" />	
+<img src="../../media/solutions/Agriculture-Control-Panel/ui-local-settings-interface.png" style="zoom: 115%;display: block; margin: 0 auto;" />	
 
 This screen includes the following functions:
 1. About this machine

@@ -2,7 +2,7 @@
 
 蜂窝无线网卡的初始化，需要经历如下几个阶段：
 
-![无线网卡初始化流程](../../../media/network-comm/nic/cellular/网卡初始化流程.png)
+![无线网卡初始化流程](../../../media/network-comm/nic/cellular/nic-init-flow.png)
 
 ## 硬件初始化
 
@@ -37,11 +37,11 @@ OK
 
 步骤2：在电脑上打开QPYcom工具，选择AT端口，按照图中所示选择配置参数并打开端口。
 
-![AT查询网络注册状态](../../../media/network-comm/nic/cellular/QPYcom打开AT口.png)
+![AT查询网络注册状态](../../../media/network-comm/nic/cellular/qpycom-open-at-port.png)
 
 步骤3：发送AT查询指令，确认网络注册状态。
 
-![网络注册成功](../../../media/network-comm/nic/cellular/AT查询网络注册成功.png)
+![网络注册成功](../../../media/network-comm/nic/cellular/at-query-network-registration-success.png)
 
 
 
@@ -53,7 +53,7 @@ OK
 
 步骤2：在电脑上打开QPYcom工具，打开QuecPython的REPL命令端口（图示的 NMEA Port），进入到交互模式。
 
-![打开QPYcom](../../../media/network-comm/nic/cellular/QPYcom打开REPL.png)
+![打开QPYcom](../../../media/network-comm/nic/cellular/qpycom-open-repl.png)
 
 步骤3：在命令交互行，按照如下方式调用API查询注网状态。
 
@@ -62,7 +62,7 @@ import net
 net.getState()
 ```
 
-![注网状态查询](../../../media/network-comm/nic/cellular/API查询网络注册成功.png)
+![注网状态查询](../../../media/network-comm/nic/cellular/api-query-network-registration-success.png)
 
 当`net.getState`的返回值中，图中红框标注的参数值为`1`或者`5`的时候，表示网络注册成功。`1`表示注册的是归属地网络，`5`表示的注册的是漫游网络。
 
@@ -86,7 +86,7 @@ dataCall.getInfo(profileID, ipType)
 
 第一个参数`profileID`表示哪一路网卡，第二个参数`ipType`表示IP协议类型。由于QuecPython默认开机自动激活第一路蜂窝无线网卡，并且使用的IP协议类型为IPv4，所以查询时，`profileID`取值为1，`ipType`取值为0。
 
-![拨号信息查询](../../../media/network-comm/nic/cellular/API查询拨号结果.png)
+![拨号信息查询](../../../media/network-comm/nic/cellular/api-query-dial-result.png)
 
 当`dataCall.getInfo`方法的返回值中，网卡激活状态为`1`，并且IP不为`0.0.0.0`，说明网卡激活成功。
 

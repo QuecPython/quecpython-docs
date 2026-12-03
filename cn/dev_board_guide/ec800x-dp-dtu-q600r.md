@@ -24,7 +24,7 @@ EC800X_DP-DTU-Q600R 系列开发板是一款使用 LTE CAT1 网络的 DTU 开发
 
 ## 开发板渲染图
 
-![](./media/ec800x-dp-dtu-q600r/渲染图.png)
+![](./media/ec800x-dp-dtu-q600r/render.png)
 
 ## 资料下载
 

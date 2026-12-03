@@ -22,7 +22,7 @@ QuecPython_EC600X/EC800X 核心板是专门针对 QuecPython 制造的、最小�
 
 开发板的功能主要组件、接口布局见下图
 
-![](./media/ec600x-ec800x-core-evb/核心板-产品功能.png)
+![](./media/ec600x-ec800x-core-evb/core-board-product-features.png)
 
 ## **资料下载**
 
@@ -36,13 +36,13 @@ QuecPython_EC600X/EC800X 核心板是专门针对 QuecPython 制造的、最小�
 
 开发板主要管脚布局见下图
 
-![](./media/ec600x-ec800x-core-evb/核心板-锵.png)
+![](./media/ec600x-ec800x-core-evb/core-board-qiang-pinout.png)
 
-![](./media/ec600x-ec800x-core-evb/核心板-轩.png)
+![](./media/ec600x-ec800x-core-evb/core-board-xuan-pinout.png)
 
-![](./media/ec600x-ec800x-core-evb/核心板-熵.png)
+![](./media/ec600x-ec800x-core-evb/core-board-shang-pinout.png)
 
-![](./media/ec600x-ec800x-core-evb/核心板-宇.png)
+![](./media/ec600x-ec800x-core-evb/core-board-yu-pinout.png)
 
 
 ## 快速入门

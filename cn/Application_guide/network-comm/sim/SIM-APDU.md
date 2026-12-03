@@ -30,7 +30,7 @@ APDU主要起到信息传递的作用。它为设备和SIM卡之间的交互提�
 
 命令APDU由标头（command header）和主体（command body）两个部分组成。
 
-![](../../media/network-comm/sim/命令APDU-1.png)
+![](../../media/network-comm/sim/command-apdu-1.png)
 
 命令的标头是必须的字段，包含下面几个字段：
 
@@ -50,11 +50,11 @@ APDU主要起到信息传递的作用。它为设备和SIM卡之间的交互提�
 
 在ETSI协议文档中，描述如下：
 
-![](../../media/network-comm/sim/命令APDU-2.png)
+![](../../media/network-comm/sim/command-apdu-2.png)
 
 由于命令主体部分的字段都是可选的，所以按照ETSI协议文档的规定，命令APDU可以有如下4种结构：
 
-![](../../media/network-comm/sim/命令APDU-3.png)
+![](../../media/network-comm/sim/command-apdu-3.png)
 
 在ETSI协议文档中，命令APDU的字节编码规定如下：
 
@@ -99,7 +99,7 @@ APDU主要起到信息传递的作用。它为设备和SIM卡之间的交互提�
 
 响应APDU是智能卡在接收并处理完命令APDU（C-APDU）后，返回给接口设备（如读卡器或手机）的数据结构。响应APDU由数据字段和状态字段两个部分组成，其数据结构如下所示：
 
-![](../../media/network-comm/sim/响应APDU数据结构.png)
+![](../../media/network-comm/sim/response-apdu-structure.png)
 
 数据字段是可选的，这部分包含了命令执行的结果数据，例如读取文件操作，那么该字段包含的就是读取的文件内容。数据字段的长度是可变的。在C-APDU中，有一个可选的字段叫做Le，用来指定预期的响应数据长度。如果C-APDU没有包含Le字段，那么R-APDU的数据字段可以是任意长度。当然，实际的数据长度还取决于命令的类型和执行结果。比如，如果C-APDU是一个读文件的命令，那么R-APDU的数据字段会包含读取到的文件数据，长度取决于文件的大小以及Le字段的值。如果文件的大小超过了Le字段的值，那么只返回前Le字节的数据。如果文件的大小小于Le字段的值，那么返回整个文件的数据。
 
@@ -107,7 +107,7 @@ APDU主要起到信息传递的作用。它为设备和SIM卡之间的交互提�
 
 在ETSI协议文档中，关于响应APDU的描述如下：
 
-![](../../media/network-comm/sim/响应APDU组成.png)
+![](../../media/network-comm/sim/response-apdu-composition.png)
 
 下面仅列出一些常见的响应APDU状态值说明，如用户希望了解更多，请参考ISO 7816标准协议和ETSI TS 102 221协议文档：
 

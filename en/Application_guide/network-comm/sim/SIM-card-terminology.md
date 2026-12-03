@@ -42,7 +42,7 @@ PUK and PUK2 are concepts related to SIM card security, and their main function 
 
 PIN/PIN2/PUK/PUK2 are usually directly marked on the full-size SIM card. If users need to know this information for the SIM card they are using, they can check the full-size SIM. If there is no marking on the full-size SIM or the it is lost, users need to contact the operator for confirmation.
 
-![](../../media/network-comm/sim/SIM卡PIN-PUK码位置.png)
+![](../../media/network-comm/sim/sim-pin-puk-code-location.png)
 
 ## Ki
 

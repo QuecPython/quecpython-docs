@@ -20,7 +20,7 @@
 
 按照下图进行硬件连接：
 
-![](../../media/solutions/tracker/连线.png)
+![](../../media/solutions/tracker/wiring.png)
 
 1. 将 LTE 天线连接至标识有 `LTE` 字样的天线连接座上
 2. 将 GNSS 天线连接至标识有 `GNSS` 字样的天线连接座上

@@ -6,7 +6,7 @@ The SIM card uses a file management system structure similar to that of a comput
 
 The structure of the SIM card file system is as follows:
 
-![](../../media/network-comm/sim/SIM卡文件系统架构.png)
+![](../../media/network-comm/sim/sim-file-system-architecture.png)
 
 As shown, the SIM card file system is a tree structure that includes the following types of files:
 
@@ -20,7 +20,7 @@ In the SIM card file system, all files (including folders) have an ID, which is 
 
 Taking USIM as an example, referring to the 3GPP TS 31.102 protocol document, the USIM file system is defined as follows:
 
-![](../../media/network-comm/sim/USIM文件系统.png)
+![](../../media/network-comm/sim/usim-file-system.png)
 
 From the above diagram, it can be seen that each file has an ID, and the uniqueness of the file ID depends on its position in the file system tree. The file IDs of all direct child files (DF or EF) under the same parent file (DF or MF) are unique and cannot be repeated. In other words, there cannot be two files with the same file ID under the same DF. However, files with the same file ID can exist in different DFs. Therefore, to uniquely identify a file, it is necessary to specify the path from MF through which DFs can be reached to this file, and this path, along with the file ID, can uniquely determine a file.
 

@@ -56,7 +56,7 @@
 
 下图是LTE网络架构中，控制面的协议栈分层结构示意。
 
-![](../../../media/network-comm/nic/cellular/控制面分层结构.png)
+![](../../../media/network-comm/nic/cellular/control-plane-layering.png)
 
 由于控制面对用户来说是无感的，并且也不是由用户来直接控制，这里不再详述。如果用户想了解更详细的情况，可以参考[3GPP TS 23401](https://www.3gpp.org/ftp/Specs/archive/23_series/23.401)协议文档的Control Plane章节。
 
@@ -66,7 +66,7 @@
 
 应用层只存在于终端设备和应用服务器中，是基于IP传输的。用户数据先经过蜂窝无线网卡的层层处理，然后通过无线接口发送到基站，再通过核心网的网关进行路由，最终达到目的地。
 
-![](../../../media/network-comm/nic/cellular/用户面分层结构.png)
+![](../../../media/network-comm/nic/cellular/user-plane-layering.png)
 
 
 
@@ -90,7 +90,7 @@
 
 如下是基于蜂窝无线网卡硬件结构的数据流向图。基于该图，可以看到，用户数据在软件上先依次经过TCP/UPD层、IP层、PDCP层、RLC层、MAC层，最终达到物理层（即蜂窝无线网卡）。当数据到达基带部分，会被编码调制，并经过射频部分处理转换为电磁波这种模拟信号，最后再经过功率放大器处理后，通过射频天线发送出去，到达基站。再结合基于蜂窝无线网络分层结构的数据流向图，数据如何从UE达到目的地的过程就很明确了。
 
-![](../../../media/network-comm/nic/cellular/硬件数据流.png)
+![](../../../media/network-comm/nic/cellular/hardware-data-flow.png)
 
 
 
@@ -98,4 +98,4 @@
 
 下面是基于蜂窝无线网络分层结构的数据和信令流程示意。
 
-![](../../../media/network-comm/nic/cellular/数据流.png)
+![](../../../media/network-comm/nic/cellular/data-flow.png)

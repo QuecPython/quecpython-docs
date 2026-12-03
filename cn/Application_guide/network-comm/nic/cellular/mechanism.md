@@ -20,7 +20,7 @@ QuecPython蜂窝无线网卡的处理机制主要包括如下3个部分：
 
 * 阶段3：前面两个阶段主要是参数配置，这个阶段是实际的网卡激活操作。
 
-![](../../../media/network-comm/nic/cellular/QuecPython网卡激活机制.png)
+![](../../../media/network-comm/nic/cellular/quecpython-nic-activation-mechanism.png)
 
 下面将结合上述流程图来详细介绍QuecPython蜂窝无线网卡的各种处理机制。
 
@@ -66,7 +66,7 @@ QuecPython蜂窝无线网卡的处理机制主要包括如下3个部分：
 
 蜂窝无线网卡自动重连机制的基本工作原理如下：
 
-![](../../../media/network-comm/nic/cellular/自动重连基本流程.png)
+![](../../../media/network-comm/nic/cellular/auto-reconnect-flow.png)
 
 系统会监控设备与无线网络的连接状态，当网络连接断开了，引起网络异常的因素消失后，设备会自动发起附着流程（Attach procedure）重新注册到网络上。一旦注册成功，系统会按照之前的网卡配置参数重新激活网卡。
 
@@ -160,7 +160,7 @@ checkNet.waitNetworkReady(timeout)
 
 
 
-![](../../../media/network-comm/nic/cellular/checkNet机制.png)
+![](../../../media/network-comm/nic/cellular/checknet-mechanism.png)
 
 
 
@@ -250,7 +250,7 @@ if __name__ == '__main__':
 
 因此，当用户需要他们的产品能在连接公共网络（Internet）的同时，还需要能接入一些专用网络时，就需要使用到多路蜂窝无线网卡。此时需要给不同的网卡配置不同的APN，并激活这些网卡，即可实现用户需求。
 
-![](../../../media/network-comm/nic/cellular/多路蜂窝无线网卡.png)
+![](../../../media/network-comm/nic/cellular/multi-cellular-nic.png)
 
 ### 说明
 

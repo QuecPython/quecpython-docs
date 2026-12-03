@@ -24,7 +24,7 @@ SIM卡的复位分为冷复位（Cold Reset）和热复位（Warm Reset）。
 
 激活和冷复位的时序如下：
 
-![](../../media/network-comm/sim/SIM卡激活和冷复位时序.png)
+![](../../media/network-comm/sim/sim-activation-cold-reset-sequence.png)
 
 * RST引脚处于低电平状态。
 
@@ -46,7 +46,7 @@ SIM卡的复位分为冷复位（Cold Reset）和热复位（Warm Reset）。
 
 当SIM卡激活之后，在SIM卡没有断电的情况下，ME对SIM卡发起的复位叫热复位，其时序图如下：
 
-![](../../media/network-comm/sim/SIM卡热复位时序.png)
+![](../../media/network-comm/sim/sim-warm-reset-sequence.png)
 
 
 
@@ -60,7 +60,7 @@ SIM卡的复位分为冷复位（Cold Reset）和热复位（Warm Reset）。
 
 ATR最多由32字节组成（不包含起始字符TS），其结构如下图所示：
 
-![](../../media/network-comm/sim/ATR帧结构.png)
+![](../../media/network-comm/sim/atr-frame-structure.png)
 
 关于ATR响应帧中各字符的详细介绍说明，请参考ISO 7816-4标准文件。
 
@@ -82,7 +82,7 @@ PPS的基本流程如下：
 
 PPS的请求和响应结构，由一个初始字节PPSS、一个格式字节PPS0、三个可选参数字节PPS1、PPS2、PPS3和一个检查字节PCK组成。具体如下所示：
 
-![](../../media/network-comm/sim/PPS请求和响应结构.png)
+![](../../media/network-comm/sim/pps-request-response.png)
 
 
 

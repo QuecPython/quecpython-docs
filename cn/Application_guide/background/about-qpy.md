@@ -11,10 +11,10 @@ Python 是一个高层次的结合了解释性、编译性、互动性和面向�
 .. tabset:: 读取并显示键盘输入
 
     ## 使用 C 语言
-
+    
     ```c
     #include<stdio.h>
-
+    
     int main(){
         int number;
         float decimal;
@@ -22,22 +22,22 @@ Python 是一个高层次的结合了解释性、编译性、互动性和面向�
         scanf("%d", &number);
         scanf("%f", &decimal);
         scanf("%s", string);
-
+    
         printf("%d\n", number);
         printf("%f\n", decimal);
         printf("%s\n", string);
-
+    
         return 0;
     }
     ```
-
+    
     ## 使用 Python 语言
-
+    
     ```python
     number = int(input())
     decimal = float(input())
     string = input()
-
+    
     print(number)
     print(decimal)
     print(string)
@@ -46,10 +46,10 @@ Python 是一个高层次的结合了解释性、编译性、互动性和面向�
 .. tabset:: 简单的 for 循环
 
     ## 使用 C 语言
-
+    
     ```c
     #include<stdio.h>
-
+    
     int main()
     {
         for(int i = 0; i < 10; i++){
@@ -57,9 +57,9 @@ Python 是一个高层次的结合了解释性、编译性、互动性和面向�
         }
     }
     ```
-
+    
     ## 使用 Python 语言
-
+    
     ```python
     for i in range(0, 10):
         print(i)
@@ -80,7 +80,7 @@ MicroPython 是 Python 语言的精简高效实现，可理解为一个可以运
 .. details:: 关于解释器
 
     解释器（Interpreter）是一个和编译器（Compiler）相对的概念。作为一种解释型语言，Python 的源码是在运行中（而非运行前）被转换为机器可识别和执行的二进制形式。实现这一流程的工具称为解释器。
-
+    
     <center>
         <img src="../media/background/about-qpy/compiler-and-interpreter.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:80%;">
         <br>
@@ -88,15 +88,15 @@ MicroPython 是 Python 语言的精简高效实现，可理解为一个可以运
             解释型语言和编译型语言的执行流程差异
         </div>
     </center>
-
+    
     对于初学者而言，解释器可以粗略地理解为 Python 脚本的运行环境。目前，在电脑端，CPython 是最为常用的 Python 解释器。绝大部分资料和工具中涉及的“Python”默认指的就是 CPython。在嵌入式领域，除了 MicroPython，CircuitPython、PikaPython 等解释器也受到国内开发者的欢迎。
-
+    
     关于 Python 代码执行机制的更多讲解，可以参考 [编译器与解释器的区别和工作原理](https://zhuanlan.zhihu.com/p/39141067)、[浅谈字节码 + 虚拟机](https://blog.csdn.net/qq_39478403/article/details/106298611) 等在线资料，或是阅读 Python 的专业书籍。
 
 .. details:: 关于 REPL
 
     REPL，全称 Read-Eval-Print Loop，即“读取-求值-输出”循环，是一种简单的交互式编程环境。REPL 通常会提供一个 CLI（Command-Line Interface，命令行界面），接收用户的输入，解析并执行后，再将结果返回给用户。从功能和使用方法上，它类似于 Windows 的命令提示符（CMD）或 macOS / Linux 的 Shell。
-
+    
     <center>
         <img src="../media/background/about-qpy/python-repl.gif" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:70%;">
         <br>
@@ -104,7 +104,7 @@ MicroPython 是 Python 语言的精简高效实现，可理解为一个可以运
             Python 的 REPL 环境
         </div>
     </center>
-
+    
     REPL 的优势在于可以使得探索性的编程和调试更加便捷，因为“读取-求值-输出”循环通常会比经典的“编辑-编译-运行-调试”模式要更加方便快捷。REPL 对于学习一门新的编程语言具有很大的帮助，因为它能立刻对初学者的尝试做出回应。
 
 <center>

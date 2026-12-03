@@ -30,7 +30,7 @@ SIM卡实际是装有微处理器的芯片卡，它的是根据ISO 7816标准来
 
 其硬件架构大致如下：
 
-![](../../media/network-comm/sim/SIM卡硬件架构.png)
+![](../../media/network-comm/sim/sim-hardware-architecture.png)
 
 
 

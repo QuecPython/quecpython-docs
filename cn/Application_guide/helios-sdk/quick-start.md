@@ -66,7 +66,7 @@ sudo apt install p7zip-full git make python3
 - 灰色：编译生成的文件夹，可被清除
 - 黑色：注释信息
 
-![](../media/helios-sdk/quick-start/SDK目录结构.png)
+![](../media/helios-sdk/quick-start/sdk-directory-structure.png)
 
 ## 5. 应用代码编写
 
