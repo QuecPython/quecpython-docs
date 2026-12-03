@@ -190,7 +190,7 @@ The dump capture tool used by ECX00U is the same as the log capture tool, which 
 
 ![](../media/system/exceptional-handling/unisoc_usb.png)
 ![](../media/system/exceptional-handling/cooltool1.png)
-Then, select "**Activate Tracer**" from the Plugins dropdown menu to start the Trace tool plugin, and click the green arrow on the Tracer toolbar. If there is log output, it means that the module has successfully connected to the log tool.
+Then, select **Activate Tracer** from the Plugins dropdown menu to start the Trace tool plugin, and click the green arrow on the Tracer toolbar. If there is log output, it means that the module has successfully connected to the log tool.
 
 ![](../media/system/exceptional-handling/cooltool2.png)
 ![](../media/system/exceptional-handling/cooltool3.png)

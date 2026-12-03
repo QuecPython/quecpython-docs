@@ -199,7 +199,7 @@ Moreover, if the CPU owns certain cache and the DMA transmission speed is adequa
 
 Operating process 
 
-1. **Inquiry and Authorize **：
+1. **Inquiry and Authorize**：
    - When a peripheral such as hard disk controller shall exchange data with memory, it will deliver one DMA request (DRQ as well) to DMA controller. 
    - Once the request is received by DMA controller, it will execute data transmission when the system bus is in idle state. 
    - Once prepared, the DMA controller will send a DMA Grant (DACK) to CPU, which will make the CPU paused after the current command is executed and release bus control. 

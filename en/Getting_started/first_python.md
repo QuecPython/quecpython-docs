@@ -44,7 +44,7 @@ The display of `helloworld.py` in the `usr` directory on the right side indicate
 
 **Method 2:** Transfer via Tool Buttons
 
-Click the "**+**" button on the right side to transfer the file.
+Click the **+** button on the right side to transfer the file.
 
 <img src="media/readme/QPYcom6.jpg" alt="image-2021081301" style="zoom:150%;" />
 

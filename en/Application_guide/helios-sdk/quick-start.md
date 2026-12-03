@@ -24,7 +24,7 @@ Download the toolchain installation package [helios-toolchain.exe](https://githu
 
 **Step 2: Install Toolchain**
 
-Run helios-toolchain.exe as an administrator, as shown in the following figure, and click "**Install**" to install the toolchain.
+Run helios-toolchain.exe as an administrator, as shown in the following figure, and click **Install** to install the toolchain.
 
 ![](../media/helios-sdk/quick-start/helios_install.png)
 
@@ -167,7 +167,7 @@ At this point, the application code is complete.
 
 **Step 1: Check the usage of the compilation commands**
 
-In the command line started in the SDK directory, type `helios` and press "**Enter**" to view the usage of the helios command.
+In the command line started in the SDK directory, type `helios` and press **Enter** to view the usage of the helios command.
 The output is as follows:
 
 ```
@@ -186,7 +186,7 @@ These are common commands used in various situations:
 
 **Step 2: Compile the firmware**
 
-Taking the EC200UEU_AB module as an example, type the following command in the command line and press  "**Enter**":
+Taking the EC200UEU_AB module as an example, type the following command in the command line and press  **Enter**:
 ```
 helios make sample @EC200UEU_AB EC200UEUABR03A01M08
 ```
@@ -197,7 +197,7 @@ helios make sample @EC200UEU_AB EC200UEUABR03A01M08
 - `@EC200UEU_AB`: Specify the target module model, which can be omitted. The default value is `@EC200UCN_AA`.
 - `EC200UEUABR03A01M08`: Firmware version name, which can be omitted. The default value is the root directory name of the specified application code.
 
-To clean the compilation target, type the following command in the command line and press "**Enter**":
+To clean the compilation target, type the following command in the command line and press **Enter**:
 ```
 helios clean
 ```
@@ -228,7 +228,7 @@ Open the Device Manager on the PC. In this example, the Debug serial port number
 
 Here takes SecureCRT as an example. Click the icon of quick connect button in the following figure to open the "Quick Connect" window.
 Click the drop-down menu of the "Port" option and select COM20. Strictly follow the configuration in the figure for other parameters.
-Click the "**Connect**" button in the lower right corner to open the serial port.
+Click the **Connect** button in the lower right corner to open the serial port.
 
 ![](../media/helios-sdk/quick-start/image_1f5acgsin1aaq1n9fm9n173rfejm.png)
 

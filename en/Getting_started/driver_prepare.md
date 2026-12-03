@@ -27,13 +27,13 @@ The "device driver" is a special program that allows the PC to communicate with 
 
 Before installation, please check if the device is powered on. If there are no new ports in the device manager, it indicates that the device is not powered on. You can try to power on the device by long-pressing the PWRKEY button.
 
-After downloading, unzip the driver package, find **"setup.exe"** or **"setup.bat"** and double-click to run it. After installation, open the "Device Manager" and you can see that the yellow exclamation mark in the port has disappeared, indicating that the installation is successful and your PC can communicate with the device normally.
+After downloading, unzip the driver package, find **setup.exe** or **setup.bat** and double-click to run it. After installation, open the "Device Manager" and you can see that the yellow exclamation mark in the port has disappeared, indicating that the installation is successful and your PC can communicate with the device normally.
 
 *It is normal for devices such as <font color='red'>Mobile ECM Network Adapter</font> or <font color='red'>CDC Ethernet Control Model (ECM)</font> to not be recognized, which does not affect firmware download and subsequent development and can be ignored.*
 
-Right-click to open **"My Computer"** — select **"Computer Management"** — select **"Device Manager"**, and then select **"Ports"** in the "Device Manager".
+Right-click to open **My Computer** — select **Computer Management** — select **Device Manager**, and then select **Ports** in the "Device Manager".
 
-After opening the page by following the steps above, you can refresh the page and see whether there are ports starting with **Quectel USB**". If the ports starting with "**Quectel USB**" exist, the USB driver installation is successful.
+After opening the page by following the steps above, you can refresh the page and see whether there are ports starting with **Quectel USB**". If the ports starting with **Quectel USB** exist, the USB driver installation is successful.
 
 **After the driver is installed**
 

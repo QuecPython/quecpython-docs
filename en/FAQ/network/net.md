@@ -1,6 +1,6 @@
 # FAQ on Internet dialup
 
-### **Investigation on rejected network attachment **
+### **Investigation on rejected network attachment**
 - When the error message is "No suitable cells in tracking area", the SIM card may be in debt or there may be occasional network exception.
 
 - When the error message is "EPS services not allowed in this PLMN", it may camp to a network excluded from the main operators.
@@ -9,14 +9,14 @@
 
 - When the error is "illegal UE or illegal ME", it may be caused by incorrect IMEI of the module or illegal terminal.
 
-### **Investigation on rejected PDN activation **
+### **Investigation on rejected PDN activation**
 - When the error is "missing or unknown APN", it is caused by the incorrect APN configured in the PDN activation request.
 
 - When the error is "requested service option not subscribed", that means the network does not support this type of PDN activation request, or the UE does not subscribe to the service. For example, the VoLTE service is not activated in SIM card while the VoLTE PDN activation request is initiated.
 
 - When the error is "multiple PDN connections for a given APN not allowed", that means the network only supports single default load and does not support multiple loads.
 
-### <span id="label1">**In automatic mode, if LTE, 3G, and 2G cannot find a network, what is the module's processing logic, such as time interval and attempt counts? **</span>
+### <span id="label1"> **In automatic mode, if LTE, 3G, and 2G cannot find a network, what is the module's processing logic, such as time interval and attempt counts?** </span>
 - Scenario 1: The network deregisters from the network registration state and enters a non-coverage area or no signal. At this time, it will enter the OOS stage (out of service)
   Solution: Search the network every 30 seconds for 10 times in the first stage, ; if it fails, search the network every 45 seconds for 10 time again; if it still does not work in second stage, search the network every 60 seconds without stop.
   
@@ -49,7 +49,7 @@ The logic of cell reselection is as follows:
 
 > RRC is always in the connected state, which will occur generally when business is being performed (such as data transmission) all the time.
 
-### **Investigation on failed or slow network registration and network attachment. **
+### **Investigation on failed or slow network registration and network attachment.**
 
 - Call the [`sim.getStatus()`](../../api_reference/iotlib/sim.md#sim.getStatus) to check whether the SIM card is identified.
 - Check whether the SIM card is in debt and whether the flow runs out [The 4G module will be registered to 2G network instead of 4G network]. [For other situations, please consult the SIM card operator]

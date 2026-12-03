@@ -115,7 +115,7 @@ If it is an old version of the firmware, the firmware file format may not end wi
 Click the **drop-down arrow to the right** of "Download script" and select "Download FW" 
 - <font color='red'>**Step 4: Start Firmware Burning**</font>
 
-Click on **"Download FW"** to start downloading the firmware. During the download process, a progress bar and percentage will be displayed. Once the download is complete, a pop-up window will prompt you that the download was successful. 
+Click on **Download FW** to start downloading the firmware. During the download process, a progress bar and percentage will be displayed. Once the download is complete, a pop-up window will prompt you that the download was successful. 
 ![](./media/readme/firmware.gif)
 
 
@@ -168,7 +168,7 @@ Download the above edited file to the module via QPYcom and run it.
 First, select the communication port of the module, and then click the "Open Serial Port" button. 
 - <font color='red'>**Step 2: Download via the tool buttons**</font>
 
-Files can be uploaded and deleted through the "**+**" and "**-**" buttons on the right side of the file page. 
+Files can be uploaded and deleted through the **+** and **-** buttons on the right side of the file page. 
 - <font color='red'>**Step 3: Download by Dragging**</font>
 
 You can also drag the local files displayed on the left side of the file page directly into the module on the right side (folders can also be dragged). 
@@ -207,7 +207,7 @@ example.exec("/usr/work.py")  # filePath is the path of the script file to be ex
 ```
 - <font color='red'>**Step 3: Execute the script through the GUI tool**</font>
 
-Or execute the script file through the "**Execute**" button on the QPYcom file page. Select the script file to be executed on the file page of the tool and then click the "**▷**" button.
+Or execute the script file through the **Execute** button on the QPYcom file page. Select the script file to be executed on the file page of the tool and then click the **▷** button.
 The execution result is shown in the figure. Observe the changes of the WORK indicator light. 
 
 ![](./media/ec800g_hua_dtu/work.png)

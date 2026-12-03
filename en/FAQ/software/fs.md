@@ -28,12 +28,12 @@ The Unisoc 8910 platform supports mounting SDIO-SD cards.
 - The built-in file system type of ECxxxU series modules is littlefs 1.x.
 
 
-### **What will happen if the unclosed files are deleted directly or the power is turned off? **
+### **What will happen if the unclosed files are deleted directly or the power is turned off?**
 
 
 If the unclosed files are deleted directly or the system is powered off at this time, file fragments will appear. There is currently no script to clean up these file fragments.
 
-### **Is there anything we need to pay attention to regarding flash life? **
+### **Is there anything we need to pay attention to regarding flash life?**
 
 Minimize write operations in the file system. It is best to perform data synchronization processing before writing data. Do not write the same data repeatedly.
 

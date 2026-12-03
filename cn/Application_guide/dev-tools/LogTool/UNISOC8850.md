@@ -212,13 +212,13 @@ ArmLogel工具会自动抓取并保存pcap文件，并将pcap文件保存在用�
 
 ## 常见问题
 
-**问题1：**ArmLogel工具打开后，没有看到“Traces”窗口。
+**问题1**：ArmLogel工具打开后，没有看到“Traces”窗口。
 
 如果用户打开ArmLogel工具后，没有看到“Traces”窗口，可以手动打开。点击菜单栏的“View”选项，在弹出的下拉窗口中，依次点击“Common”——>"Traces"，即可显示“Traces”窗口。
 
 
 
-**问题2：**点击菜单栏的“Capture Log”按钮后，该按钮已经变成绿色，但是“Traces”窗口看不到任何的AP Log输出。
+**问题2**：点击菜单栏的“Capture Log”按钮后，该按钮已经变成绿色，但是“Traces”窗口看不到任何的AP Log输出。
 
 AP Log默认是从USB端口输出，对于ArmLogel工具来说，即从"Quectel USB DIAG Port"端口输出。如果用户之前通过相关AT将AP Log输出切换到了物理串口的Debug串口，就会出现“Capture Log”按钮已经变成绿色，但是“Traces”窗口看不到任何的AP Log输出的现象。此时，用户可以按照下面步骤进行操作：
 

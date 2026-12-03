@@ -194,7 +194,7 @@ QuecPython_Yttrium 开发板是专为开发调试和方案演示场景设计的 
 
   ![](media/readme/driver_eg912u.png)
 
-- 下载后解压驱动压缩包，找到**"setup.exe"** 或者是**"setup.bat"**，双击运行即可，安装完之后打开设备管理器就可以看到设备管理器中端口的黄色感叹号消失了，说明安装成功，能够正常通信。
+- 下载后解压驱动压缩包，找到**setup.exe** 或者是 **setup.bat**，双击运行即可，安装完之后打开设备管理器就可以看到设备管理器中端口的黄色感叹号消失了，说明安装成功，能够正常通信。
 
 >  出现 <font color='red'>Mobile ECM Network Adapter </font>或 <font color='red'>CDC Ethernet Control Modle (ECM) </font>等设备未被识别属于正常现象，不影响固件烧录和后续开发，无需理会。
 
@@ -249,7 +249,7 @@ QuecPython_Yttrium 开发板是专为开发调试和方案演示场景设计的 
 
 - <font color='red'>**Step1：选择固件**</font>
 
-首先确保模组连接正常并已开机，打开解压后的FlashTools.exe工具进入下载页面，点击**"Browse..."**选择解压后的quec_download_usb.ini固件
+首先确保模组连接正常并已开机，打开解压后的FlashTools.exe工具进入下载页面，点击 **Browse...** 选择解压后的quec_download_usb.ini固件
 
 - <font color='red'>**Step2：进入烧录模式**</font>
 
@@ -314,7 +314,7 @@ print("hello world")
 
 - <font color='red'>**Step2：通过工具按钮下载**</font>
 
-可以通过文件页面右侧上面的 "**+**","**-**" 按钮来上传和删除文件
+可以通过文件页面右侧上面的 **+**, **-** 按钮来上传和删除文件
 
 - <font color='red'>**Step3：通过拖拽形式下载**</font>
 
@@ -361,7 +361,7 @@ example.exec("/usr/helloworld.py") # filePath为要执行的脚本文件路径
 
 - <font color='red'>**Step3：通过GUI工具执行脚本**</font>
 
-或者通过QPYcom文件页面 **执行** 按钮执行脚本文件,在工具的文件页面选择要执行的脚本文件然后点击 "**▷**"按钮
+或者通过QPYcom文件页面 **执行** 按钮执行脚本文件,在工具的文件页面选择要执行的脚本文件然后点击 **▷** 按钮
 
 执行结果如图
 

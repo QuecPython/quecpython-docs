@@ -114,17 +114,17 @@ Edit the testing script ***module_test.py*** and the configuration file ***sort_
 
 **Step 2**: Open Factory Tool and select test scripts and configuration files
 
-After opening the tool, click "**Load**" to select the edited test code and configuration file. If a serial port is detected, the test item name and test method will be displayed under that serial port.
+After opening the tool, click **Load** to select the edited test code and configuration file. If a serial port is detected, the test item name and test method will be displayed under that serial port.
 
 ![1692599729648](../media/dev-tools/FactoryTool/1692599729648.jpg)
 
 **Step 3**: Start testing
 
-- Click "**Start All**": Start testing all imported modules.
+- Click **Start All**: Start testing all imported modules.
 
-- Click "**Start**": Start testing the corresponding module.
+- Click **Start**: Start testing the corresponding module.
 
-If it is a manual test, a pop-up window will prompt whether the test is successful. The tester can manually click "**Yes/No**" to confirm the result.
+If it is a manual test, a pop-up window will prompt whether the test is successful. The tester can manually click **Yes/No** to confirm the result.
 ![1692599919725](../media/dev-tools/FactoryTool/1692599919725.jpg)
 
 **Step 4**: View test results

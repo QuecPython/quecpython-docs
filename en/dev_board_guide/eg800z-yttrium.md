@@ -217,7 +217,7 @@ The board features 4 functional buttons and 2 status LEDs:
 2. **Burning Steps**:
    - Open QPYcom, go to the download page, and click **Create** to set up a new firmware project.
    - Select the `.bin` firmware file for your module model.
-   - Set the download mode to **"Download FW"**.
+   - Set the download mode to **Download FW**.
    - Click **Download FW** to start burning. A progress bar will show the status, and a dialog will confirm completion.
 
 ### REPL Debugging
@@ -260,7 +260,7 @@ Download the file to the module using QPYcom and run it.
 ![download_script1](./media/readme/download_script2.jpg)
 
 - Create a user project and add your script files in the "User Script" area.
-- Set the download mode to **"Download Script"** and click to start. A progress bar will show the download status.
+- Set the download mode to **Download Script** and click to start. A progress bar will show the download status.
 
 ### Running Scripts
 

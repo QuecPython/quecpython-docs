@@ -361,7 +361,7 @@ When using GUI Guider software to design the top information display bar of the 
 - **component**: container，chart ，label。
 - **Chart Style**: Use a line graph to display historical data trends of temperature and humidity.
 - **Timing**: Provide options to view data from different time periods, such as day, week, and month.
-- **Interactivity **: Allow users to hover or click on points on the chart to view specific data points.
+- **Interactivity**: Allow users to hover or click on points on the chart to view specific data points.
 
 When using GUI Guider to design the temperature history curve on the lower left side of the smart agriculture graphical interface, layout the label` Chart and container components. These components will collectively form a chart area displaying temperature trends. The following are specific design instructions:
 
@@ -403,7 +403,7 @@ When designing the environmental parameter display on the upper right side of th
 - **component**: container，label，table。
 - **list view**: Display recent alerts and warnings in the form of a list or log.
 - **priority indication**: Use color coding or icons to indicate the priority or severity of alarms.
-- **interactivity **: Allow users to click on the alarm to obtain more details or confirm and clear notifications.
+- **interactivity**: Allow users to click on the alarm to obtain more details or confirm and clear notifications.
 
 When using GUI Guider software to design the lower right alarm information area of the smart agriculture graphical interface, you can use `label` `container` and `table` components are used to effectively display alarm titles and specific alarm information. This area will provide users with critical security and system status updates. The following is a detailed design process:
 

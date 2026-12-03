@@ -134,7 +134,7 @@ See the parameter of `dataCall.setPDPContext` method for the tuple parameter.
 
 
 
-**Example: **
+**Example:**
 
 ```python
 >>> import dataCall

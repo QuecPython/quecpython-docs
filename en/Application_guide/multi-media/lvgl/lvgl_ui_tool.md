@@ -25,23 +25,23 @@ Once you have installed GUI Guider correctly, you can start designing your GUI. 
 
 ### Create a Project
 
-Open GUI Guider and select "**Create a new project**" on the interface below.
+Open GUI Guider and select **Create a new project** on the interface below.
 
 ![guiguider1](../../media/multi-media/lvgl/guiguider1.png)
 
-Select "**V8.3.5**" and click "**Next >**".
+Select **V8.3.5** and click **Next >**.
 
 ![guiguider2](../../media/multi-media/lvgl/guiguider2.png)
 
-Select "**Simulator**".
+Select **Simulator**.
 
 ![guiguider3](../../media/multi-media/lvgl/guiguider3.png)
 
-Select a template. You can choose according to your needs, such as player, label and dashboard. After selecting, click "**Next >**".
+Select a template. You can choose according to your needs, such as player, label and dashboard. After selecting, click **Next >**.
 
 ![guiguider4](../../media/multi-media/lvgl/guiguider4.png)
 
-On the right side of the window, enter the "Project Name" and select the "Project Directory". Choose "**16bit**" for color depth and select the resolution based on the actual resolution of your LCD. After completing the information, click "**Create**" to create the project.
+On the right side of the window, enter the "Project Name" and select the "Project Directory". Choose **16bit** for color depth and select the resolution based on the actual resolution of your LCD. After completing the information, click **Create** to create the project.
 
 ![guiguider5](../../media/multi-media/lvgl/guiguider5.png)
 
@@ -49,7 +49,7 @@ On the right side of the window, enter the "Project Name" and select the "Projec
 
 After creating the project, you will enter the UI design page. Here are the introductions to several main areas:
 
-- On the left side of the tool interface, under "Layers", the "Screen" section lists the UIs you have created. You can click "**+**" to create a new interface.
+- On the left side of the tool interface, under "Layers", the "Screen" section lists the UIs you have created. You can click **+** to create a new interface.
 - On the left side of the tool interface, under "Layers", the "Widgets" section lists the widgets of the currently edited UI.
 - In the middle of the tool interface, the left side of the "UI editor" is the widget library that can be dragged and dropped. Click the "Expand" icon below to expand all the widgets.
 - In the middle of the tool interface, the main part of the "UI editor" is the currently edited UI.
@@ -64,13 +64,13 @@ Please follow these steps to complete the UI design:
 
 ![guiguider7](../../media/multi-media/lvgl/guiguider7.png)
 
-If you need to add events to widgets, such as switching interfaces when clicked, select the widget to add events to, right-click anywhere, and click "**Add Event**" to open the event window, as shown below.
+If you need to add events to widgets, such as switching interfaces when clicked, select the widget to add events to, right-click anywhere, and click **Add Event** to open the event window, as shown below.
 
 ![image-20230809115014573](../../media/multi-media/lvgl/guiguider10.png)
 
 ![image-20230809115139952](../../media/multi-media/lvgl/guiguider11.png)
 
-After completing the UI design, click the triangle icon in the upper right corner and select "**Micropython**" in the drop-down list of "Simulator" to start the simulation. Check the effects and verify the events on the simulator.
+After completing the UI design, click the triangle icon in the upper right corner and select **Micropython** in the drop-down list of "Simulator" to start the simulation. Check the effects and verify the events on the simulator.
 
 ![guiguider8](../../media/multi-media/lvgl/guiguider8.png)
 
@@ -82,7 +82,7 @@ After completing the GUI design and simulation, click the button in the upper ri
 
 ![guiguider12](../../media/multi-media/lvgl/guiguider12.png)
 
-Click "**Code Viewer**" in the middle view to preview the generated code. The generated Python code is named "*gui_guider.py*" as shown below. The code is located in the "generated" directory under the project.
+Click **Code Viewer** in the middle view to preview the generated code. The generated Python code is named "*gui_guider.py*" as shown below. The code is located in the "generated" directory under the project.
 
 ![image-20230809141858481](../../media/multi-media/lvgl/guiguider13.png)
 

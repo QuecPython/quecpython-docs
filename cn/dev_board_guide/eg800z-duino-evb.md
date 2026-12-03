@@ -97,7 +97,7 @@ EG800Z QuecDuino EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Que
 
 - 打开[QuecPython官网驱动下载链接](https://www.quectel.com.cn/download-zone?cid=5)
 - 选择与模组型号匹配的驱动，该开发板搭载的模组为 EG800Z，以 EG800Z 为例，在下载页面搜索该型号的USB驱动[QuecPython_USB Driver Win10_U_G](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverU_V1.0.19.zip)点击下载，如果开发板搭载的是其他型号同样按照以上操作即可。![](media/readme/driver_eg912u.png)
-- 下载后解压驱动压缩包，找到**"setup.exe"** 或者是**"setup.bat"**，双击运行即可，安装完之后打开设备管理器就可以看到设备管理器中端口的黄色感叹号消失了，说明安装成功，能够正常通信。
+- 下载后解压驱动压缩包，找到**setup.exe** 或者是 **setup.bat**，双击运行即可，安装完之后打开设备管理器就可以看到设备管理器中端口的黄色感叹号消失了，说明安装成功，能够正常通信。
 
 >  出现 <font color='red'>Mobile ECM Network Adapter </font>或 <font color='red'>CDC Ethernet Control Modle (ECM) </font>等设备未被识别属于正常现象，不影响固件烧录和后续开发，无需理会。
 
@@ -150,7 +150,7 @@ EG800Z QuecDuino EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Que
 
 - <font color='red'>**Step1：创建项目**</font>
 
-首先确保模组连接正常并已开机，打开QPYcom工具进入下载页面，点击**"创建"**项目，新建要下载的固件项目，项目名称自定义，配置完成后持久化保存
+首先确保模组连接正常并已开机，打开QPYcom工具进入下载页面，点击 **创建** 项目，新建要下载的固件项目，项目名称自定义，配置完成后持久化保存
 
 - <font color='red'>**Step2：选择固件**</font>
 
@@ -158,11 +158,11 @@ EG800Z QuecDuino EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Que
 
 - <font color='red'>**Step3：设置下载模式**</font>
 
-单击**“Download script”**右侧的下拉选择箭头，选择**"Download FW"**
+单击 **Download script** 右侧的下拉选择箭头，选择 **Download FW**
 
 - <font color='red'>**Step4：开始烧录固件**</font>
 
-点击**"Download FW"**后，开始下载固件,下载过程会有进度条和进度百分比显示，等待下载完毕会有弹窗提示下载成功
+点击 **Download FW** 后，开始下载固件,下载过程会有进度条和进度百分比显示，等待下载完毕会有弹窗提示下载成功
 
 ![](./media/readme/firmware.gif)
 
@@ -215,7 +215,7 @@ print("hello world")
 
 - <font color='red'>**Step2：通过工具按钮下载**</font>
 
-可以通过文件页面右侧上面的 "**+**","**-**" 按钮来上传和删除文件
+可以通过文件页面右侧上面的 **+**, **-** 按钮来上传和删除文件
 
 - <font color='red'>**Step3：通过拖拽形式下载**</font>
 
@@ -262,7 +262,7 @@ example.exec("/usr/helloworld.py") # filePath为要执行的脚本文件路径
 
 - <font color='red'>**Step3：通过GUI工具执行脚本**</font>
 
-或者通过QPYcom文件页面 **执行** 按钮执行脚本文件,在工具的文件页面选择要执行的脚本文件然后点击 "**▷**"按钮
+或者通过QPYcom文件页面 **执行** 按钮执行脚本文件,在工具的文件页面选择要执行的脚本文件然后点击 **▷** 按钮
 
 执行结果如图
 

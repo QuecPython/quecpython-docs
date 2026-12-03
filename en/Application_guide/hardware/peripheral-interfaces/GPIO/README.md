@@ -348,7 +348,7 @@ Advantage
 
 Disadvantage
 
-1. **Implementation complexity **: Compared with other SW debounce method, the FSM demands more complicated codes and logic.
+1. **Implementation complexity**: Compared with other SW debounce method, the FSM demands more complicated codes and logic.
 2. **Resource utility**: The FSM will deploy timer or interrupt and extra storage to save status.
 3. **Possible delay**: The FSM structure and timer may lead to delayed button response
 

@@ -26,7 +26,7 @@ According to the steps shown in the figure below, obtain the IMEI number and pro
 ![](../../media/solutions/poc/get_imei.png) 
 
 > 💡 **Tips**
-> - Non commercial testing, please contact the sales personnel of Mobile Far East (li.bao@quectel.com ) Apply for a Bernard **chip platform ** testing account.
+> - Non commercial testing, please contact the sales personnel of Mobile Far East (li.bao@quectel.com ) Apply for a Bernard **chip platform** testing account.
 > - Please follow the business process for commercial applications.
 
 ## Hardware connection

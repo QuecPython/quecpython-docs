@@ -1,6 +1,6 @@
 # FAQ on FOTA
 
-### **How many methods can be used to upgrade module firmware and business scripts? **
+### **How many methods can be used to upgrade module firmware and business scripts?**
 
 
 Firmware upgrade: differential upgrade, minimum system upgrade

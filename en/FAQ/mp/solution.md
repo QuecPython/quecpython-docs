@@ -1,6 +1,6 @@
 # FAQ on Solutions
 
-### **What solutions are currently available? How to approach the codes and introductions on these solutions? **
+### **What solutions are currently available? How to approach the codes and introductions on these solutions?**
 
 You can see current software solutions and solution-related codes and documentations in QuecPython's GitHub repository: [QuecPython · GitHub](https://github.com/QuecPython)
 

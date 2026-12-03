@@ -123,7 +123,7 @@ selector可以组合使用。 例如：`lv.PART.SCROLLBAR | lv.STATE.PRESSED`。
 
 ### API
 
-> **注意：**本章节只介绍了一些常见API，如需查看所有API，可以访问[LVGL官网](https://docs.lvgl.io/8.3/examples.html#widgets)查看。
+> **注意**：本章节只介绍了一些常见API，如需查看所有API，可以访问[LVGL官网](https://docs.lvgl.io/8.3/examples.html#widgets)查看。
 >
 > 以下描述均默认`import lvgl as lv`。
 
@@ -283,7 +283,7 @@ selector可以组合使用。 例如：`lv.PART.SCROLLBAR | lv.STATE.PRESSED`。
 
 ### API-label
 
-> **注意：**本章节只介绍了一些常见API，如需查看所有API，可以访问[LVGL官网](https://docs.lvgl.io/8.3/examples.html#widgets)查看。
+> **注意**：本章节只介绍了一些常见API，如需查看所有API，可以访问[LVGL官网](https://docs.lvgl.io/8.3/examples.html#widgets)查看。
 
 #### 构造函数-label
 
@@ -380,7 +380,7 @@ selector可以组合使用。 例如：`lv.PART.SCROLLBAR | lv.STATE.PRESSED`。
 
 ### API-image
 
-> **注意：**本章节只介绍了一些常见API，如需查看所有API，可以访问[LVGL官网](https://docs.lvgl.io/8.3/examples.html#widgets)查看。
+> **注意**：本章节只介绍了一些常见API，如需查看所有API，可以访问[LVGL官网](https://docs.lvgl.io/8.3/examples.html#widgets)查看。
 
 #### 构造函数-image
 
@@ -481,7 +481,7 @@ selector可以组合使用。 例如：`lv.PART.SCROLLBAR | lv.STATE.PRESSED`。
 
 ### API-Button
 
-> **注意：**本章节只介绍了一些常见API，如需查看所有API，可以访问[LVGL官网](https://docs.lvgl.io/8.3/examples.html#widgets)查看。
+> **注意**：本章节只介绍了一些常见API，如需查看所有API，可以访问[LVGL官网](https://docs.lvgl.io/8.3/examples.html#widgets)查看。
 
 #### 构造函数-Button
 

@@ -9,7 +9,7 @@ Two methods are available to query:
 
 > For specific, see the link: [CSQ](../../api_reference/iotlib/net.md)
 
-### **The relationship between signal strength and the stability of network data services **
+### **The relationship between signal strength and the stability of network data services**
 
 Signal strength represents the network coverage of the current camped cell. Generally speaking, signal strength is directly proportional to the network communication stability rate. If the signal strength is poor, the network data communication will be relatively unstable; if the signal strength is good, the network data communication will be relatively stable; but it cannot be absolutely assumed that if the signal strength is good, the network data communication will be stable since it is also related to other factors such as the block network. The signal strength reference values are as follows:
 

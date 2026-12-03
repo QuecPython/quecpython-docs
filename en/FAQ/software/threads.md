@@ -34,6 +34,6 @@ The basic logic to implement the semaphore function via message queue:
 
 - In place where an event occurs, call the interface for sending messages (If it is a simple semaphore and no need to care about the message content, please send a message with a value of `None`. )
 
-### **Will it cause memory leakage and exception in system after the thread is executed and exits directly? **
+### **Will it cause memory leakage and exception in system after the thread is executed and exits directly?**
 
 The thread can exit directly after it is finished, and the bottom layer of the system will automatically release resources without causing memory leakage or system exception.

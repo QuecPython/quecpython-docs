@@ -2407,7 +2407,7 @@ Stage 3: Check MITM (Man-in-the-Middle). If neither party is configured with the
 
 Stage 4: Choose the pairing method based on the IO capabilities of both parties.
 
-For specific instructions on Stage 2 ~ Stage 4, please refer to the content of Chapter ***2.3.5.1 Selecting Key Generation Method*** in the official Bluetooth manual document "**BLUETOOTH SPECIFICATION Version 4.2 [Vol 3, Part H]**".
+For specific instructions on Stage 2 ~ Stage 4, please refer to the content of Chapter ***2.3.5.1 Selecting Key Generation Method*** in the official Bluetooth manual document **BLUETOOTH SPECIFICATION Version 4.2 [Vol 3, Part H]**.
 
 ### ble.smpGetConfig
 

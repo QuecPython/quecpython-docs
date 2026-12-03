@@ -6,9 +6,9 @@ This document introduces the method of making QuecPython FOTA upgrade packages.
 
 ### DFOTA Upgrade Solution 
 
-1. Click the "upgrade" icon and select "**ASR Fota**".
+1. Click the "upgrade" icon and select **ASR Fota**.
 
-2. In the pop-up window, select "**DFota**".
+2. In the pop-up window, select **DFota**.
 
 3. Select the current firmware file.
 
@@ -16,7 +16,7 @@ This document introduces the method of making QuecPython FOTA upgrade packages.
 
 5. Select the output folder for the upgrade package.
 
-6. Click "**OK**" to generate the upgrade package.
+6. Click **OK** to generate the upgrade package.
 
 ![](../media/firmware-upgrade/firmware-ota/ota_package_make_1.png)
 
@@ -26,9 +26,9 @@ This document introduces the method of making QuecPython FOTA upgrade packages.
 
 ### MiniFOTA Upgrade Solution 
 
-1、Click the "upgrade" icon and select "**ASR Fota**".
+1、Click the "upgrade" icon and select **ASR Fota**.
 
-2、In the pop-up window, select "**Minimum system Fota**".
+2、In the pop-up window, select **Minimum system Fota**.
 
 3、Select the current firmware file.
 
@@ -38,7 +38,7 @@ This document introduces the method of making QuecPython FOTA upgrade packages.
 
 6、Select the output folder for the upgrade package.
 
-7、Click "**OK**" to generate the upgrade package.
+7、Click **OK** to generate the upgrade package.
 
 ![](../media/firmware-upgrade/firmware-ota/OTA7.png)
 Method to Obtain the File System Bin File from the Firmware Package:
@@ -55,7 +55,7 @@ Method to Obtain the File System Bin File from the Firmware Package:
 
 ### DFOTA Upgrade Solution
 
-1. Click the "upgrade" icon and select "**200A Fota**".
+1. Click the "upgrade" icon and select **200A Fota**.
 
 2. Select the *.blf* file in the current firmware folder.
 
@@ -63,7 +63,7 @@ Method to Obtain the File System Bin File from the Firmware Package:
 
 4. Select the output folder for the upgrade package.
 
-5. Click "**OK**" to generate the upgrade package.
+5. Click **OK** to generate the upgrade package.
 
 ![](../media/firmware-upgrade/firmware-ota/ota_package_make_2.png)
 
@@ -71,7 +71,7 @@ Method to Obtain the File System Bin File from the Firmware Package:
 
 ### DFOTA Upgrade Solution 
 
-1. Click the "upgrade" icon and select "**Unisoc Fota**".
+1. Click the "upgrade" icon and select **Unisoc Fota**.
 
 2. Select the *.pac* file in the current firmware folder.
 
@@ -79,7 +79,7 @@ Method to Obtain the File System Bin File from the Firmware Package:
 
 4. Select the output folder for the upgrade package.
 
-5. Click "**OK**" to generate the upgrade package.
+5. Click **OK** to generate the upgrade package.
 
 ![](../media/firmware-upgrade/firmware-ota/ota_package_make_3.png)
 
@@ -93,7 +93,7 @@ Compress the BF_AVAS_02_02 and BF_CORE_02_02 files in the original firmware pack
 
 ![](../media/firmware-upgrade/firmware-ota/ota_package_make_4.jpg)
 
-1. Click the "upgrade" icon and select "**Unisoc Fota**".
+1. Click the "upgrade" icon and select **Unisoc Fota**.
 
 2. Select the *compressed* file in the current firmware folder.
 
@@ -101,7 +101,7 @@ Compress the BF_AVAS_02_02 and BF_CORE_02_02 files in the original firmware pack
 
 4. Select the output folder for the upgrade package.
 
-5. Click "**OK**" to generate the upgrade package.
+5. Click **OK** to generate the upgrade package.
 
 ![](../media/firmware-upgrade/firmware-ota/ota_package_make_5.png)
 

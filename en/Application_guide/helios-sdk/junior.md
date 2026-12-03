@@ -31,13 +31,13 @@ menuconfig can only be operated with the keyboard:
 - **Left and Right Keys:** Select different operation keys.
 - **Enter Key:** Enter the sub-menu or trigger the function of the operation key.
 - **Space Key:** Open or close the selected menu function.
-- **Esc Key:** Double-click "**Esc**" key to return to the previous menu. If this operation is performed in the root directory of the menu, menuconfig will exit.
+- **Esc Key:** Double-click **Esc** key to return to the previous menu. If this operation is performed in the root directory of the menu, menuconfig will exit.
 
 For example, press the " **Enter**" key to enter `System Configuration`, and you can see that the mbedtls function is enabled, as shown in the following figure:
 
 ![](../media/helios-sdk/junior/image_1f55hbjce19hmu8i7rm1qg2pvgm.png)
 
-In the `[*] Enable mbedtls` menu, the `*` in the square brackets indicates that the mbedtls function is enabled. The asterisk `*` disappears after pressing the "**Space**" key, indicating that the mbedtls function is disabled.
+In the `[*] Enable mbedtls` menu, the `*` in the square brackets indicates that the mbedtls function is enabled. The asterisk `*` disappears after pressing the **Space** key, indicating that the mbedtls function is disabled.
 
 #### **1.1.3 Saving Configuration**
 
@@ -54,7 +54,7 @@ After modifying the configuration(s), you can save the configuration(s) in the f
 
 #### **1.1.4 Canceling Configuration Saving**
 
-After entering the interface for saving the configurations shown in ***Section 1.1.3***, if you need to cancel saving the configuration, double-click the "**Esc**" key.
+After entering the interface for saving the configurations shown in ***Section 1.1.3***, if you need to cancel saving the configuration, double-click the **Esc** key.
 
 #### **1.1.5 Configuration Files**
 
@@ -130,7 +130,7 @@ helios make services\microPython @EC200UEU_AB EC200UEUABR03A01M08
 
 ## 3. QuecPython Interactive Experience
 
-**Step 1: Connect the PC and the EVB
+**Step 1: Connect the PC and the EVB**
 
 Connect the QuecPython EVB to the PC via the Type-C USB interface.
 

@@ -111,7 +111,7 @@ The following steps are demonstrated based on the U-235 development board
 
 1. **Create a new Python script file `test.py` and open it in VSCode.**
 
-2. **In the editing page of the `test.py` file, enter the following code:****
+2. **In the editing page of the `test.py` file, enter the following code**:
 
     ```python
     import utime

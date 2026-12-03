@@ -44,7 +44,7 @@ Please confirm whether there is something wrong with SIM card or local network e
 - If you cannot be 100% sure that the server configuration is correct, it is best to use wireshark to capture packets on the server side, or install a third-party tool on the server and open a server port for comparison testing.
 - For IoT cards that use directed IP, you need to add the domain name or IP to the whitelist before using.
 
-### **For same module, the network connection speed is various in different SIM cards, what is the reason? **
+### **For same module, the network connection speed is various in different SIM cards, what is the reason?**
 Please confirm any restriction in SIM card. Additionally, network mode should take into consideration.
 
 ### **How many sockets can be create at the same time for each series of modules?**

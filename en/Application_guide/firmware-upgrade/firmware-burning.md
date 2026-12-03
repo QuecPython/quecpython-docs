@@ -93,15 +93,15 @@ The correspondence between the module and its firmware package suffix is as foll
 
 ## Frequently Asked Questions
 
-1. Why does "**Failed to download firmware. Please check the module and firmware package**" pop up?
+1. Why does **Failed to download firmware. Please check the module and firmware package** pop up?
 
    Most likely because of poor contact of the USB port.
 
-2. Why does "**Module not detected. Please connect the module**" pop up?
+2. Why does **Module not detected. Please connect the module** pop up?
 
    Because the module is not booted, failed to enter the downloading mode, or the driver is not installed correctly.
 
-3. Why does "**Check whether the firmware zip package is decompressed. Please decompress it and try again**" pop up?
+3. Why does **Check whether the firmware zip package is decompressed. Please decompress it and try again** pop up?
 
    Because you select an incorrect firmware package for the EG912N-EN module. Please decompress the zip package and find the correct firmware package.
 

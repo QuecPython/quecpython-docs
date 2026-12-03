@@ -14,7 +14,7 @@ The module with umqtt provides basic connection and publication and subscription
 
 For details to connect to the Alibaba IoT platform and Tencent IoT platform via MQTT, please refer to the QuecPython IoT platform in [wiki community](../../api_reference/README.md) on the official website. 
 
-### **When the IoT platform runs the demo, it occurs "Not subscribed"**
+### **When the IoT platform runs the demo, it occurs "Not subscribed**
 
 Reason: failed Network registration, and the subscribed and published topics are not created on the IoT platform.
 

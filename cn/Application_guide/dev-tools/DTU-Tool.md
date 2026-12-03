@@ -88,7 +88,7 @@ DTU工具的功能有两大类：
 
 ![](../media/dev-tools/dtu-tool/mqtt-parameter-configuration.png)
 
-> 订阅主题和发布主题，均采用"**<font color='red'>主题id为key，主题字符串为value的json格式</font>**"。
+> 订阅主题和发布主题，均采用 **<font color='red'>主题id为key，主题字符串为value的json格式</font>**。
 >
 > 举例说明：参数`{"0":"/F79933DC83A4/connect_packet/adv_publish"}`，表示id为`"0"`的主题`"/F79933DC83A4/connect_packet/adv_publish"`。
 
