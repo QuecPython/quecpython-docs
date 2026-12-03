@@ -26,7 +26,7 @@ QuecPython 团队也提供了丰富的开发工具，如 QPYcom、VSCode 插件�
 
 QuecPython 则在系统中集成了丰富的嵌入式物联网项目常用的各种组件，用户只需要简单的调用 Python 接口即可快速实现功能。系统架构如下图所示：
 
-![](./media/README/QuecPython架构.png)
+![](./media/README/quecpython-architecture.png)
 
 ## 目录
 

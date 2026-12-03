@@ -28,7 +28,7 @@ The SIM card is actually a chip card with a microprocessor. It is designed accor
 
 The hardware architecture is roughly as follows:
 
-![](../../media/network-comm/sim/SIM卡硬件架构.png)
+![](../../media/network-comm/sim/sim-hardware-architecture.png)
 
 ## SIM Card Electrical Contacts
 

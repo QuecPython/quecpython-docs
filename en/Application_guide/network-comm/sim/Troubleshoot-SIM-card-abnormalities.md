@@ -10,7 +10,7 @@ Step 1: Connect the terminal device to the computer's USB port through the USB d
 
 Step 2: Open the QPYcom tool on the computer and open the QuecPython REPL command port to enter interactive mode.
 
-![打开QPYcom](../../media/network-comm/sim/QPYcom打开REPL.png)
+![打开QPYcom](../../media/network-comm/sim/qpycom-open-repl.png)
 
 Step 3: In the command prompt, call the API to check the network registration status as follows:
 
@@ -19,7 +19,7 @@ import sim
 sim.getStatus()
 ```
 
-![API查询SIM卡状态-未插卡](../../media/network-comm/sim/API查询SIM卡状态-未插卡.png)
+![API查询SIM卡状态-未插卡](../../media/network-comm/sim/api-query-sim-status-no-card.png)
 
 If the return value of `sim.getStatus()` is 0, it means that the device did not detect a SIM card. In this case, you need to make sure that the SIM card is inserted. If the user has already inserted the SIM card and restarted the device, and the status value is still 0, the possible reasons could be:
 
@@ -42,27 +42,27 @@ When the SIM card status value is 2, it means that the user has enabled PIN code
 
 For example, if the user is using a China Unicom SIM card and the default PIN code is '1234', and this card has enabled PIN code verification, and the status value obtained is 2, then you can follow these steps to restore it:
 
-![SIM卡被PIN锁定](../../media/network-comm/sim/SIM启用PIN码验证.png)
+![SIM卡被PIN锁定](../../media/network-comm/sim/sim-enable-pin-verification.png)
 
 Step 1: Enter the PIN code for verification using the following method.
 
-![img](../../media/network-comm/sim/PIN码验证.png)
+![img](../../media/network-comm/sim/pin-verification.png)
 
 Step 2: Disable PIN code verification.
 
-![img](../../media/network-comm/sim/关闭PIN码验证.png)
+![img](../../media/network-comm/sim/disable-pin-verification.png)
 
 Step 3: Restart the device and check the SIM card status again to confirm if it has returned to normal.
 
-![img](../../media/network-comm/sim/重启后SIM卡状态恢复正常.png)
+![img](../../media/network-comm/sim/sim-status-normal-after-reboot.png)
 
 - When the SIM card status value is 3
 
-![img](../../media/network-comm/sim/SIM卡被锁.png)
+![img](../../media/network-comm/sim/sim-card-locked.png)
 
 When the SIM card status value is 3, it means that the card is locked and you need to use the PUK code to unlock it. The PUK code can usually be found on the full size SIM card, as shown in the following image:
 
-![img](../../media/network-comm/sim/SIM卡PUK码位置.png)
+![img](../../media/network-comm/sim/sim-puk-code-location.png)
 
 It should be noted that each SIM card has its own PUK code, and when unlocking the SIM card, you must make sure to use the correct PUK code. If the PUK code is entered incorrectly multiple times, the SIM card will be permanently locked and cannot be used anymore.
 
@@ -76,7 +76,7 @@ The method to unlock the SIM card is as follows. This method involves two parame
 sim.unblockPin(puk, newPin)
 ```
 
-![img](../../media/network-comm/sim/输入PUK解锁.png)
+![img](../../media/network-comm/sim/enter-puk-to-unlock.png)
 
 From the above image, it can be seen that the SIM card has been successfully unlocked, and after unlocking, the SIM card status has changed to 1. However, it should be noted that at this point, only the unlocking process has been completed, but the PIN code verification function of the SIM card has not been disabled. If the device is restarted now, after booting, the SIM card status will still be 2, indicating that the user needs to enter the PIN code for verification. Therefore, you can first disable the PIN code verification and then restart the device. Alternatively, after unlocking the SIM card and restarting, you can first enter the PIN code for verification, and after successful verification, disable the PIN code verification.
 
@@ -84,7 +84,7 @@ Step 2: Disable PIN code verification.
 
 Note that since the SIM card has been unlocked and a new PIN code has been set, when performing PIN code verification and disabling PIN code verification, you must use the latest PIN code that was set.
 
-![img](../../media/network-comm/sim/使用最新设置的PIN码进行验证和关闭验证.png)
+![img](../../media/network-comm/sim/verify-with-latest-pin-and-disable.png)
 
 Step 3: Restart the device and confirm if the SIM card status is 1.
 
@@ -94,10 +94,10 @@ This situation is somewhat special because the conditions of SIM cards from diff
 
 Situation 1: The SIM card status value is 1, the device has successfully registered on the network, and the cellular wireless card has also been activated successfully, but network services cannot be performed, such as sending or receiving data.
 
-![img](../../media/network-comm/sim/无线网卡激活成功.png)
+![img](../../media/network-comm/sim/nic-activation-success.png)
 
 Situation 2: The SIM card status value is 1, but network registration fails.
 
-![img](../../media/network-comm/sim/SIM卡状态为1但是注网失败.png)
+![img](../../media/network-comm/sim/sim-status-1-registration-failed.png)
 
 > Note that if the situation is "SIM card status value is 1, but network registration fails," it does not necessarily mean that the SIM card is overdue. SIM card overdue is just one of the possible reasons for this situation.

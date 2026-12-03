@@ -6,7 +6,7 @@ SIM卡内部采用了一种类似于计算机中的文件管理系统结构，�
 
 关于SIM卡的文件系统的结构大致如下：
 
-![](../../media/network-comm/sim/SIM卡文件系统架构.png)
+![](../../media/network-comm/sim/sim-file-system-architecture.png)
 
 可以看出，SIM卡的文件系统是一个树形结构，包含下面三种类型的文件：
 
@@ -20,7 +20,7 @@ SIM卡内部采用了一种类似于计算机中的文件管理系统结构，�
 
 我们以USIM为例，参考3GPP TS 31.102协议文档，可以看到，USIM文件系统内容定义如下：
 
-![](../../media/network-comm/sim/USIM文件系统.png)
+![](../../media/network-comm/sim/usim-file-system.png)
 
 通过上图可以看到，每一个文件都有一个ID，文件ID的唯一性取决于其在文件系统树中的位置。同一个父文件（即DF或MF）下的所有直接子文件（即DF或EF）的文件ID都是唯一的，不能重复。也就是说，同一个DF下不能有两个文件ID相同的文件。在不同的DF下，可以有文件ID相同的文件。因此，为了唯一确定一个文件，需要指定从MF开始，通过哪些DF可以到达这个文件，这就形成了一条路径，这条路径加上文件的ID，就可以唯一确定一个文件。
 

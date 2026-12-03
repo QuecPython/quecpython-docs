@@ -9,7 +9,7 @@ DTU工具的功能有两大类：
 - 查询与配置DTU设备参数。
 - 数据收发：通过DTU设备与云端进行数据收发。
 
-![](../media/dev-tools/dtu-tool/dtu_tool概览.png)
+![](../media/dev-tools/dtu-tool/dtu-tool-overview.png)
 
 ## 参数查询与设置
 
@@ -26,31 +26,31 @@ DTU工具的功能有两大类：
 
 ### 查询IMEI号
 
-![](../media/dev-tools/dtu-tool/读取IMEI.png)
+![](../media/dev-tools/dtu-tool/read-imei.png)
 
 在左侧串口数据显示框中以字符串格式显示出详细地串口数据，右侧命令消息框显示出查询获得的IMEI号。
 
 ### 查询本机号码
 
-![](../media/dev-tools/dtu-tool/查询本机号码.png)
+![](../media/dev-tools/dtu-tool/query-local-number.png)
 
 ### 查询信号强度
 
-![](../media/dev-tools/dtu-tool/查询信号强度.png)
+![](../media/dev-tools/dtu-tool/query-signal-strength.png)
 
 ### 设备重启
 
-![](../media/dev-tools/dtu-tool/设备重启.png)
+![](../media/dev-tools/dtu-tool/device-restart.png)
 
 ### 读取当前云平台参数
 
 指令区域按键`get current setting`，点击后请求DTU设备当前云参数配置，界面自动跳转配置展示窗口。
 
-![](../media/dev-tools/dtu-tool/获取当前配置.png)
+![](../media/dev-tools/dtu-tool/get-current-configuration.png)
 
 云参数配置和展示窗口。
 
-![](../media/dev-tools/dtu-tool/云参数配置窗口.png)
+![](../media/dev-tools/dtu-tool/cloud-parameter-configuration.png)
 
 ### 保存配置参数
 
@@ -58,15 +58,15 @@ DTU工具的功能有两大类：
 
 在修改完成后，返回交互页面，点击按键`save setting`即可保存配置。
 
-![](../media/dev-tools/dtu-tool/保存配置.png)
+![](../media/dev-tools/dtu-tool/save-configuration.png)
 
 点击按键`restore factory setting`即可恢复出厂设置。
 
-![](../media/dev-tools/dtu-tool/恢复出厂设置.png)
+![](../media/dev-tools/dtu-tool/factory-reset.png)
 
 #### 系统参数配置
 
-![](../media/dev-tools/dtu-tool/系统参数配置.png)
+![](../media/dev-tools/dtu-tool/system-parameter-configuration.png)
 基本配置参数项如上图
 
 | **参数名**         | **含义**                                                     |
@@ -86,7 +86,7 @@ DTU工具的功能有两大类：
 
 云参数配置项会根据基本`云平台通信类型`选择值变化。当云平台通信类型为MQTT时，云参数配置项如下：
 
-![](../media/dev-tools/dtu-tool/mqtt参数配置.png)
+![](../media/dev-tools/dtu-tool/mqtt-parameter-configuration.png)
 
 > 订阅主题和发布主题，均采用"**<font color='red'>主题id为key，主题字符串为value的json格式</font>**"。
 >
@@ -104,7 +104,7 @@ DTU工具的功能有两大类：
 
 模块和外部设备（MCU）上行报文和下行报文都是采用字符串格式，数据项之间采用`","`相隔。
 
-![](../media/dev-tools/dtu-tool/模拟mcu通信.png)
+![](../media/dev-tools/dtu-tool/simulate-mcu-communication.png)
 
 ## 二次开发
 
@@ -133,7 +133,7 @@ python dtu_tool.py
 
 ### 界面展示
 
-![](../media/dev-tools/dtu-tool/dtu_tool界面总览.png)
+![](../media/dev-tools/dtu-tool/dtu-tool-ui-overview.png)
 
 > 注：调试前请启动DTU设备，并在DTU工具的串口配置区域选择与DTU设备通信的串口并打开该串口。
 

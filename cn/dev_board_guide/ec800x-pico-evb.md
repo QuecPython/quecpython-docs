@@ -24,7 +24,7 @@ EC800X_pico 系列开发板是一款使用 LTE CAT1 网络，基于移远 EC800 
 
 ## 开发板渲染图
 
-![](./media/ec800x-pico-evb/渲染图.png)
+![](./media/ec800x-pico-evb/render.png)
 
 ## 资料下载
 

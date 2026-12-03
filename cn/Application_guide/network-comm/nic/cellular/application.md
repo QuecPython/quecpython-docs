@@ -24,7 +24,7 @@
 
 不管是上面哪种情况，模组开机仅自动激活了一路蜂窝无线网卡。此时使用socket、http、mqtt等模块进行网络业务时，无需指定网卡，系统会自动选择已激活的那一路蜂窝无线网卡进行网络通信。
 
-![](../../../media/network-comm/nic/cellular/无APN激活一路网卡.png)
+![](../../../media/network-comm/nic/cellular/activate-nic-without-apn.png)
 
 在这种场景下，用户应该按照下面的步骤来编写其应用代码：
 
@@ -89,7 +89,7 @@ if __name__ == '__main__':
 
 这种情况下，模组使用socket、http、mqtt等模块进行网络业务时，无需指定网卡，系统会自动选择已激活的那一路蜂窝无线网卡进行网络通信。并且模组根据配置的APN不同，也可以访问不同的网络，如下图所示。需要说明的是，下图中APN1和APN2，并不是表示模组可以为某一路蜂窝无线网卡同时配置两个APN，而是表示为某一路蜂窝无线网卡配置不同的APN时，可以访问不同的网络。
 
-![](../../../media/network-comm/nic/cellular/有APN激活一路网卡.png)
+![](../../../media/network-comm/nic/cellular/activate-nic-with-apn.png)
 
 在这种场景下，用户应该按照下面的步骤来编写其应用代码：
 
@@ -188,7 +188,7 @@ if __name__ == '__main__':
 
 * socket功能可以通过bind接口来绑定IP和端口号，决定使用哪一路蜂窝无线网卡进行网络通信。如果用户没有指定，则默认使用第一路蜂窝无线网卡。
 
-![](../../../media/network-comm/nic/cellular/有APN激活多路网卡.png)
+![](../../../media/network-comm/nic/cellular/activate-multi-nic-with-apn.png)
 
 > 在QuecPython中，当模组激活了多路蜂窝无线网卡，在使用socket功能进行网络通信时，如果用户没有指定使用哪一路蜂窝无线网卡，则系统会默认在激活的几路网卡中，选择使用网卡编号最小的那一路进行网络通信。比如模组激活了第一路和第二路网卡，则默认选择使用第一路；如果模组激活了第二路和第三路，则默认选择使用第二路。
 
@@ -353,7 +353,7 @@ if __name__ == '__main__':
 
 我们先来说一下，手动激活一路网卡的场景。这种场景下，当用户手动激活蜂窝无线网卡后，使用网卡进行网络通信时，其过程示意如下图所示：
 
-![](../../../media/network-comm/nic/cellular/有APN激活一路网卡.png)
+![](../../../media/network-comm/nic/cellular/activate-nic-with-apn.png)
 
 可以看到，这种场景下，用户使用网卡进行网络通信的过程和“开机自动激活一路网卡且配置APN”的场景中是完全一样的。这种场景下，用户应按照如下步骤来编写代码：
 
@@ -493,7 +493,7 @@ if __name__ == '__main__':
 
 * socket功能可以通过bind接口来绑定IP和端口号，决定使用哪一路蜂窝无线网卡进行网络通信。如果用户没有指定，则默认使用第一路蜂窝无线网卡。
 
-![](../../../media/network-comm/nic/cellular/有APN激活多路网卡.png)
+![](../../../media/network-comm/nic/cellular/activate-multi-nic-with-apn.png)
 
 这种场景下，用户的应用代码应按照下面的步骤来编写：
 

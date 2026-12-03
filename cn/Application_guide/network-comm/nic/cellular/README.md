@@ -8,7 +8,7 @@
 
 在蜂窝无线通信的发展过程中，GSM、UMTS以及LTE等几个网络技术并不是唯一的移动通信技术，它们只是比较主流的移动通信技术，还有其他一些不太常见的移动通信技术。具体可以参考下面的移动通信技术演进路线图，它不仅说明了移动通信技术是如何从2G发展到4G，还说明了其他一些移动通信技术和当前主流通信技术的关系以及发展路线。
 
-![移动通信发展历史](../../../media/network-comm/nic/cellular/移动通信发展历史.png)
+![移动通信发展历史](../../../media/network-comm/nic/cellular/mobile-network-history.png)
 
 【注释】LTE-A Pro（4.5G*）：
 在3GPP技术规范中，4.5G被命名为LTE-Advanced Pro，是移动宽带网络新的建设基准。它包括已经发布的Release 13和下一步将会到来的Release 14。
@@ -16,7 +16,7 @@
 
 为了能更加简单明了的让读者理解，我们可以将移动通信技术的发展路线简化如下：
 
-![移动通信发展历史](../../../media/network-comm/nic/cellular/移动通信发展简史.png)
+![移动通信发展历史](../../../media/network-comm/nic/cellular/mobile-network-brief-history.png)
 
 
 
@@ -46,7 +46,7 @@
 
 蜂窝无线网络中，移动终端的组网方式，是通过无线电波和基站进行数据交互，基站将处理后的数据发送到运营商的核心网络，最后到达外部网络。
 
-![LTE network architecture](../../../media/network-comm/nic/cellular/组网方式.png)
+![LTE network architecture](../../../media/network-comm/nic/cellular/network-topology.png)
 
 以LTE网络为例，终端设备的组网方式如下：
 

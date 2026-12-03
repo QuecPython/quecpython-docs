@@ -10,7 +10,7 @@ SIM卡异常主要有下面3种情况，分别是：
 
 步骤2：在电脑上打开QPYcom工具，打开QuecPython的REPL命令端口，进入到交互模式。
 
-![打开QPYcom](../../media/network-comm/sim/QPYcom打开REPL.png)
+![打开QPYcom](../../media/network-comm/sim/qpycom-open-repl.png)
 
 步骤3：在命令交互行，按照如下方式调用API查询注网状态。
 
@@ -19,7 +19,7 @@ import sim
 sim.getStatus()
 ```
 
-![API查询SIM卡状态-未插卡](../../media/network-comm/sim/API查询SIM卡状态-未插卡.png)
+![API查询SIM卡状态-未插卡](../../media/network-comm/sim/api-query-sim-status-no-card.png)
 
 如果`sim.getStatus()`的返回值为0，说明设备没有检测到SIM卡，此时需要确定是否插入了SIM卡。如果用户已经插入SIM卡并且重启设备后，查询状态值还是0，那可能的原因如下：
 
@@ -44,27 +44,27 @@ SIM卡状态异常是指通过`sim.getStatus()`这个API查询的值既不是0�
 
 比如用户现在使用的是中国联通的SIM卡，默认的PIN码是'1234'，现在这张卡启用了PIN码验证，查询的状态值是2，那么可以按照如下步骤来恢复：
 
-![SIM卡被PIN锁定](../../media/network-comm/sim/SIM启用PIN码验证.png)
+![SIM卡被PIN锁定](../../media/network-comm/sim/sim-enable-pin-verification.png)
 
 步骤1：先通过下面方法输入PIN码进行验证。
 
-![img](../../media/network-comm/sim/PIN码验证.png)
+![img](../../media/network-comm/sim/pin-verification.png)
 
 步骤2：关闭PIN码验证。
 
-![img](../../media/network-comm/sim/关闭PIN码验证.png)
+![img](../../media/network-comm/sim/disable-pin-verification.png)
 
 步骤3：重启设备，再次查询SIM卡状态，确认是否恢复正常。
 
-![img](../../media/network-comm/sim/重启后SIM卡状态恢复正常.png)
+![img](../../media/network-comm/sim/sim-status-normal-after-reboot.png)
 
 - 当SIM卡状态值是3时
 
-![img](../../media/network-comm/sim/SIM卡被锁.png)
+![img](../../media/network-comm/sim/sim-card-locked.png)
 
 当SIM卡状态值为3的时候，说明这一张卡已经被锁，此时需要使用PUK码来进行解锁。PUK码一般在SIM卡的卡托上可以找到，如下图所示：
 
-![img](../../media/network-comm/sim/SIM卡PUK码位置.png)
+![img](../../media/network-comm/sim/sim-puk-code-location.png)
 
 需要说明的是，每一张SIM卡都有自己的PUK，用户在解锁SIM卡时，一定要确定使用的PUK是正确的。如果多次输入PUK错误，这张SIM卡将永久锁定，再也无法使用。
 
@@ -78,7 +78,7 @@ SIM卡解锁使用的是下面的方法。该方法有两个参数，第一个�
 sim.unblockPin(puk, newPin)
 ```
 
-![img](../../media/network-comm/sim/输入PUK解锁.png)
+![img](../../media/network-comm/sim/enter-puk-to-unlock.png)
 
 通过上图可以看到，SIM卡已经解锁成功，解锁后查询SIM卡状态，状态值已经变成了1。但是需要注意，此时仅仅是解锁成功了，但是SIM卡的PIN码验证功能并没有关闭，如果现在重启设备，开机后，SIM卡的状态值依然是2，表示需要用户输入PIN码进行验证。因此我们可以先将PIN码验证功能关闭，然后再重启设备。当然，也可以在解锁SIM卡并重启后，先进入PIN码验证，验证成功后，再把PIN码验证功能关闭。
 
@@ -86,7 +86,7 @@ sim.unblockPin(puk, newPin)
 
 注意，由于SIM卡解锁时，我们已经重新设置了PIN码，因此进行PIN码验证和关闭PIN码验证时，必须使用最新设置的PIN码。
 
-![img](../../media/network-comm/sim/使用最新设置的PIN码进行验证和关闭验证.png)
+![img](../../media/network-comm/sim/verify-with-latest-pin-and-disable.png)
 
 步骤3：重启设备，确认SIM卡状态是否为1。
 
@@ -96,10 +96,10 @@ sim.unblockPin(puk, newPin)
 
 情况1：SIM卡状态值为1，设备网络注册已经成功，并且蜂窝无线网卡也激活成功，但是无法进行网络业务，比如无法发送数据或者接收数据。
 
-![img](../../media/network-comm/sim/无线网卡激活成功.png)
+![img](../../media/network-comm/sim/nic-activation-success.png)
 
 情况2：SIM卡状态值为1，但是网络注册失败。
 
-![img](../../media/network-comm/sim/SIM卡状态为1但是注网失败.png)
+![img](../../media/network-comm/sim/sim-status-1-registration-failed.png)
 
 > 注意，并不是说出现“SIM卡状态值为1，但是网络注册失败。”的情况时，就一定是SIM卡欠费了。SIM卡欠费仅仅是导致出现这种情况的可能原因之一。

@@ -157,7 +157,7 @@
 
 系统设置界面是用户配置和个性化其农业管理系统的关键部分，允许用户调整各种系统参数以满足特定的需求和偏好 。 通过这些设置，用户可以确保系统的高效运行，同时符合其个人偏好和操作习惯。
 
-<img src="../../media/solutions/Agriculture-Control-Panel/UI_Local _Settings_Interface.png" style="zoom: 112%;display: block; margin: 0 auto;" />	
+<img src="../../media/solutions/Agriculture-Control-Panel/ui-local-settings-interface.png" style="zoom: 112%;display: block; margin: 0 auto;" />	
 
 该界面包括如下功能：
 

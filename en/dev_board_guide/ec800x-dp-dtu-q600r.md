@@ -24,7 +24,7 @@ The EC800X_DP-DTU-Q600R series development board is a DTU development board usin
 
 ## Development Board Renderings
 
-![](./media/ec800x-dp-dtu-q600r/渲染图.png)
+![](./media/ec800x-dp-dtu-q600r/render.png)
 
 ## Document Downloads
 

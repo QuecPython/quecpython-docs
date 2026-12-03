@@ -26,7 +26,7 @@ SIM cards come in various types based on different sizes and purposes. The follo
 
 Based on size, SIM cards can be categorized as standard SIM cards (also known as Mini SIM cards), Micro SIM cards, and Nano SIM cards. These three types of SIM cards have the same functionality but differ in size. The specific differences are shown in the following diagram:
 
-![](../../media/network-comm/sim/SIM卡分类.png)
+![](../../media/network-comm/sim/sim-card-types.png)
 
 
 

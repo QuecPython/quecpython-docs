@@ -9,7 +9,7 @@ DTU Tool has two main functions:
 - Query and configure DTU device parameters.
 - Transmit data: send and receive data between the DTU device and the cloud.
 
-![](../media/dev-tools/dtu-tool/dtu_tool概览.png)
+![](../media/dev-tools/dtu-tool/dtu-tool-overview.png)
 
 ## Query and Configure Parameters
 
@@ -49,7 +49,7 @@ In the command box, click **`get current setting`** to request the current param
 
 Parameter setting and display page
 
-![](../media/dev-tools/dtu-tool/云参数配置窗口.png)
+![](../media/dev-tools/dtu-tool/cloud-parameter-configuration.png)
 
 ### Save Parameter Settings
 
@@ -65,7 +65,7 @@ Click **`restore factory setting`** to restore the factory settings.
 
 #### System Configuration Parameter
 
-![](../media/dev-tools/dtu-tool/系统参数配置.png)
+![](../media/dev-tools/dtu-tool/system-parameter-configuration.png)
 
 The basic configuration parameters are shown in the above figure.
 
@@ -87,7 +87,7 @@ The basic configuration parameters are shown in the above figure.
 
 The cloud configuration parameters vary with the selected `cloud type`. When the `cloud type` is MQTT, the cloud configuration parameters are as follows:
 
-![](../media/dev-tools/dtu-tool/mqtt参数配置.png)
+![](../media/dev-tools/dtu-tool/mqtt-parameter-configuration.png)
 
 > The subscription topic and publishing topic are both in the format of "**<font color='red'>JSON format with the topic ID as the key and the topic string as the value</font>**".
 >
@@ -134,6 +134,6 @@ python dtu_tool.py
 
 ### Interface Display
 
-![](../media/dev-tools/dtu-tool/dtu_tool界面总览.png)
+![](../media/dev-tools/dtu-tool/dtu-tool-ui-overview.png)
 
 > Note: Before debugging, please start the DTU device, select the serial port for communication with the DTU device in the "PC settings" area of the DTU Tool, and open the serial port.

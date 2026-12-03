@@ -20,7 +20,7 @@
 
 Connect the hardware according to the following diagram:
 
-![](../../media/solutions/tracker/连线.png) 
+![](../../media/solutions/tracker/wiring.png) 
 
 1. Connect the LTE antenna to the antenna connector labeled with the word 'LTE'
 2. Connect the GNSS antenna to the antenna connector marked with the word 'GNSS'

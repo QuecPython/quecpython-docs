@@ -22,7 +22,7 @@ SIM card reset can be categorized into cold reset and warm reset.
 
 The sequence of activation and cold reset is as follows:
 
-![](../../media/network-comm/sim/SIM卡激活和冷复位时序.png)
+![](../../media/network-comm/sim/sim-activation-cold-reset-sequence.png)
 
 * The RST pin is in a low-level state.
 
@@ -42,7 +42,7 @@ The sequence of activation and cold reset is as follows:
 
 After the SIM card is activated, without powering off the SIM card, a reset initiated by the ME to the SIM card is called a warm reset. The timing diagram is as follows:
 
-![](../../media/network-comm/sim/SIM卡热复位时序.png)
+![](../../media/network-comm/sim/sim-warm-reset-sequence.png)
 
 > According to the ISO7816-4 standard, if a warm reset is initiated while the SIM card is in the process of answer to the reset (ATR), it may damage the SIM card and cause problems. Therefore, it is usually necessary to wait for the completion of answering to the reset before performing the next reset operation.
 
@@ -52,7 +52,7 @@ After the reset, the SIM card returns a response called Answer To Reset (ATR), w
 
 ATR consists of up to 32 bytes (excluding the start character TS), and its structure is shown in the following figure:
 
-![](../../media/network-comm/sim/ATR帧结构.png)
+![](../../media/network-comm/sim/atr-frame-structure.png)
 
 For detailed explanations of each character in the ATR response frame, please refer to the ISO 7816-4 standard document.
 
@@ -72,7 +72,7 @@ The basic process of PPS is as follows:
 
 The structure of PPS request and response consists of an initial byte PPSS, a format byte PPS0, three optional parameter bytes PPS1, PPS2, PPS3, and a check byte PCK. The details are as follows:
 
-![](../../media/network-comm/sim/PPS请求和响应结构.png)
+![](../../media/network-comm/sim/pps-request-response.png)
 
 ## File Selection
 

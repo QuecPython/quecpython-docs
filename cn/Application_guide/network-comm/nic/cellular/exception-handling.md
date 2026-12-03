@@ -30,7 +30,7 @@ SIM卡异常主要有下面3种情况，分别是：
 
 步骤2：在电脑上打开QPYcom工具，打开QuecPython的REPL命令端口（图示的 NMEA Port），进入到交互模式。
 
-![打开QPYcom](../../../media/network-comm/nic/cellular/QPYcom打开REPL.png)
+![打开QPYcom](../../../media/network-comm/nic/cellular/qpycom-open-repl.png)
 
 步骤3：在命令交互行，按照如下方式调用API查询注网状态。
 
@@ -39,7 +39,7 @@ import sim
 sim.getStatus()
 ```
 
-![API查询SIM卡状态-未插卡](../../../media/network-comm/nic/cellular/API查询SIM卡状态-未插卡.png)
+![API查询SIM卡状态-未插卡](../../../media/network-comm/nic/cellular/api-query-sim-status-no-card.png)
 
 如果`sim.getStatus()`的返回值为0，说明设备没有检测到SIM卡，此时需要确定是否插入了SIM卡。如果用户已经插入SIM卡并且重启设备后，查询状态值还是0，那可能的原因如下：
 
@@ -67,29 +67,29 @@ SIM卡状态异常是指通过`sim.getStatus()`这个API查询的值既不是0�
 
 比如用户现在使用的是中国联通的SIM卡，默认的PIN码是'1234'，现在这张卡启用了PIN码验证，查询的状态值是2，那么可以按照如下步骤来恢复：
 
-![SIM卡被PIN锁定](../../../media/network-comm/nic/cellular/SIM启用PIN码验证.png)
+![SIM卡被PIN锁定](../../../media/network-comm/nic/cellular/sim-enable-pin-verification.png)
 
 步骤1：先通过下面方法输入PIN码进行验证。
 
-![](../../../media/network-comm/nic/cellular/PIN码验证.png)
+![](../../../media/network-comm/nic/cellular/pin-verification.png)
 
 步骤2：关闭PIN码验证。
 
-![](../../../media/network-comm/nic/cellular/关闭PIN码验证.png)
+![](../../../media/network-comm/nic/cellular/disable-pin-verification.png)
 
 步骤3：重启设备，再次查询SIM卡状态，确认是否恢复正常。
 
-![](../../../media/network-comm/nic/cellular/重启后SIM卡状态恢复正常.png)
+![](../../../media/network-comm/nic/cellular/sim-status-normal-after-reboot.png)
 
 
 
 * 当SIM卡状态值是3时
 
-![](../../../media/network-comm/nic/cellular/SIM卡被锁.png)
+![](../../../media/network-comm/nic/cellular/sim-card-locked.png)
 
 当SIM卡状态值为3的时候，说明这一张卡已经被锁，此时需要使用PUK码来进行解锁。PUK码一般在标准SIM卡上可以找到，如下图所示：
 
-![](../../../media/network-comm/nic/cellular/SIM卡PUK码位置.png)
+![](../../../media/network-comm/nic/cellular/sim-puk-code-location.png)
 
 需要说明的是，每一张SIM卡都有自己的PUK，用户在解锁SIM卡时，一定要确定使用的PUK是正确的。如果PUK码输错10次，这张SIM卡将永久锁定，再也无法使用。
 
@@ -103,7 +103,7 @@ SIM卡解锁使用的是下面的方法。该方法有两个参数，第一个�
 sim.unblockPin(puk, newPin)
 ```
 
-![](../../../media/network-comm/nic/cellular/输入PUK解锁.png)
+![](../../../media/network-comm/nic/cellular/enter-puk-to-unlock.png)
 
 通过上图可以看到，SIM卡已经解锁成功，解锁后查询SIM卡状态，状态值已经变成了1。但是需要注意，此时仅仅是解锁成功了，但是SIM卡的PIN码验证功能并没有关闭，如果现在重启设备，开机后，SIM卡的状态值依然是2，表示需要用户输入PIN码进行验证。因此我们可以先将PIN码验证功能关闭，然后再重启设备。当然，也可以在解锁SIM卡并重启后，先进入PIN码验证，验证成功后，再把PIN码验证功能关闭。
 
@@ -111,7 +111,7 @@ sim.unblockPin(puk, newPin)
 
 注意，由于SIM卡解锁时，我们已经重新设置了PIN码，因此进行PIN码验证和关闭PIN码验证时，必须使用最新设置的PIN码。
 
-![](../../../media/network-comm/nic/cellular/使用最新设置的PIN码进行验证和关闭验证.png)
+![](../../../media/network-comm/nic/cellular/verify-with-latest-pin-and-disable.png)
 
 步骤3：重启设备，确认SIM卡状态是否为1。
 
@@ -123,11 +123,11 @@ sim.unblockPin(puk, newPin)
 
 情况1：SIM卡状态值为1，设备网络注册已经成功，并且蜂窝无线网卡也激活成功，但是无法进行网络业务，比如无法发送数据或者接收数据。
 
-![](../../../media/network-comm/nic/cellular/无线网卡激活成功.png)
+![](../../../media/network-comm/nic/cellular/nic-activation-success.png)
 
 情况2：SIM卡状态值为1，但是网络注册失败。
 
-![](../../../media/network-comm/nic/cellular/SIM卡状态为1但是注网失败.png)
+![](../../../media/network-comm/nic/cellular/sim-status-1-registration-failed.png)
 
 
 
@@ -139,7 +139,7 @@ sim.unblockPin(puk, newPin)
 
 这种情况是指模组已经正常检测到SIM卡，即通过`sim.getStatus()`方法查询结果为1，但是通过`net.getState()`方法查询模组网络注册状态，发现网络注册状态既不是1也不是5。
 
-![](../../../media/network-comm/nic/cellular/SIM卡状态为1但是注网失败.png)
+![](../../../media/network-comm/nic/cellular/sim-status-1-registration-failed.png)
 
 导致这种情况的原因有很多，常见的有下面这些：
 
@@ -153,7 +153,7 @@ net.csqQueryPoll()
 
 操作如下：
 
-![](../../../media/network-comm/nic/cellular/csq查询.png)
+![](../../../media/network-comm/nic/cellular/csq-query.png)
 
 
 
@@ -282,7 +282,7 @@ if __name__ == '__main__':
 
 蜂窝无线网卡自动激活失败，特指模组网络已经注册成功，但是无线网卡激活失败的情况。即模组网络注册成功了，但是没有获取到IP信息。如下图所示：
 
-![](../../../media/network-comm/nic/cellular/无线网卡激活失败.png)
+![](../../../media/network-comm/nic/cellular/nic-activation-failed.png)
 
 一般这种情况，可能有如下3种原因：
 
@@ -315,7 +315,7 @@ if __name__ == '__main__':
 
 如果像下图中所示一样，`usr`目录下存在`datacall_config.json`文件，说明用户配置过QuecPython无线网卡的开机自动激活功能或者自动重连功能。如果不存在该文件，则无需再进行后面的步骤。
 
-![](../../../media/network-comm/nic/cellular/QPYcom查看usr目录是否有拨号配置文件.png)
+![](../../../media/network-comm/nic/cellular/qpycom-check-usr-dial-config-file.png)
 
 步骤2：打开`datacall_config.json`文件，进一步确认每一路无线网卡的配置情况。
 
@@ -347,7 +347,7 @@ if __name__ == '__main__':
 
 * 方式1：直接删除`usr`目录下的`datacall_config.json`文件，然后重启设备。
 
-![](../../../media/network-comm/nic/cellular/QPYcom删除拨号配置文件.png)
+![](../../../media/network-comm/nic/cellular/qpycom-delete-dial-config-file.png)
 
 * 方式2：使用`dataCall.setAutoActivate`方法打开某一路无线网卡开机自动激活功能，然后重启设备。
 
@@ -359,7 +359,7 @@ if __name__ == '__main__':
 >>> dataCall.setAutoConnect(1, 1) # 开启第一路无线网卡的自动重连功能
 ```
 
-![](../../../media/network-comm/nic/cellular/开启第一路网卡自动激活和自动重连.png)
+![](../../../media/network-comm/nic/cellular/enable-nic1-auto-activate-and-reconnect.png)
 
 
 

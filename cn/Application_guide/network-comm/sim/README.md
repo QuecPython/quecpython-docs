@@ -32,7 +32,7 @@ SIM卡种类很多，根据外形尺寸、用途不同可以分为多种类型�
 
 根据尺寸不同，SIM卡可以分为标准SIM卡（也叫Mini SIM卡）、Micro SIM卡、Nano SIM卡。这三种SIM卡的功能是一样的，只是尺寸不同。具体差异如下图所示：
 
-![](../../media/network-comm/sim/SIM卡分类.png)
+![](../../media/network-comm/sim/sim-card-types.png)
 
 
 

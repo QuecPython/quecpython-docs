@@ -22,7 +22,7 @@ The QuecPython_EC600X/EC800X Core Board is a minimum-function core development b
 
 The main functional components and interface layout of the development board are shown in the figure below.
 
-![](./media/ec600x-ec800x-core-evb/核心板-产品功能.png)
+![](./media/ec600x-ec800x-core-evb/core-board-product-features.png)
 
 ## **Document Downloads**
 
@@ -36,13 +36,13 @@ The main functional components and interface layout of the development board are
 
 The main pin layout of the development board is shown in the figures below.
 
-![](./media/ec600x-ec800x-core-evb/核心板-锵.png)
+![](./media/ec600x-ec800x-core-evb/core-board-qiang-pinout.png)
 
-![](./media/ec600x-ec800x-core-evb/核心板-轩.png)
+![](./media/ec600x-ec800x-core-evb/core-board-xuan-pinout.png)
 
-![](./media/ec600x-ec800x-core-evb/核心板-熵.png)
+![](./media/ec600x-ec800x-core-evb/core-board-shang-pinout.png)
 
-![](./media/ec600x-ec800x-core-evb/核心板-宇.png)
+![](./media/ec600x-ec800x-core-evb/core-board-yu-pinout.png)
 
 
 ## Quick Start Guide
