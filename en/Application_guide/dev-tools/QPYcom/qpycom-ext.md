@@ -2,7 +2,7 @@
 
 ## FOTA Upgrade Package Making Process
 
-After clicking "**Make fota files**", three options will pop up, ASR Fota, Unisoc Fota and 200A Fota.
+After clicking **Make fota files**, three options will pop up, ASR Fota, Unisoc Fota and 200A Fota.
 
 ![](../../media/dev-tools/qpycom/fota_1.png)
 
@@ -10,13 +10,13 @@ After clicking "**Make fota files**", three options will pop up, ASR Fota, Uniso
 
 Step 1: Select the new and old firmware packages for delta package making.
 
-Step 2: Click "**OK**" to generate the delta package. The generated delta package will be located in the specified folder. If not specified, the package will be stored in the *exes/ASR_Fotatools* directory.
+Step 2: Click **OK** to generate the delta package. The generated delta package will be located in the specified folder. If not specified, the package will be stored in the *exes/ASR_Fotatools* directory.
 
 **Unisoc FOTA Upgrade Package Making**
 
 Step 1: Select the new and old firmware packages for delta package making.
 
-Step 2: Click "**OK**" to generate the delta package.
+Step 2: Click **OK** to generate the delta package.
 
 ` The implementation principle refers to [FOTA](../../firmware-upgrade/firmware-ota.md). `
 
@@ -24,7 +24,7 @@ Step 2: Click "**OK**" to generate the delta package.
 
 Step 1: Select the new and old firmware packages for delta package making.
 
-Step 2: Click "**OK**" to generate the delta package.
+Step 2: Click **OK** to generate the delta package.
 
 
 
@@ -32,7 +32,7 @@ Step 2: Click "**OK**" to generate the delta package.
 
 There are two ways to trigger the upgrade:
 
-Method 1: Click "**Help > Check update**", the version upgrade detection will start. If there is a new version, an upgrade confirmation window will pop up.
+Method 1: Click **Help > Check update**, the version upgrade detection will start. If there is a new version, an upgrade confirmation window will pop up.
 
 You can choose to upgrade, ignore this upgrade or ignore this pop-up.
 
@@ -46,7 +46,7 @@ As shown in the figure:
 
 ## Toolkit
 
-Click "**The toolkit**" and select an option in the sub-menu to quickly execute the configured codes.
+Click **The toolkit** and select an option in the sub-menu to quickly execute the configured codes.
 
 ## Add quickCMD
 

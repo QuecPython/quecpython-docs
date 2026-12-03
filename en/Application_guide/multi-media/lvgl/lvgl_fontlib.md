@@ -52,7 +52,7 @@ This method is relatively simple for adding new built-in fonts, but the font qua
 3. Set the *bpp*. Higher value results smoother (anti-aliased) font.
 4. Select a local TTF or WOFF font file (Make sure the font is free for commercial use), which is the target font you want to convert to.
 5. Enter the characters that must be included in the font, including spaces, symbols, numbers, and letters.
-6. After completing the above five steps, click "**Convert**" to perform the online conversion, and the font will be automatically downloaded to your local device.
+6. After completing the above five steps, click **Convert** to perform the online conversion, and the font will be automatically downloaded to your local device.
 7. Copy the generated C file to the *`pythonSDK\services\microPython\lib\lvgl\lvgl\src\font`* folder in your LVGL project directory.
 
 You can follow the above steps to add multiple font C files to the font directory.

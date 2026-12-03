@@ -80,6 +80,6 @@ Besides that, a backup restoration is embedded in QPYcom, which will be triggere
 
 Unnecessary actually. The QPYcom can not only merge the customer scripts into the firmware but also burn in batch, which can improve the efficiency greatly. For specific operations, please refer to the `QuecPython official website-Document Center-Advanced Development-Mass Production` in detail.
 
-### **How to make the upgrade package required for FOTA upgrade? **
+### **How to make the upgrade package required for FOTA upgrade?**
 
 Up to QPYcom\_V3.1.1, QPYcom has already supported making upgrade packages for ASR\_CAT-1/RDA\_CAT-1/EC200A. The operation process is simple: Click the "FOTA Upgrade" button on the QPYcom, select different options according to different models and then carry out step by step. 

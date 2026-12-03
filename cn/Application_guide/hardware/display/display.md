@@ -548,7 +548,7 @@ MIPI 协议实际上是一系列接口的协议，包含液晶、摄像头等等
 
 本章节将基于 QuecPython 铀 235 开发板驱动 ST7701S（480\*854）屏幕，介绍 MIPI LCD 的调试。
 
-由于 QuecPython 下 LCD 的相关**[API](../../../api_reference/peripherals/machine/machine.LCD.md#lcd.mipi_init)**已经开发好，用户可以直接依照[API](../../../api_reference/peripherals/machine/machine.LCD.md#lcd.mipi_init)格式，编写 MIPI 屏幕驱动。
+由于 QuecPython 下 LCD 的相关 **[API](../../../api_reference/peripherals/machine/machine.LCD.md#lcd.mipi_init)** 已经开发好，用户可以直接依照[API](../../../api_reference/peripherals/machine/machine.LCD.md#lcd.mipi_init)格式，编写 MIPI 屏幕驱动。
 
 <font color='red'>**注意：** 目前 QuecPython 支持 mipi 的平台仅支持 RGB565 格式. </font>
 

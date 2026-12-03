@@ -89,7 +89,7 @@ The cloud configuration parameters vary with the selected `cloud type`. When the
 
 ![](../media/dev-tools/dtu-tool/mqtt-parameter-configuration.png)
 
-> The subscription topic and publishing topic are both in the format of "**<font color='red'>JSON format with the topic ID as the key and the topic string as the value</font>**".
+> The subscription topic and publishing topic are both in the format of **<font color='red'>JSON format with the topic ID as the key and the topic string as the value</font>**.
 >
 > For example: the parameter `{"0":"/F79933DC83A4/connect_packet/adv_publish"}` indicates that the topic with ID `"0"` is `"/F79933DC83A4/connect_packet/adv_publish"`.
 

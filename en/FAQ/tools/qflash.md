@@ -8,6 +8,6 @@ Close QFlash, reboot the module and try again.
 
 The QFlash cannot directly download the firmware with the **.bin**  and needs to be modified to **.zip**.
 
-### **Is there any limitation when detecting the download port via QFlash? **
+### **Is there any limitation when detecting the download port via QFlash?**
 
 It is indeed. As a result, please power on device before downloading. 

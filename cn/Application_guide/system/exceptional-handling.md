@@ -190,7 +190,7 @@ ECX00U使用的dump抓取工具与日志抓取工具一致，均为cooltools。�
 
 ![](../media/system/exceptional-handling/unisoc_usb.png)
 ![](../media/system/exceptional-handling/cooltool1.png)
-然后在Plugins菜单下拉框中选择“**Activate Tracer**”启动Trace tool插件，并点击Tracer工具栏上的绿色箭头，如果有日志输出，则说明模组已经和日志工具连接成功
+然后在Plugins菜单下拉框中选择 **Activate Tracer** 启动Trace tool插件，并点击Tracer工具栏上的绿色箭头，如果有日志输出，则说明模组已经和日志工具连接成功
 
 ![](../media/system/exceptional-handling/cooltool2.png)
 ![](../media/system/exceptional-handling/cooltool3.png)

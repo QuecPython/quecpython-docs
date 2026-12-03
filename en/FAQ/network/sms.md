@@ -1,6 +1,6 @@
 # FAQ on SMS
 
-### **Does LTEonly support SMS function and rely on VOLTE? **
+### **Does LTEonly support SMS function and rely on VOLTE?**
 
 Depending on the specific model, most models will support the SMS function and do not necessarily need to rely on VOLTE.
 

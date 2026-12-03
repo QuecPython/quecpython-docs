@@ -48,19 +48,19 @@ For BG95, select the firmware package from the official website, and extract the
 
 - <font color='red'>**Step 3: Set Download Mode**</font>
 
-Click on the drop-down arrow next to **"Download script"** and select **"Download FW"**.
+Click on the drop-down arrow next to **Download script** and select **Download FW**.
 
 - <font color='red'>**Step 4: Flash Firmware**</font>
 
-Click on **"Download FW"** to initiate the firmware download. The download process will display a progress bar and percentage. Wait for the download to complete, and you will receive a popup notification indicating a successful download.
+Click on **Download FW** to initiate the firmware download. The download process will display a progress bar and percentage. Wait for the download to complete, and you will receive a popup notification indicating a successful download.
 
 | Module model | Notes |
 | ------------ | ----- |
-| BC25   | You need to open the firmware download serial port first, then click **"Download FW"**. Clicking directly will prompt you to open the serial port. |
-| EC200A | After clicking **"Download FW"**, a prompt **"Please restart the board and press RESET"** will appear. Press the **"RESET"** button once to start downloading the firmware. |
-| EC600E | Short-circuit the BOOT and GND pins on the development board and press the **"RESET"** button to bring up the download port, then immediately click **"Download FW"** to start downloading the firmware. |
-| EC800E | Short-circuit the BOOT and GND pins on the development board and press the **"RESET"** button to bring up the download port, then immediately click **"Download FW"** to start downloading the firmware. |
-| EC800Z | Short-circuit the BOOT and EXT pins on the development board and press the **"RESET"** button to bring up the download port. The duration is short, so quickly click **"Download FW"** to start downloading the firmware. |
-| EG800Z | Short-circuit the BOOT and EXT pins on the development board and press the **"RESET"** button to bring up the download port. The duration is short, so quickly click **"Download FW"** to start downloading the firmware. |
+| BC25   | You need to open the firmware download serial port first, then click **Download FW**. Clicking directly will prompt you to open the serial port. |
+| EC200A | After clicking **Download FW**, a prompt **Please restart the board and press RESET** will appear. Press the **RESET** button once to start downloading the firmware. |
+| EC600E | Short-circuit the BOOT and GND pins on the development board and press the **RESET** button to bring up the download port, then immediately click **Download FW** to start downloading the firmware. |
+| EC800E | Short-circuit the BOOT and GND pins on the development board and press the **RESET** button to bring up the download port, then immediately click **Download FW** to start downloading the firmware. |
+| EC800Z | Short-circuit the BOOT and EXT pins on the development board and press the **RESET** button to bring up the download port. The duration is short, so quickly click **Download FW** to start downloading the firmware. |
+| EG800Z | Short-circuit the BOOT and EXT pins on the development board and press the **RESET** button to bring up the download port. The duration is short, so quickly click **Download FW** to start downloading the firmware. |
 
 ![](media/readme/firmware.gif)

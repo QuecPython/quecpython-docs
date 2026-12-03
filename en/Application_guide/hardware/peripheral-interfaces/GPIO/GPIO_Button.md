@@ -19,7 +19,7 @@ In condition that the button input design in embedded system is involved, please
    - Select one suitable GPIO pin and configure it as input. 
    - Connect button to designated GPIO, GND or VCC. 
    - It is a must to ensure the selected GPIO pin is not endowed with other vital function or backup function such as UART and I2C. 
-3. **Power Supply & GND Connection **:
+3. **Power Supply & GND Connection**:
    - Please guarantee the other side of button is connected to GND or VCC, which is determined by its design and pull up/down resistor used. 
    - Make sure the power and GND connection are stable and reliable since the button may be operated frequently. 
 4. **Bounce and Debounce**: 

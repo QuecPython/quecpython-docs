@@ -297,7 +297,7 @@ CATStudio工具支持导出pacp文件，下面说明如何通过CATStudio工具�
 
 ## 常见问题
 
-**问题1：**使用QWinLog工具抓取log失败，并弹出如下窗口，是什么原因？
+**问题1**：使用QWinLog工具抓取log失败，并弹出如下窗口，是什么原因？
 
 ![](../../media/dev-tools/LogTool/QWinLog-open-port-failed.png)
 

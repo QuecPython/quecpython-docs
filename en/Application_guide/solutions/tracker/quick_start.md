@@ -216,8 +216,8 @@ Send instructions to the device end for device control and data exchange through
 
 ### OTA
 
-> **Firmware upgrade only supports differential upgrade, not full package upgrade **;
->**Project file upgrade package, made by modifying the project code file extension to '. bin', uploaded to the cloud, can upload multiple files **.
+> **Firmware upgrade only supports differential upgrade, not full package upgrade**;
+> **Project file upgrade package, made by modifying the project code file extension to '. bin', uploaded to the cloud, can upload multiple files**.
 
 #### Firmware Upgrade
 

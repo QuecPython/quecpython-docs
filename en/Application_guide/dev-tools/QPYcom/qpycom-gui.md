@@ -84,7 +84,7 @@ The buttons on the REPL page are explained as follows:
 
 ### Save
 
--   Click "**Save**" to select the path for saving logs. 
+-   Click **Save** to select the path for saving logs. 
 
 ![](../../media/dev-tools/qpycom/image20.png)
 
@@ -92,41 +92,41 @@ The buttons on the REPL page are explained as follows:
 
 ### Exit
 
--   Click "**Exit**" to exit the tool application.
+-   Click **Exit** to exit the tool application.
 
 ![](../../media/dev-tools/qpycom/image22.png)
 
 
 ## "View" Tab in Toolbar
 
-The "View" tab includes functions "**Interactive command line**", "**File browsing**", "**FW/script download**", "**Software setting**", "**Language**", "**Module log**", and "**Download log**".
+The "View" tab includes functions **Interactive command line**, **File browsing**, **FW/script download**, **Software setting**, **Language**, **Module log**, and **Download log**.
 
 ![](../../media/dev-tools/qpycom/image23.png)
 
 ### Interactive Command Line
 
-By clicking "**View > Interactive command line**", you can enter the "REPL" page, where you can manually send commands to interact with the module through the interactive window. The "REPL" page is shown below.
+By clicking **View > Interactive command line**, you can enter the "REPL" page, where you can manually send commands to interact with the module through the interactive window. The "REPL" page is shown below.
 
 ![](../../media/dev-tools/qpycom/image14.png)
 
 ### File Browsing
 
-By clicking "**View > File browsing**", you can enter the "File" page, where you can upload, view, add, and delete the Python files in both your local disks and the module.
+By clicking **View > File browsing**, you can enter the "File" page, where you can upload, view, add, and delete the Python files in both your local disks and the module.
 
 ![](../../media/dev-tools/qpycom/image39.png)
 
 
-In addition to uploading files by clicking "**+**" on the page, you can also upload a local file to the module by drag-and-drop. Select the local file on the left and drag it to the folder on the right to upload the file. The download progress will be displayed in the status bar. Note that files can only be dragged and dropped into folders. If you drop a file to a wrong location, an error will be prompted. You can call `uos.mkdir()` to create a new folder in the module and then drag and drop the local file to the new folder in the module. Note that files can only be dragged and dropped into folders indicated with "+" and "-". For folders with no symbols, refresh the page.
+In addition to uploading files by clicking **+** on the page, you can also upload a local file to the module by drag-and-drop. Select the local file on the left and drag it to the folder on the right to upload the file. The download progress will be displayed in the status bar. Note that files can only be dragged and dropped into folders. If you drop a file to a wrong location, an error will be prompted. You can call `uos.mkdir()` to create a new folder in the module and then drag and drop the local file to the new folder in the module. Note that files can only be dragged and dropped into folders indicated with "+" and "-". For folders with no symbols, refresh the page.
 
 ### FW/Script Download
 
-By clicking "**View > FW/script download**", you can upload Python script files in batches and download firmware to modules. The operation steps are as follows:
+By clicking **View > FW/script download**, you can upload Python script files in batches and download firmware to modules. The operation steps are as follows:
 
 -   Create a project on the left navigation bar.
--   Click "**Choose FW**" to choose the firmware from the local disk. The firmware is located in the *firmware* directory of the SDK. Note that the firmware format can only be .zip.
--   Select the script to download as indicated in the figure below. You can also select a script and click "**-**" in the lower left corner to delete it.
--   Switch between "**Download script**" and "**Download FW**" by clicking the inverted triangle icon in the lower right corner.
--   After selecting the firmware and the required script files, click "**Combine**" to generate the file for mass production. During the combination process, all controls except the progress bar are disabled. Please make sure that the USB AT Port is not occupied during the download progress.
+-   Click **Choose FW** to choose the firmware from the local disk. The firmware is located in the *firmware* directory of the SDK. Note that the firmware format can only be .zip.
+-   Select the script to download as indicated in the figure below. You can also select a script and click **-** in the lower left corner to delete it.
+-   Switch between **Download script** and **Download FW** by clicking the inverted triangle icon in the lower right corner.
+-   After selecting the firmware and the required script files, click **Combine** to generate the file for mass production. During the combination process, all controls except the progress bar are disabled. Please make sure that the USB AT Port is not occupied during the download progress.
 -   Note that on the "Download" page in the versions 1.6 and above, scripts have been downloaded as files in a directory format to the module. The original buttons have been removed. You can right-click a file or folder for addition, deletion and modification. You can also drag and drop a file from the local disk to the QPYcom. Click "Download script" to download the script to the module.
 
 As shown in the figure:
@@ -138,43 +138,43 @@ As shown in the figure:
 
 ### Software setting
 
-By clicking "**View > Software setting**", you can enter the "Settings" page, where you can set whether to automatically save the module log, the size limit of a single log for saving, the maximum number of logs that can be saved, serial port parameters (including the parity bit, data bit, stop bit and flow control), *mpy-cross* path, and the font for the "REPL" page. These settings can be saved persistently. 
+By clicking **View > Software setting**, you can enter the "Settings" page, where you can set whether to automatically save the module log, the size limit of a single log for saving, the maximum number of logs that can be saved, serial port parameters (including the parity bit, data bit, stop bit and flow control), *mpy-cross* path, and the font for the "REPL" page. These settings can be saved persistently. 
 
 ![](../../media/dev-tools/qpycom/image44.png)
 
 ### Language
 
--   By clicking "**View > Language**", you can switch the tool's language. Currently, only simplified Chinese and English are supported.
+-   By clicking **View > Language**, you can switch the tool's language. Currently, only simplified Chinese and English are supported.
 
 ### Module Log
 
--   By clicking "**View > Module log**", you can view module logs and select a new path for saving the module logs.
+-   By clicking **View > Module log**, you can view module logs and select a new path for saving the module logs.
 
 ### Download Log
 
--   By clicking "**View > Download log**", you can view download logs and select a new path for saving the download logs.
+-   By clicking **View > Download log**, you can view download logs and select a new path for saving the download logs.
 
 ## "Tutorials" Tab in Toolbar
 
 ### Official Website
 
--   By clicking "**Tutorial > Official Website**", you can access QuecPython official website.
+-   By clicking **Tutorial > Official Website**, you can access QuecPython official website.
 
 ### Online Wiki
 
--   By clicking "**Tutorial > Online wiki**", you can access QuecPython wiki tutorials.
+-   By clicking **Tutorial > Online wiki**, you can access QuecPython wiki tutorials.
 
 ### Online Tutorial
 
--   By clicking "**Tutorial > Online tutorial**", you can access QuecPython video tutorials.
+-   By clicking **Tutorial > Online tutorial**, you can access QuecPython video tutorials.
 
 ### Online Communication
 
--   By clicking "**Tutorial > Online communication**", you can access QuecPython online community.
+-   By clicking **Tutorial > Online communication**, you can access QuecPython online community.
 
 ### Data Download
 
--   By clicking "**Tutorial > Data download**", you can access the QuecPython resource download center.
+-   By clicking **Tutorial > Data download**, you can access the QuecPython resource download center.
 
 ## "Help" Tab in Toolbar
 
@@ -182,7 +182,7 @@ By clicking the sub-menus in the "Help" tab, you can check the version and wheth
 
 ### Check Updates
 
-If you click "**Help > Check updates**", the tool will check whether there is a new version. If there is no new version, the notification that the current version is already up to date will pop up. If there is a new version, the update content and version number will pop up.
+If you click **Help > Check updates**, the tool will check whether there is a new version. If there is no new version, the notification that the current version is already up to date will pop up. If there is a new version, the update content and version number will pop up.
 
 -   For a mandatory update pop-up, if you select to update, the update progress will start. If you select to cancel, you will exit QPYcom directly.
 
@@ -196,20 +196,20 @@ If you click "**Help > Check updates**", the tool will check whether there is a 
 
 ### Changelog
 
--   By clicking "**Help > changelog**", you can open the tool's changelog and view the revision history. The changelog file is located in the tool's root directory.
+-   By clicking **Help > changelog**, you can open the tool's changelog and view the revision history. The changelog file is located in the tool's root directory.
 
 ### Application Guide
 
--   By clicking "**Help > application guide**", you can enter the document center and view the tool's user manual.
+-   By clicking **Help > application guide**, you can enter the document center and view the tool's user manual.
 
 ### About Quectel
 
--   By clicking "**Help > About Quectel**", you can visit the Quectel official website.
+-   By clicking **Help > About Quectel**, you can visit the Quectel official website.
 
 ### About QuecPython
 
--   By clicking "**Help > About QuecPython**", you can visit the QuecPython official website.
+-   By clicking **Help > About QuecPython**, you can visit the QuecPython official website.
 
 ### Version
 
--   By clicking "**Help > Version**", the current version number of QPYcom will be displayed.
+-   By clicking **Help > Version**, the current version number of QPYcom will be displayed.

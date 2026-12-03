@@ -81,7 +81,7 @@ The main screenis the information center for agricultural management. Its design
 <img src="../../media/solutions/Agriculture-Control-Panel/UI_Main_interface.png" style="zoom: 107%;display: block; margin: 0 auto;" />
 
 components:
-1. **Weather information **:
+1. **Weather information**:
 
   - Current weather conditions: including temperature, weather conditions (sunny, rainy, cloudy, etc.), wind speed and direction.
 
@@ -89,19 +89,19 @@ components:
 
     After clicking, you can enter the complete weather interface
 
-2. **Historical curves of temperature and humidity **:
+2. **Historical curves of temperature and humidity**:
 
   * Real time updated temperature and humidity data, presented in the form of a curve graph, for easy observation of short-term and long-term trends.
   * This may include comparisons of data on a daily, weekly, monthly, or even yearly basis.
 
-3. **Common environmental parameters **:
+3. **Common environmental parameters**:
 
   - Soil moisture: Real time display of soil moisture level
   - Soil pH value: Monitor soil pH value.
   - O2 concentration: Display the current ambient oxygen concentration.
   - Temperature: Real time display of current room temperature, particularly crucial for greenhouse crop growth.
 
-4. **Alarm Information **:
+4. **Alarm Information**:
 
   - The system monitors and alerts in real-time for any abnormal situations, such as sudden deviation of temperature or humidity from normal range, unauthorized intrusion, equipment failure, etc.
 

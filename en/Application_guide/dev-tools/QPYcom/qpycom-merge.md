@@ -6,11 +6,11 @@ On the ''**Download**" page, you can combine local Python script files with firm
 
 - Create a project in the left navigation bar.
 
-- Click "**Choose FW**" to choose the firmware from the local disk.
+- Click **Choose FW** to choose the firmware from the local disk.
 
-- Select the scripts to be combined as indicated in the figure below. You can right-click a specified script file and click "**Delete**" to delete the file. You can also import an entire directory to combine projects with complex directory structures by clicking "**One click import**".
+- Select the scripts to be combined as indicated in the figure below. You can right-click a specified script file and click **Delete** to delete the file. You can also import an entire directory to combine projects with complex directory structures by clicking **One click import**.
 
-- You can select "**Encryption**" and "**Backup**" to enable file backup and encryption.
+- You can select **Encryption** and **Backup** to enable file backup and encryption.
 
 ![](../../media/dev-tools/qpycom/image46.png)
 
@@ -24,8 +24,8 @@ On the ''**Download**" page, you can combine local Python script files with firm
 
 - Note:
 
-  1. If "**Backup**" is not selected, both the *usr* partition and the non-usr part of *bak* partition will be combined with the firmware and neither will be backed up.
-  2. Files will only be backed up if they exist in both *usr* and *bak/usr* and the "**Backup**" option is selected.
+  1. If **Backup** is not selected, both the *usr* partition and the non-usr part of *bak* partition will be combined with the firmware and neither will be backed up.
+  2. Files will only be backed up if they exist in both *usr* and *bak/usr* and the **Backup** option is selected.
 
 ## Backup File
 
@@ -49,7 +49,7 @@ If the backed-up files are accidentally deleted, they can be restored by restart
 
 QPYcom can encrypt the *.py* scripts to *.mpy* files during the firmware combination process to meet the requirement of code security.
 
-The encrypted *.mpy* files cannot be read, but can still be used by importing the library. However, you cannot execute the script by clicking "**Run**" on QPYcom.
+The encrypted *.mpy* files cannot be read, but can still be used by importing the library. However, you cannot execute the script by clicking **Run** on QPYcom.
 
 During the script encryption process, QPYcom will skip the *main.py* file. The general coding convention is to use *main.py* as the entry file to call other code.
 
@@ -57,9 +57,9 @@ For example, after being encrypted, *user.py* will become *user.mpy*. We can dir
 
 ### Encryption Steps
 
-1. Following the steps of "Combine Firmware and Script", after selecting the firmware and scripts to be combined, select "**Encryption**" to enable the file encryption.
+1. Following the steps of "Combine Firmware and Script", after selecting the firmware and scripts to be combined, select **Encryption** to enable the file encryption.
 
-2. After selecting "**Encryption**", click "**Combine**". The selected scripts will be encrypted before being combined to ensure all combined scripts in the firmware are in *.mpy* format. After the combination is completed, you can find the generated *.mpy* file in the *mpy* folder in the directory.
+2. After selecting **Encryption**, click **Combine**. The selected scripts will be encrypted before being combined to ensure all combined scripts in the firmware are in *.mpy* format. After the combination is completed, you can find the generated *.mpy* file in the *mpy* folder in the directory.
 
 ![](../../media/dev-tools/qpycom/image47.png)
 
@@ -86,7 +86,7 @@ Example (encrypting user.py): mpy-cross-amd64.exe -o user.mpy -mno-unicode user.
 
 1. If you need to add an external partition image when combining firmware and creating a file system, you can combine external partitions.
 
-2. Select "**Ext**" on the "**Download**" page. Then a directory named "ext" will be added to the "User scripts/files" window.
+2. Select **Ext** on the **Download** page. Then a directory named "ext" will be added to the "User scripts/files" window.
 
 3. Add files to this directory and continue the combination process to combine the firmware with the external partition.
 

@@ -537,8 +537,8 @@ Usage: Short the usb_boot pin to ground, and then power on the module. At this t
 > SPRD U2S Port (EC200U and EG91xU series modules)
 
 Start flashing the firmware on the host as follows:
-**QPYCom:** After loading the firmware, select the corresponding download port for the module based on the model, and then click "**Firmware Download**" to start the flashing process.
-**QFlash:** After loading the firmware, select the corresponding download port for the module based on the model, and then click "**Start**" to start the flashing process.
+**QPYCom:** After loading the firmware, select the corresponding download port for the module based on the model, and then click **Firmware Download** to start the flashing process.
+**QFlash:** After loading the firmware, select the corresponding download port for the module based on the model, and then click **Start** to start the flashing process.
 
 **USB_BOOT Boot Time Sequence Diagram:**
 

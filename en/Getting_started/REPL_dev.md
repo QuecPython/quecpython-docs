@@ -29,7 +29,7 @@ BG95, BG600L series module interface name is **Quectel USB NEMA Port**
 
 - <font color='red'>**Step2: Open the Serial Port**</font>
 
-Click "**Open port**", enter **print('hello world')** on the "REPL" page, and press "**Enter**" to view the execution result.
+Click **Open port**, enter **print('hello world')** on the "REPL" page, and press **Enter** to view the execution result.
 
 ```python
 >>> print('hello world')

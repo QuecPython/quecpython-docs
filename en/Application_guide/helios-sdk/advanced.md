@@ -202,7 +202,7 @@ With the concept of hierarchical classification mentioned above, you can write C
 
 ### 3.2 Adding a Module
 
-**Step 1: Create A File Named *modtest.c* **
+**Step 1: Create A File Named *modtest.c***
 
 Go to the *services\microPython\ports\quectel\core\source* directory and create the *modtest.c* file.
 

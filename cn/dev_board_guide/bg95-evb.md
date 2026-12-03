@@ -147,7 +147,7 @@ QuecPython_BG95_EVB 开发板是一款专门针对QuecPython设计的、小巧�
   ![](media/readme/driver_eg912u.png)
 
 
-- 下载后解压驱动压缩包，找到**"setup.exe"** 或者是**"setup.bat"**，双击运行即可，安装完之后打开设备管理器就可以看到设备管理器中端口的黄色感叹号消失了，说明安装成功，能够正常通信。
+- 下载后解压驱动压缩包，找到**setup.exe** 或者是 **setup.bat**，双击运行即可，安装完之后打开设备管理器就可以看到设备管理器中端口的黄色感叹号消失了，说明安装成功，能够正常通信。
 
 >  出现 <font color='red'>Mobile ECM Network Adapter </font>或 <font color='red'>CDC Ethernet Control Modle (ECM) </font>等设备未被识别属于正常现象，不影响固件烧录和后续开发，无需理会。
 
@@ -200,7 +200,7 @@ QuecPython_BG95_EVB 开发板是一款专门针对QuecPython设计的、小巧�
 
 - <font color='red'>**Step1：创建项目**</font>
 
-首先确保模组连接正常并已开机，打开QPYcom工具进入下载页面，点击**"创建"**项目，新建要下载的固件项目，项目名称自定义，配置完成后持久化保存
+首先确保模组连接正常并已开机，打开QPYcom工具进入下载页面，点击 **创建** 项目，新建要下载的固件项目，项目名称自定义，配置完成后持久化保存
 
 - <font color='red'>**Step2：选择固件**</font>
 
@@ -210,13 +210,13 @@ QuecPython_BG95_EVB 开发板是一款专门针对QuecPython设计的、小巧�
 
 - <font color='red'>**Step3：设置下载模式**</font>
 
-单击**“Download script”**右侧的下拉选择箭头，选择**"Download FW"**
+单击 **Download script** 右侧的下拉选择箭头，选择 **Download FW**
 
 - <font color='red'>**Step4：开始烧录固件**</font>
 
-点击**"Download FW"**后，开始下载固件,下载过程会有进度条和进度百分比显示，等待下载完毕会有弹窗提示下载成功
+点击 **Download FW** 后，开始下载固件,下载过程会有进度条和进度百分比显示，等待下载完毕会有弹窗提示下载成功
 
-> 其中BG95系列需要打开DM串口后再点击**"Download FW"**，直接点击会提示打开串口 
+> 其中BG95系列需要打开DM串口后再点击 **Download FW**，直接点击会提示打开串口 
 
 ![](media/readme/firmware.gif)
 
@@ -269,7 +269,7 @@ print("hello world")
 
 - <font color='red'>**Step2：通过工具按钮下载**</font>
 
-可以通过文件页面右侧上面的 "**+**","**-**" 按钮来上传和删除文件
+可以通过文件页面右侧上面的 **+**, **-** 按钮来上传和删除文件
 
 - <font color='red'>**Step3：通过拖拽形式下载**</font>
 
@@ -316,7 +316,7 @@ example.exec("/usr/helloworld.py") # filePath为要执行的脚本文件路径
 
 - <font color='red'>**Step3：通过GUI工具执行脚本**</font>
 
-或者通过QPYcom文件页面 **执行** 按钮执行脚本文件,在工具的文件页面选择要执行的脚本文件然后点击 "**▷**"按钮
+或者通过QPYcom文件页面 **执行** 按钮执行脚本文件,在工具的文件页面选择要执行的脚本文件然后点击 **▷** 按钮
 
 执行结果如图
 

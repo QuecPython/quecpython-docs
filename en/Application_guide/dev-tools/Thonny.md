@@ -38,7 +38,7 @@ There are two installation methods for Thonny:
 
 ### Installation using the Installer
 
-Taking the `64-bit Windows 10` environment as an example, install the program `Installer with 64-bit Python 3.10`. After downloading the installer *`thonny-4.1.2.exe`*, double-click to run it and click "**`Next`**" to complete the installation. After installation, find the desktop application icon to run it.
+Taking the `64-bit Windows 10` environment as an example, install the program `Installer with 64-bit Python 3.10`. After downloading the installer *`thonny-4.1.2.exe`*, double-click to run it and click **`Next`** to complete the installation. After installation, find the desktop application icon to run it.
 
 ![](../media/dev-tools/thonny/installer.png)
 
@@ -74,7 +74,7 @@ Run Thonny by executing `python -m thonny`, and the Thonny window will appear.
 
 ### Select and Configure Interpreter
 
-In the menu bar, select "**`Run`**" --> "**`Configure interpreter`**".
+In the menu bar, select **`Run`** --> **`Configure interpreter`**.
 
 ![](../media/dev-tools/thonny/inter.png)
 
@@ -88,7 +88,7 @@ In the Thonny text editing area, edit the Python script.
 
 ![](../media/dev-tools/thonny/hello_en.png)
 
-> Press "**`Ctrl + S`**" and select a path in the pop-up window to save the current Python script file.
+> Press **`Ctrl + S`** and select a path in the pop-up window to save the current Python script file.
 
 ## Set Up QuecPython Environment
 
@@ -96,7 +96,7 @@ In the Thonny text editing area, edit the Python script.
 
 #### Installation using the Thonny Interface
 
-In the menu bar, select "**`Tools`**" --> "**`Manage plug-ins`**" to open the plugin management interface.
+In the menu bar, select **`Tools`** --> **`Manage plug-ins`** to open the plugin management interface.
 
 ![](../media/dev-tools/thonny/manage_plugins.png)
 
@@ -104,7 +104,7 @@ In the search bar, search for `thonny-quecpython`.
 
 ![](../media/dev-tools/thonny/thonny-quecpython.png)
 
-Click  "**`Install`**" to download and install the plugin (Note: After downloading, you need to restart Thonny for the changes to take effect).
+Click  **`Install`** to download and install the plugin (Note: After downloading, you need to restart Thonny for the changes to take effect).
 
 #### Installation using PIP
 
@@ -125,7 +125,7 @@ Recommended pip mirror
 
 #### Open the Plugin Interface
 
-In the menu bar, select "**`Tools`**" --> "**`QuecPython Kits`**" to open the plugin interface. The sub-interface will appear at the bottom of the screen, as shown in the following image.
+In the menu bar, select **`Tools`** --> **`QuecPython Kits`** to open the plugin interface. The sub-interface will appear at the bottom of the screen, as shown in the following image.
 
 ![](../media/dev-tools/thonny/quecpython_kits_view_en.png)
 
@@ -143,7 +143,7 @@ With Thonny, you can directly write and debug code through the REPL, or edit scr
 
 ### Select & Configure Interpreter 
 
-In the menu bar, select "**`Run`**" --> "**`Configure interpreter`**" --> "**`QuecPython(generic)`**"
+In the menu bar, select **`Run`** --> **`Configure interpreter`** --> **`QuecPython(generic)`**
 
 ![](../media/dev-tools/thonny/quecpython_inter.png)
 
@@ -155,7 +155,7 @@ After selecting the interactive port, the Thonny main interface will display the
 
 ### Edit and Run Script
 
-Edit the QuecPython script code in the editor, and click "**Run**" to automatically run the script on the module. View the script's print output in the shell interface.
+Edit the QuecPython script code in the editor, and click **Run** to automatically run the script on the module. View the script's print output in the shell interface.
 
 ![](../media/dev-tools/thonny/script_run_in_device.png)
 
@@ -163,7 +163,7 @@ Edit the QuecPython script code in the editor, and click "**Run**" to automatica
 
 Thonny allows you to save script files locally or on the device module.
 
-After editing the script file in the editor, press "**`Ctrl+S`**" or click the "save" icon in the upper left corner. A dialog box will pop up for you to choose whether to save the file to the device or locally.
+After editing the script file in the editor, press **`Ctrl+S`** or click the "save" icon in the upper left corner. A dialog box will pop up for you to choose whether to save the file to the device or locally.
 
 "Save" dialog box:
 

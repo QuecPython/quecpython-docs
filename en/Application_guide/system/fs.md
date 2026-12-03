@@ -252,7 +252,7 @@ The software of the QuecPython device consists of firmware and user application 
 
 ### Implementation Principle
 
-1. Combine the firmware with the QPYcom tool and check "**Backup**." The files will be automatically imported into the backup file system partition and two files named *checksum.json* and *backup_restore.json* will be generated in the backup file system partition. checksum.json records the CRC checksum values of files in the backup partition. *backup_restore.json* records the flag indicating whether the backup and restore function is enabled.
+1. Combine the firmware with the QPYcom tool and check **Backup**. The files will be automatically imported into the backup file system partition and two files named *checksum.json* and *backup_restore.json* will be generated in the backup file system partition. checksum.json records the CRC checksum values of files in the backup partition. *backup_restore.json* records the flag indicating whether the backup and restore function is enabled.
 
 2. During the boot-up phase, if the backup and restore function is enabled, the system will check whether the *checksum.json* file exists in the user file system partition. If it does not exist, the *checksum.json* file from the backup file system partition will be copied to the user file system partition. Then, the CRC checksum value from the user file system partition and the CRC checksum value calculated from the user files in the user file system partition are compared. If the file does not exist or the checksum values do not match, the corresponding file from the backup file system partition is copied to the user file system partition, and the CRC checksum value is recalculated and updated in the *checksum.json* file in the user file system partition.
 
@@ -273,7 +273,7 @@ In summary, the restore action is triggered in the following situations:
 
 1. Right click and select usr to pop up the dialog box.
 
-2. Click "**Add file**" to add the files to be combined and backed up.
+2. Click **Add file** to add the files to be combined and backed up.
 
 ![](../media/system/fs/FS_3.png)
 
@@ -281,7 +281,7 @@ In summary, the restore action is triggered in the following situations:
 
 2. Check the button for backup.
 
-3. Click the "**Combine**" button to combine the firmware. After that, firmware with backup and restore functions can be generated.
+3. Click the **Combine** button to combine the firmware. After that, firmware with backup and restore functions can be generated.
 
 ![](../media/system/fs/FS_4.png)
 

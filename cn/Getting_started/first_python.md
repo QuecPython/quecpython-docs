@@ -42,7 +42,7 @@ print("hello world")
 
 **方法二**:通过工具按钮传输
 
-点击右侧 "**+**"按钮进行传输文件
+点击右侧 **+** 按钮进行传输文件
 
 <img src="media/readme/QPYcom6.png" alt="image-2021081301" style="zoom:150%;" />
 
@@ -54,7 +54,7 @@ print("hello world")
 
 <img src="media/readme/QPYcom8.png" alt="image-2021081301" style="zoom:150%;" />
 
-**方法三:**创建用户项目进行传输
+**方法三**:创建用户项目进行传输
 
 点击**下载**页面
 

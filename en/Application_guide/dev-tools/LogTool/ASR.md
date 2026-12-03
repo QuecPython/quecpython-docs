@@ -54,17 +54,17 @@ After preparing the hardware environment, follow the steps below to proceed.
 
 **Step 1: Select Configuration File**
 
-Open *CATStudio*, and the following window will pop up by default. Select "**Generic Target Online**" and click "**OK**".
+Open *CATStudio*, and the following window will pop up by default. Select **Generic Target Online** and click **OK**.
 
 ![](../../media/dev-tools/LogTool/CatStudio-1.png)
 
 **Step 2: Select and Configure Communication Port**
 
-After finishing "Step 1", you will enter the following interface. Click "**Device Communication**" in the lower right corner to open the corresponding configuration window. By default, select "**Device 0**" and click "**Settings**".
+After finishing "Step 1", you will enter the following interface. Click **Device Communication** in the lower right corner to open the corresponding configuration window. By default, select **Device 0** and click **Settings**.
 
 <div style="display: flex; justify-content: space-between; align-items: center;">    <!-- Resize the first image to a width of 200px -->   <img src="../../media/dev-tools/LogTool/CatStudio-2.png" alt="Description 1" style="width: 900px; margin-right: 10px;">    <!-- Resize the second image to a width of 300px -->   <img src="../../media/dev-tools/LogTool/CatStudio-3.png" alt="Description 2" style="width: 234px;">  </div>
 
-In the following interface, select "**Serial**" and click the drop-down button of the "Serial Port" selection box. Choose "**Quectel USB DIAG Port**", and leave the baud rate as default. Click "**OK**", and you can see the window start outputting logs.
+In the following interface, select **Serial** and click the drop-down button of the "Serial Port" selection box. Choose **Quectel USB DIAG Port**, and leave the baud rate as default. Click **OK**, and you can see the window start outputting logs.
 
 ![](../../media/dev-tools/LogTool/CatStudio-4.png)
 
@@ -82,14 +82,14 @@ If there is no matched DB file, you will see a red indicator light on the tool i
 
 ![](../../media/dev-tools/LogTool/CatStudio-5.png)
 
-Click "**Update**" next to the red indicator light to enter the following interface, and then follow the steps below.
+Click **Update** next to the red indicator light to enter the following interface, and then follow the steps below.
 
-* Select "**TEXT**" at position ①.
+* Select **TEXT** at position ①.
 
-* Click "**...**" at position ②, and in the file selection window, navigate to the path where the module firmware package is located, and then go to the *DBG* directory in the firmware package to select the corresponding DB file.
+* Click **...** at position ②, and in the file selection window, navigate to the path where the module firmware package is located, and then go to the *DBG* directory in the firmware package to select the corresponding DB file.
 
-* Click "**Update**" at position ③. If the selected DB file matches the firmware in the module, you will see the indicator light on the right side of the CP section turn green.
-* After successfully matching the DB file, click "**Close**" at position ④ to return to the log output interface. At this point, the indicator light for Device 0 should also turn green.
+* Click **Update** at position ③. If the selected DB file matches the firmware in the module, you will see the indicator light on the right side of the CP section turn green.
+* After successfully matching the DB file, click **Close** at position ④ to return to the log output interface. At this point, the indicator light for Device 0 should also turn green.
 
 ![](../../media/dev-tools/LogTool/CatStudio-6.png)
 
@@ -99,11 +99,11 @@ Click "**Update**" next to the red indicator light to enter the following interf
 
 After capturing logs, you need to export the log file and provide it to Quectel Technical Support or software engineers for analysis. Follow the steps below to export the log file.
 
-* Click "**Log**" in the menu bar, and then click "**Export Log-File**" in the drop-down list to open the "ExportLog" window.
+* Click **Log** in the menu bar, and then click **Export Log-File** in the drop-down list to open the "ExportLog" window.
 
-* In the "ExportLog" window, click "**Select Path(P)**" to choose the path for saving logs.
+* In the "ExportLog" window, click **Select Path(P)** to choose the path for saving logs.
 
-* Click "**Output**" and wait for the log file to be exported.
+* Click **Output** and wait for the log file to be exported.
 
 ![](../../media/dev-tools/LogTool/CatStudio-7.png)
 
@@ -125,11 +125,11 @@ Since you are using *QWinLog* to capture logs of the ASR platform, you only need
 
 Follow the steps below.
 
-- Tick "**QASR log**" at position ①.
+- Tick **QASR log** at position ①.
 
-- Select "**USB Port**" at position ②.
+- Select **USB Port** at position ②.
 
-- Click the drop-down button of the "Port" selection box at position ③ and choose "**Quectel USB DIAG Port**," which is the port for capturing AP and CP logs on the ASR platform.
+- Click the drop-down button of the "Port" selection box at position ③ and choose **Quectel USB DIAG Port**, which is the port for capturing AP and CP logs on the ASR platform.
 
 - "Config file" is the configuration file used by *QWinLog* for log capture. You can use the default configuration file provided by the tool or contact Quectel Technical Support for the configuration file.
 
@@ -137,11 +137,11 @@ Follow the steps below.
 
 **Step 3: Capture Logs**
 
-Click "**Start**" on the *QWinLog* interface to start capturing logs. Click "**Stop**" to stop capturing logs.
+Click **Start** on the *QWinLog* interface to start capturing logs. Click **Stop** to stop capturing logs.
 
 **Step 4: Package Log Files**
 
-After capturing the required logs, click "**Stop**" to stop capturing, and then you can find the saved log files in the directory specified in the "Log path" option, as shown in the figure below.
+After capturing the required logs, click **Stop** to stop capturing, and then you can find the saved log files in the directory specified in the "Log path" option, as shown in the figure below.
 
 ![](../../media/dev-tools/LogTool/QWinLog-ASR-sdl-log-file.png)
 
@@ -163,7 +163,7 @@ AT+QDUMPCFG=2,1
 AT+log=19,1
 ```
 
-While the module is running normally, you need to open *QPYcom*, select "**Quectel USB AT Port**" for "COM Port," and click "**Open port**". Then, send the three AT commands above one by one, as shown in the figure below.
+While the module is running normally, you need to open *QPYcom*, select **Quectel USB AT Port** for "COM Port," and click **Open port**. Then, send the three AT commands above one by one, as shown in the figure below.
 
 ![](../../media/dev-tools/LogTool/QPYcom-ASR-dump-config.png)
 
@@ -179,7 +179,7 @@ After finishing "Step 1" to configure the dump mode and sending the AT commands,
 
 **Step 3: Select Configuration File**
 
-Open *CATStudio*, and the following window will pop up by default. Select **"Log-Only Online**" and click "**OK**".
+Open *CATStudio*, and the following window will pop up by default. Select **Log-Only Online** " and click **OK**.
 
 ![](../../media/dev-tools/LogTool/CatStudio-online.png)
 
@@ -187,15 +187,15 @@ Open *CATStudio*, and the following window will pop up by default. Select **"Log
 
 **Step 4: Configure Parameters and Export Dump Files**
 
-After following "Step 3", a window will pop up as shown below. Click "**Dump**" at position ① to open the dump export page, and configure the parameters as indicated by the numbers in the figure.
+After following "Step 3", a window will pop up as shown below. Click **Dump** at position ① to open the dump export page, and configure the parameters as indicated by the numbers in the figure.
 
 ![](../../media/dev-tools/LogTool/CatStudio-dump-export-1.png)
 
-- Select "**YModem**" at position ②.
+- Select **YModem** at position ②.
 - Click the drop-down button at position ③ and select the dump port you identified in "Step 2".
-- Click "**Open**" at position ④ to open the corresponding port.
-- Click "**Browse**" at position ⑤ to select the path where you want to save the dump file.
-- Click "**Receive**" at position ⑥ to start exporting the dump file. Until the export is completed, a window will pop up, and you can click "**OK**."
+- Click **Open** at position ④ to open the corresponding port.
+- Click **Browse** at position ⑤ to select the path where you want to save the dump file.
+- Click **Receive** at position ⑥ to start exporting the dump file. Until the export is completed, a window will pop up, and you can click **OK**.
 
 ![](../../media/dev-tools/LogTool/CatStudio-dump-export-2.png)
 
@@ -215,7 +215,7 @@ Follow the steps in the [Capture AP and CP Logs](ASR.md#Capture AP and CP Logs) 
 
 **Step 2: Select Configuration File**
 
-Open *CATStudio*, and the following window will pop up by default. Select "**Generic Target Offline**" and click "**OK**".
+Open *CATStudio*, and the following window will pop up by default. Select **Generic Target Offline** and click **OK**.
 
 ![](../../media/dev-tools/LogTool/CatStudio-offline.png)
 
@@ -223,11 +223,11 @@ Open *CATStudio*, and the following window will pop up by default. Select "**Gen
 
 **Step 3: Load Log Files**
 
-After entering the *CATStudio* main interface, click "**Open ZIP/ICL...**" in the upper right corner. In the pop-up window, select the log file zip you exported earlier and wait for the zip to be decompressed and loaded.
+After entering the *CATStudio* main interface, click **Open ZIP/ICL...** in the upper right corner. In the pop-up window, select the log file zip you exported earlier and wait for the zip to be decompressed and loaded.
 
 ![](../../media/dev-tools/LogTool/CatStudio-load-zip-log.png)
 
-If, during the file loading process, you see the window below, it means that the selected log file zip is relatively large and exceeds the default file size limit. In this case, click "**Cancel (Load whole file)**," which means loading the whole file.
+If, during the file loading process, you see the window below, it means that the selected log file zip is relatively large and exceeds the default file size limit. In this case, click **Cancel (Load whole file)**, which means loading the whole file.
 
 ![](../../media/dev-tools/LogTool/CatStudio-load-whole-file.png)
 
@@ -237,11 +237,11 @@ If you have already matched DB files during the log export process, you can skip
 
 **Step 5: Export Pcap Files**
 
-Click "**Action**" in the menu bar, then select "**Export SN Trace to pcap file**" from the drop-down list. A window will pop up as shown below.
+Click **Action** in the menu bar, then select **Export SN Trace to pcap file** from the drop-down list. A window will pop up as shown below.
 
 ![](../../media/dev-tools/LogTool/CatStudio-export-pcap-file.png)
 
-In this window, select the location where you want to save the export file, then click "**OK**". Until the export is completed, a window will pop up, and you can click "**OK**."
+In this window, select the location where you want to save the export file, then click **OK**. Until the export is completed, a window will pop up, and you can click **OK**.
 
 ![](../../media/dev-tools/LogTool/CatStudio-export-pcap-file-finish.png)
 

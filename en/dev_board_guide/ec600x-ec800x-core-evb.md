@@ -83,7 +83,7 @@ The following are the hardware preparation steps after you receive the developme
 
   ![](media/readme/driver_eg912u.png)
 
-- After downloading, extract the driver package and find **"setup.exe"** or **"setup.bat"**. Double-click to run it. After installation, open Device Manager and the yellow exclamation mark on the port will disappear, indicating a successful installation and normal communication.
+- After downloading, extract the driver package and find **setup.exe** or **setup.bat**. Double-click to run it. After installation, open Device Manager and the yellow exclamation mark on the port will disappear, indicating a successful installation and normal communication.
 
 >  Devices such as <font color='red'>Mobile ECM Network Adapter </font> or <font color='red'>CDC Ethernet Control Model (ECM) </font> being unrecognized is normal. It does not affect firmware flashing or subsequent development, and can be ignored.
 
@@ -136,7 +136,7 @@ The firmware package downloaded from the official website is in compressed forma
 
 - <font color='red'>**Step 1: Create a Project**</font>
 
-First make sure the module is properly connected and powered on. Open QPYcom and go to the download page. Click **"Create"** to create a new firmware download project. The project name is user-defined; save it persistently after configuration.
+First make sure the module is properly connected and powered on. Open QPYcom and go to the download page. Click **Create** to create a new firmware download project. The project name is user-defined; save it persistently after configuration.
 
 - <font color='red'>**Step 2: Select Firmware**</font>
 
@@ -146,11 +146,11 @@ For older firmware versions, the firmware file may not end with bin. For EC600U 
 
 - <font color='red'>**Step 3: Set the Download Mode**</font>
 
-Click the drop-down arrow to the right of **"Download script"** and select **"Download FW"**.
+Click the drop-down arrow to the right of **Download script** and select **Download FW**.
 
 - <font color='red'>**Step 4: Start Flashing Firmware**</font>
 
-After clicking **"Download FW"**, firmware downloading begins. A progress bar and percentage are displayed during the process, and a pop-up indicates success when finished.
+After clicking **Download FW**, firmware downloading begins. A progress bar and percentage are displayed during the process, and a pop-up indicates success when finished.
 
 ![](media/readme/firmware.gif)
 
@@ -203,7 +203,7 @@ First select the module's interactive port and click the "Open Serial Port" butt
 
 - <font color='red'>**Step 2: Download via Tool Buttons**</font>
 
-Use the "**+**" and "**-**" buttons at the top right of the file page to upload and delete files.
+Use the **+** and **-** buttons at the top right of the file page to upload and delete files.
 
 - <font color='red'>**Step 3: Download by Drag and Drop**</font>
 
@@ -250,7 +250,7 @@ example.exec("/usr/helloworld.py") # filePath is the path of the script file to 
 
 - <font color='red'>**Step 3: Run the Script via the GUI Tool**</font>
 
-Alternatively, run the script file with the **Run** button on the QPYcom file page: select the script file to run and click the "**▷**" button.
+Alternatively, run the script file with the **Run** button on the QPYcom file page: select the script file to run and click the **▷** button.
 
 The execution result is shown below.
 

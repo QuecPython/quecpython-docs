@@ -22,7 +22,7 @@ Please go to [QuecPython-Download](https://developer.quectel.com/en/resource-dow
 
 ### Hardware Connection
 
-Connect the LCD to the LCD interface of the EVB, and connect the EVB to the computer via a USB cable. Long press the "**PWRKEY**" to power on the EVB, as shown in the following figure.
+Connect the LCD to the LCD interface of the EVB, and connect the EVB to the computer via a USB cable. Long press the **PWRKEY** to power on the EVB, as shown in the following figure.
 
 ![lvgl_demo2](../../media/multi-media/lvgl/lvgl_demo2.jpg)
 

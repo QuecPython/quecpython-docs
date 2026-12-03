@@ -66,11 +66,11 @@ Decompress the *cooltools* zip to a directory on your computer. Please note that
 
 Double click *coolwatcher_usb.exe* to open the tool. The following configuration window will pop up. The left side is the module model selection area, and the right side is the configuration options for the selected model.
 
-* Click "**8910**" at position ① to enter the configuration interface for the corresponding platform.
+* Click **8910** at position ① to enter the configuration interface for the corresponding platform.
 
 * Confirm that the model at position ② is "8910".
 
-* In the input box at position ③, enter the port number corresponding to "Quectel USB AP Log Port". Click "**OK**".
+* In the input box at position ③, enter the port number corresponding to "Quectel USB AP Log Port". Click **OK**.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-1.png)
 
@@ -78,7 +78,7 @@ Double click *coolwatcher_usb.exe* to open the tool. The following configuration
 
 **Step 2: Wait for the Tool to Successfully Connect to the Module**
 
-After configuring the port in "Step 1" and clicking "**OK**", *coolwatcher* will automatically open the "Quectel USB AP Log Port" and establish a connection with the module. Once the connection is successfully established, the following interface will pop up. There will be several green prompt messages on the left side, and the last message will be "[COM OPEN OK]".
+After configuring the port in "Step 1" and clicking **OK**, *coolwatcher* will automatically open the "Quectel USB AP Log Port" and establish a connection with the module. Once the connection is successfully established, the following interface will pop up. There will be several green prompt messages on the left side, and the last message will be "[COM OPEN OK]".
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-2.png)
 
@@ -100,7 +100,7 @@ If, after the port configuration in "Step 1", the Trace tool window on the right
 
 In this case, follow the steps below:
 
-Click "**Plugins**", and in the drop-down window, click "**Activate Tracer**" to display the Trace tool window.
+Click **Plugins**, and in the drop-down window, click **Activate Tracer** to display the Trace tool window.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-old-ver-2.png)
 
@@ -110,7 +110,7 @@ Click "**Plugins**", and in the drop-down window, click "**Activate Tracer**" to
 
 **Step 3: Configure Parameters**
 
-Click the "**Set**" icon in the "Trace tool" window toolbar to open the "Set Trace Levels" window. You only need to pay attention to and set the parts marked in the figure.
+Click the **Set** icon in the "Trace tool" window toolbar to open the "Set Trace Levels" window. You only need to pay attention to and set the parts marked in the figure.
 
 * ① Auto Save Trace: It is ticked by default. If it is not ticked, you are recommended to tick this option.
 
@@ -122,7 +122,7 @@ Click the "**Set**" icon in the "Trace tool" window toolbar to open the "Set Tra
 
 * ⑤ Save Pcap: This option is not ticked by default. You are recommended to tick this option. When this option is ticked, *coolwatcher* will automatically capture and save pcap files.
 
-After configuring parameters as the above instructions, click "**OK**" to save the configuration.
+After configuring parameters as the above instructions, click **OK** to save the configuration.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-config.png)
 
@@ -130,7 +130,7 @@ After configuring parameters as the above instructions, click "**OK**" to save t
 
 **Step 4: Capture Logs**
 
-Click the "**Start**" icon in the "Trace tool" window to start outputting logs, as shown in the following figure.
+Click the **Start** icon in the "Trace tool" window to start outputting logs, as shown in the following figure.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-start-trace.png)
 
@@ -138,7 +138,7 @@ Click the "**Start**" icon in the "Trace tool" window to start outputting logs, 
 
 **Step 5: Package Log Files**
 
-When the required AP logs have been captured, click the "**Stop**" icon in the "Trace tool" window. Go to the custom directory for saving logs. If you have not customized it, logs will be saved to the *logs* folder under the *coolwatcher* root directory by default. After entering the directory for saving AP logs, package and compress all the files in the *logs* directory, and then send them to Quectel Technical Support or software engineers for problem analysis.
+When the required AP logs have been captured, click the **Stop** icon in the "Trace tool" window. Go to the custom directory for saving logs. If you have not customized it, logs will be saved to the *logs* folder under the *coolwatcher* root directory by default. After entering the directory for saving AP logs, package and compress all the files in the *logs* directory, and then send them to Quectel Technical Support or software engineers for problem analysis.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-log-dir.png)
 
@@ -154,13 +154,13 @@ Decompress the *ArmTracer* zip to a directory on your computer. Please note that
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-armtracer-ui-1.png)
 
-In the above figure, ① is the "**Configure Parameter**" icon, ② is the "**Start**" icon, ③ is the "**Stop**" button, and ④ is the "**Set Log-saving Path**" icon.
+In the above figure, ① is the **Configure Parameter** icon, ② is the **Start** icon, ③ is the **Stop** button, and ④ is the **Set Log-saving Path** icon.
 
 
 
 **Step 2: Configure Port Parameters**
 
-Click the "**Configure Parameter**" icon on the toolbar to open the following window. Since the USB port is used, you only need to select the port number, and other parameters are generally kept as default. Click the drop-down button in the "Device Port" option box and select the port number corresponding to the "Quectel USB CP Log Port". Then click "**OK**".
+Click the **Configure Parameter** icon on the toolbar to open the following window. Since the USB port is used, you only need to select the port number, and other parameters are generally kept as default. Click the drop-down button in the "Device Port" option box and select the port number corresponding to the "Quectel USB CP Log Port". Then click **OK**.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-armtracer-port-config.png)
 
@@ -168,7 +168,7 @@ Click the "**Configure Parameter**" icon on the toolbar to open the following wi
 
 **Step 3: Set the Log Save Path**
 
-Click the "**Set Log-saving Path**" icon on the toolbar to open the following setting window. "Saved Path" is the path of saving the CP logs, and you can set it according to your needs. "Filename" is the name of the log file. *ArmTracer* will combine this name with a timestamp to form the final log file name. After setting the log file saving path and file name, click "**OK**".
+Click the **Set Log-saving Path** icon on the toolbar to open the following setting window. "Saved Path" is the path of saving the CP logs, and you can set it according to your needs. "Filename" is the name of the log file. *ArmTracer* will combine this name with a timestamp to form the final log file name. After setting the log file saving path and file name, click **OK**.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-armtracer-log-save-setting.png)
 
@@ -176,7 +176,7 @@ Click the "**Set Log-saving Path**" icon on the toolbar to open the following se
 
 **Step 4: Capture CP Logs**
 
-Click the "**Start**" icon on the toolbar. At this time, the "log setting" window in "Step 3" may pop up automatically. Just click "**OK**". If the hardware connection is normal and the tool is configured correctly, the tool window should start outputting log information, as shown in the following figure.
+Click the **Start** icon on the toolbar. At this time, the "log setting" window in "Step 3" may pop up automatically. Just click **OK**. If the hardware connection is normal and the tool is configured correctly, the tool window should start outputting log information, as shown in the following figure.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-armtracer-ui-2.png)
 
@@ -184,7 +184,7 @@ Click the "**Start**" icon on the toolbar. At this time, the "log setting" windo
 
 **Step 5: Package and Save Log Files**
 
-When the required logs are captured, click the "**Stop**" icon on the *ArmTracer* toolbar, and the log will be automatically saved to the directory previously customized. You can package and compress all the latest *.tra* files in the log-saving directory into one zip, and send it to Quectel Technical Support.
+When the required logs are captured, click the **Stop** icon on the *ArmTracer* toolbar, and the log will be automatically saved to the directory previously customized. You can package and compress all the latest *.tra* files in the log-saving directory into one zip, and send it to Quectel Technical Support.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-armtracer-log-file.png)
 
@@ -226,11 +226,11 @@ If *ArmTracer* has been already opened before you modify the configuration file,
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-armtracer-ui-3.png)
 
-Click the icon pointed by the arrow in the figure, and the "Software Setting" window will pop up. You can see that the value corresponding to "USB Device Description" is already set to "Quectel USB CP Log Port". Tick "**Automatic Detect CP Port**" and click "**OK**".
+Click the icon pointed by the arrow in the figure, and the "Software Setting" window will pop up. You can see that the value corresponding to "USB Device Description" is already set to "Quectel USB CP Log Port". Tick **Automatic Detect CP Port** and click **OK**.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-armtracer-software-setting.png)
 
-If the configuration is correct, theoretically, after you click "**OK**", the tool will automatically detect the CP log port and start capturing logs. You can see the CP logs output as shown below.
+If the configuration is correct, theoretically, after you click **OK**, the tool will automatically detect the CP log port and start capturing logs. You can see the CP logs output as shown below.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-armtracer-log-output.png)
 
@@ -252,7 +252,7 @@ The following is the AT command that needs to be sent to configure the dump mode
 AT+QDBGCFG="DUMPCFG",0
 ```
 
-Open *QPYcom*, select "**Quectel USB AT Port**" for "COM Port," and click "**Open port**". Then, send the AT command above.
+Open *QPYcom*, select **Quectel USB AT Port** for "COM Port," and click **Open port**. Then, send the AT command above.
 
 ![](../../media/dev-tools/LogTool/UNISOC8850-dump-config.png)
 
@@ -268,7 +268,7 @@ After sending the AT command in "Step 1", you can reproduce the dump issue. When
 
 **Step 3: Export Dump Files**
 
-Click "**Tools**" → "**Blue Screen Dump**", as shown in the following figure。
+Click **Tools** → **Blue Screen Dump**, as shown in the following figure。
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-dump-export-1.png)
 
@@ -278,7 +278,7 @@ After clicking, the "Blue Screen Dump" window will pop up, as shown in the follo
 
 In the window shown above, you need to perform the following operations.
 
-* "Mode": Select "**8910 (FreeRTOS)**".
+* "Mode": Select **8910 (FreeRTOS)**.
 
 * "XML file name": Select the file shown in the figure, which is generally the default file.
 
@@ -290,7 +290,7 @@ In the window shown above, you need to perform the following operations.
 
 * "Output Directory": Select the directory to save the dump file. Please note that the selected directory should not contain any Chinese characters or spaces.
 
-After configuring the parameters according to the above instructions, click the "**Start**" icon to start exporting the dump file and wait for the dump file export to complete, as shown in the following figure.
+After configuring the parameters according to the above instructions, click the **Start** icon to start exporting the dump file and wait for the dump file export to complete, as shown in the following figure.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-dump-export-3.png)
 
@@ -300,7 +300,7 @@ Go to the directory to save the dump file, compress all the dump files, and send
 
 ### Export Pcap Files
 
-*coolwatcher* supports the automatic saving of pcap files, but this function is not enabled by default. The method to enable the automatic saving of pcap files has been mentioned in "Step 3" of the [Capture AP Logs](./UNISOC8910.md#Capture AP Logs). That is, click the "Set" icon in the "Trace tool" window toolbar, and the following settings window will pop up. Tick "**Save Pcap**" at position ⑤ in the figure, and click "**OK**".
+*coolwatcher* supports the automatic saving of pcap files, but this function is not enabled by default. The method to enable the automatic saving of pcap files has been mentioned in "Step 3" of the [Capture AP Logs](./UNISOC8910.md#Capture AP Logs). That is, click the "Set" icon in the "Trace tool" window toolbar, and the following settings window will pop up. Tick **Save Pcap** at position ⑤ in the figure, and click **OK**.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-config.png)
 
@@ -336,7 +336,7 @@ If the error message for export failure is similar to the above two figures, it 
 
 If you have followed the above troubleshooting steps and still cannot export dump files, please contact Quectel Technical Support for assistance.
 
-**Q2**: After opening *coolwatcher* as instructed earlier and clicking the "**Start**" icon, there is no AP log output in the "Trace tool" window.
+**Q2**: After opening *coolwatcher* as instructed earlier and clicking the **Start** icon, there is no AP log output in the "Trace tool" window.
 
 AP logs are normally output from the USB port, which, for *coolwatcher*, is the "Quectel USB AP Log Port". If you have previously switched the AP log output to the physical debug port with AT commands, clicking the "Start" icon will result in no AP log output in the "Trace tool" window. In this case, you can follow the steps below.
 
@@ -348,7 +348,7 @@ Send the following AT command to query the current AP log output port.
 at+qdbgcfg="tracecfg"
 ```
 
-Open *QPYcom*, select "**Quectel USB AT Port**" for "COM Port," and click "**Open port**". Then, send the AT command above.
+Open *QPYcom*, select **Quectel USB AT Port** for "COM Port," and click **Open port**. Then, send the AT command above.
 
 ![](../../media/dev-tools/LogTool/at-qdbgcfg-tracecfg-1.png)
 
@@ -362,7 +362,7 @@ at+qdbgcfg="tracecfg",0,2
 
 ![](../../media/dev-tools/LogTool/at-qdbgcfg-tracecfg-2.png)
 
-Since the above AT command takes effect after the module is rebooted, after sending the above AT command, reboot the module. Then go back to the *coolwatcher* interface, click the "**Start**" icon again, and you should see the log output.
+Since the above AT command takes effect after the module is rebooted, after sending the above AT command, reboot the module. Then go back to the *coolwatcher* interface, click the **Start** icon again, and you should see the log output.
 
 **Q3**: If the following information is shown, is something wrong with the system?
 

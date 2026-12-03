@@ -63,7 +63,7 @@ ntptime.settime(timezone=0, use_rhost=1, timeout=10)
 
 
 
-**示例: **
+**示例:**
 
 ```python
 import ntptime

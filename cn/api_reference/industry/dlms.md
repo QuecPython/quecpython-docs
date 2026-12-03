@@ -1994,7 +1994,7 @@ on_before_action(self, event)  ← 你的 handler
 2. 按 DLMS 结构格式序列化
 3. 包装为 DATA-NOTIFICATION 命令，返回 `bytes`
 
-**你的 handler 只负责传输：**调用 `generate_pdu()` 拿数据 → `mobile_conn.send(pdu)` 发出。
+**你的 handler 只负责传输**：调用 `generate_pdu()` 拿数据 → `mobile_conn.send(pdu)` 发出。
 `访问控制`
 
 ```python
@@ -4382,7 +4382,7 @@ dlms.set_default_access(dlms.G3Plc6LoWPAN, {
 
 #### `TokenGateway`
 
-预付费（prepayment）计量中的 **Token 网关**对象，典型 OBIS 代码 `0.0.19.40.0.255`。负责充值 Token 的**录入（enter）→ 验证（verify）→ 执行（execute）**全流程管理：接收远端/本地/手动投递的充值 Token，记录最后一次处理的 Token 及其元数据，并将结果信用暴露给 `Credit` / `Account` 等对象使用。
+预付费（prepayment）计量中的 **Token 网关**对象，典型 OBIS 代码 `0.0.19.40.0.255`。负责充值 Token 的**录入（enter）→ 验证（verify）→ 执行（execute）** 全流程管理：接收远端/本地/手动投递的充值 Token，记录最后一次处理的 Token 及其元数据，并将结果信用暴露给 `Credit` / `Account` 等对象使用。
 
 `Blue Book 属性`
 

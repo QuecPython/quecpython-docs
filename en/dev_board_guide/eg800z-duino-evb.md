@@ -99,7 +99,7 @@ Follow the steps below to prepare the hardware before getting started:
 
 - Select the driver that matches your module model. This EVB is equipped with the EG800Z module. Taking EG800Z as an example, select the corresponding USB driver [QuecPython_USB Driver Win10_U_G](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverU_V1.0.19.zip) on the right side of the download page and click download. If your EVB is equipped with a different module model, follow the same steps accordingly.
 
-- After downloading, extract the driver archive, locate **"setup.exe"** or **"setup.bat"**, and double-click to run. Once installation is complete, open Device Manager — the yellow exclamation mark on the port in Device Manager will disappear, indicating successful installation and normal communication.
+- After downloading, extract the driver archive, locate **setup.exe** or **setup.bat**, and double-click to run. Once installation is complete, open Device Manager — the yellow exclamation mark on the port in Device Manager will disappear, indicating successful installation and normal communication.
 
 > Devices such as <font color='red'>Mobile ECM Network Adapter</font> or <font color='red'>CDC Ethernet Control Model (ECM)</font> appearing as unrecognized are normal phenomena and do not affect firmware burning or subsequent development. No action is required.
 
@@ -149,7 +149,7 @@ The firmware package downloaded from the official website is in compressed forma
 
 - <font color='red'>**Step 1: Create a Project**</font>
 
-  First, ensure the module is properly connected and powered on. Open the QPYcom tool and go to the download page. Click **"Create"** to create a new firmware project. The project name can be customized, and the configuration will persist after completion.
+  First, ensure the module is properly connected and powered on. Open the QPYcom tool and go to the download page. Click **Create** to create a new firmware project. The project name can be customized, and the configuration will persist after completion.
 
 - <font color='red'>**Step 2: Select Firmware**</font>
 
@@ -157,11 +157,11 @@ The firmware package downloaded from the official website is in compressed forma
 
 - <font color='red'>**Step 3: Set Download Mode**</font>
 
-  Click the dropdown arrow to the right of **"Download script"** and select **"Download FW"**.
+  Click the dropdown arrow to the right of **Download script** and select **Download FW**.
 
 - <font color='red'>**Step 4: Start Burning Firmware**</font>
 
-  After clicking **"Download FW"**, firmware burning will begin. The download process will show a progress bar and percentage. Wait for the download to complete — a popup dialog will confirm successful download.
+  After clicking **Download FW**, firmware burning will begin. The download process will show a progress bar and percentage. Wait for the download to complete — a popup dialog will confirm successful download.
 
   ![](./media/readme/firmware.gif)
 
@@ -212,7 +212,7 @@ Download the edited file to the module using QPYcom and run it.
 
 - <font color='red'>**Step 2: Download via Tool Buttons**</font>
 
-  Use the "**+**" and "**-**" buttons on the right side of the file page to upload and delete files.
+  Use the **+** and **-** buttons on the right side of the file page to upload and delete files.
 
 - <font color='red'>**Step 3: Download via Drag and Drop**</font>
 
@@ -259,7 +259,7 @@ Download the edited file to the module using QPYcom and run it.
 
 - <font color='red'>**Step 3: Execute Scripts via GUI Tool**</font>
 
-  Alternatively, execute script files using the **Run** button on the QPYcom file page. On the tool's file page, select the script file to be executed and click the "**▶**" button.
+  Alternatively, execute script files using the **Run** button on the QPYcom file page. On the tool's file page, select the script file to be executed and click the **▶** button.
 
   The execution result is shown below:
 

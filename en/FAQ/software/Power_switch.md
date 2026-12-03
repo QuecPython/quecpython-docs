@@ -19,7 +19,7 @@ Use `Power.powerOnReason()` to see the reason for the restart.
 
 The `Power.powerOnReason()` will be valid. 
 
-### **Can it be optimized if the boot time is long? **
+### **Can it be optimized if the boot time is long?**
 When the module is powered on, it starts from the bootloader to RTOS, then to the file system, and finally mounts main.py. This process takes a certain amount of time, and the startup time of each stage has been optimized.
 
 ### **Can the logo be displayed immediately after booting?**

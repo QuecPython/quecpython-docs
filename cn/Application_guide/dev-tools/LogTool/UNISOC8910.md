@@ -328,7 +328,7 @@ coolwatcher工具支持自动保存pcap文件，但是该功能默认没有开�
 
 ## 常见问题
 
-**问题1：**dump导出失败了。
+**问题1**：dump导出失败了。
 
 dump导出失败的原因有多种，一般常见的原因有下面这些。
 
@@ -354,7 +354,7 @@ dump导出失败的原因有多种，一般常见的原因有下面这些。
 
 
 
-**问题2：**按照前文说明打开配置coolwatcher工具后，点击“开始”按钮后，trace窗口无AP Log输出。
+**问题2**：按照前文说明打开配置coolwatcher工具后，点击“开始”按钮后，trace窗口无AP Log输出。
 
 AP Log默认是从USB端口输出，对于coolwatcher工具来说，即从"Quectel USB AP Log Port"端口输出。如果用户之前通过相关AT将AP Log输出切换到了物理串口的Debug串口，就会出现点击“开始”按钮后，trace窗口无AP Log输出的现象。此时，用户可以按照下面步骤进行操作：
 
@@ -384,7 +384,7 @@ at+qdbgcfg="tracecfg",0,2
 
 
 
-**问题3：**log中看到如下这种信息，是系统某些功能运行异常吗？
+**问题3**：log中看到如下这种信息，是系统某些功能运行异常吗？
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-invalid-tdb.png)
 

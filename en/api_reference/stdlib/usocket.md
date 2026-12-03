@@ -368,7 +368,7 @@ socket.getsocketsta()
 
 This method gets the status of TCP socket.
 
-> **Note: **1. BG95 series module does not support this API. 2. After calling `socket.close()` , -1 will be returned if `socket.getsocketsta()` is called, because the created object resources and other things have been released.
+> **Note:** 1. BG95 series module does not support this API. 2. After calling `socket.close()` , -1 will be returned if `socket.getsocketsta()` is called, because the created object resources and other things have been released.
 
 **Return Value** 
 

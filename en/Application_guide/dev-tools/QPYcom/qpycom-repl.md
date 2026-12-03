@@ -22,9 +22,9 @@ Different serial tools have different steps to connect the serial port. Take QPY
 
 ![](../../media/dev-tools/qpycom/repl_qpycom.png)
 
-1. Open QPYcom and select the interactive port of the module on the "REPL" page, then click "**`Open port`**".
-2. On the "`REPL`" page, you can see the "`>>>`'' character. By pressing "**Enter**" on your keyboard to start a new line, you will see another "`>>>`" character.
-3. You can input Python code on the page for debugging. After entering a command, press "**Enter**" on your keyboard to execute the command on the module and return the result.
+1. Open QPYcom and select the interactive port of the module on the "REPL" page, then click **`Open port`**.
+2. On the "`REPL`" page, you can see the "`>>>`'' character. By pressing **Enter** on your keyboard to start a new line, you will see another "`>>>`" character.
+3. You can input Python code on the page for debugging. After entering a command, press **Enter** on your keyboard to execute the command on the module and return the result.
 
 ## Disable REPL Debugging
 

@@ -34,7 +34,7 @@ The external interrupt number will go along with the number of GPIO pins.  For d
 
 *   Eigencomm platform: AGPIOWU pin wake-up
 
-### **How does the pin level state change during this period from the hardware is powered on to the script can control the GPIO state? **
+### **How does the pin level state change during this period from the hardware is powered on to the script can control the GPIO state?**
 
 Power-on initialization state: When the hardware is powered on, the GPIO pin is usually in an undefined state, which means that the level of the pin may be high level (VCC), low level (GND) or floating state.
 

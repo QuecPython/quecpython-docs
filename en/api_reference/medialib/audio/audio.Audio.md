@@ -259,7 +259,7 @@ This method registers the user's callback function to notify the user of the pla
 
 `0` - Successful execution; `-1` - Failed execution.
 
-<span id="label_Audio_map2">**Description of Parameter `event` **</span>
+<span id="label_Audio_map2">**Description of Parameter `event`**</span>
 
 | event | Status                                                       |
 | ----- | ------------------------------------------------------------ |
