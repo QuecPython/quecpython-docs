@@ -4,13 +4,12 @@
 
 ## Development board
 
-- model: [QuecPython_EG91X Evaluation Board](https://developer.quectel.com/doc/quecpython/Dev_board_guide/en/eg91x-evb.html)
+- model: QuecPython_EG91X Evaluation Board
 
 - EVB docs
   - [specification](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/EG91X_C1-P02-Series-EVB_Specification_and_User_Guide.pdf)
   - [schematic](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/EG91X_C1-P02-Series-EVB_SCH.pdf)
   - [screen priting](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/EG91X_C1-P02-Series-EVB_Silkscreen.pdf)
-  - [user guidance](https://developer.quectel.com/doc/quecpython/Dev_board_guide/en/eg91x-evb.html)
 
 
 

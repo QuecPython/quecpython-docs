@@ -4,7 +4,7 @@
 
 - Windows电脑一台，建议 `Win10` 系统。
 
-- 一套[EG912U Quecpython 标准开发板](https://developer.quectel.com/doc/quecpython/Dev_board_guide/zh/eg91x-evb.html)
+- 一套EG912U Quecpython 标准开发板
 
 - 一张能够正常使用的SIM卡
 

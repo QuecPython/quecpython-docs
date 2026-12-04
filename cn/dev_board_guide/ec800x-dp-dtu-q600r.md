@@ -5,7 +5,10 @@
 支持的模组列表
 
 - EC800K-CN
-- [EC800M-CN](https://www.quectel.com.cn/product/ec800m-cn)
+- EC800M-CN
+
+**官网模组查询入口**：[点击进入](https://www.quectel.com.cn/shop)
+
 
 ## 功能列表
 

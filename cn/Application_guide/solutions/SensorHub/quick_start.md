@@ -4,7 +4,7 @@
 
 Windows电脑一台，建议 `Win10` 系统。
 
-一套[EC200U-EU Quecpython 标准开发板](https://developer.quectel.com/doc/quecpython/Dev_board_guide/zh/ec200x-evb.html)（含天线，Type-C数据线）
+一套EC200U-EU Quecpython 标准开发板（含天线，Type-C数据线）
 
 一张能够正常使用的SIM卡
 

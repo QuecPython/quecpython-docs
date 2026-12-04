@@ -8,7 +8,6 @@
   - [specification](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/EC200U_A_C4-P01-Series-EVB_Specification_and_User_Guide.pdf)
   - [schematic](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/EC200U_A_C4-P01-Series-EVB_SCH.pdf)
   - [Screen printing](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/EC200U_A_C4-P01-Series-EVB_Silkscreen.pdf)
-  - [User guidance](https://developer.quectel.com/doc/quecpython/Dev_board_guide/en/ec200x-evb.html)
 
 ## module information
 

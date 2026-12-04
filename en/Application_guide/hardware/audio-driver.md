@@ -3,9 +3,9 @@ Sound is constantly present in our lives. Humans can hear sound through their ea
 
 The processing of audio signals by computers involves various audio-related techniques, such as audio sampling, encoding, decoding, text-to-speech conversion, and analog signal output. This article will focus on the principles and applications of audio technologies supported by QuecPython.
 
-# Audio Principles
+## Audio Principles
 
-## DAC Principle
+### DAC Principle
 
 DAC (Digital-Analog Converter) converts digital signals into analog signals.
 Audio DAC is a circuit that converts digital audio signals into analog audio signals. Its working principle generally consists of three steps: decoding, filtering, and amplification.
@@ -21,7 +21,7 @@ The performance indicators of audio DAC mainly include:
 - **Total Harmonic Distortion**: It represents the ratio of harmonic distortion to the effective signal in the analog audio signal, reflecting the linearity of the signal.
 The selection of audio DAC should be based on specific application scenarios and requirements. Generally, high-end audio devices require high bit depth, high sampling rate, high signal-to-noise ratio, and low distortion audio DACs, while low-end audio devices can use low bit depth, low sampling rate, low signal-to-noise ratio, and high distortion audio DACs.
 
-## ADC Principle
+### ADC Principle
 
 ADC (Analog-Digital Converter) converts analog signals into digital signals.
 Its working principle generally consists of four steps: sampling, holding, quantization, and encoding.
@@ -38,7 +38,7 @@ The performance indicators of audio ADC mainly include:
 - **Total Harmonic Distortion**: It represents the ratio of harmonic distortion to the effective signal in the digital signal, reflecting the linearity of the signal.
 The selection of audio ADC should be based on specific application scenarios and requirements. Generally, high-end audio devices require high bit depth, high sampling rate, high signal-to-noise ratio, and low distortion audio ADCs, while low-end audio devices can use low bit depth, low sampling rate, low signal-to-noise ratio, and high distortion audio ADCs.
 
-# Common Digital Audio Interfaces
+## Common Digital Audio Interfaces
 The purpose of digital audio interfaces is to transfer digital audio signals between different devices, such as DACs, ADCs, DSPs, audio processors and audio players. Digital audio interfaces can improve the anti-interference ability of audio signals, reduce signal loss and noise, and improve audio quality and efficiency. Digital audio interfaces can also support multi-channel and high sampling rate audio signals to meet different application requirements. The following are some common digital audio interfaces:
 
 - **I2S Interface**: Short for Inter-IC Sound Interface. It is a serial audio interface used to connect digital audio devices such as DACs, ADCs and DSPs. It uses three lines to transmit data: BCLK, LRCK and SD. BCLK provides the data sampling rate, LRCK distinguishes between left and right channels, and SD transmits audio data. The I2S interface can support data widths of up to 32 bits and sampling rates of up to 192 kHz.
@@ -69,24 +69,24 @@ The number of PCM channels supported by different modules is as follows:
 |EG915N Series |0 |   1   |
 
 
-# Cellular Module Hardware Framework
+## Cellular Module Hardware Framework
 
-## Built-in Codec
+### Built-in Codec
 Codec (audio codec chip) is used for digitalizing and restoring audio signals. Audio codecs generally consist of two parts: ADC (analog-to-digital converter) and DAC (digital-to-analog converter). ADC is responsible for converting analog signals (such as microphone, line input, etc.) into digital signals (such as PCM, etc.), and DAC is responsible for converting digital signals (such as I2S, SPDIF, etc.) into analog signals (such as headphones, speakers, etc.). Some modules have a build-in codec to input and output audio analog signals directly, as shown in the following diagram:
 
 <img src="../media/hardware/audio-driver/codec1.png" style="border-style: solid; border-radius: 10px; color:  #f1f1f1;" border=3 alt="">
 
-## External Codec
+### External Codec
 
 When the module does not have a built-in codec or when two codecs need to be used, an external codec can be connected via the PCM or I2S interface. In this case, the external analog input and output signals need to be connected to the codec, as shown in the following diagram:
 <img src="../media/hardware/audio-driver/codec2.png" style="border-style: solid; border-radius: 10px; color:  #f1f1f1;" border=3 alt="">
 
-## External DAC
+### External DAC
 
 An audio DAC is an audio digital-to-analog converter, which is a device that converts digital signals into analog signals. It can convert audio data stored in digital media such as CDs, DVDs, MP3s, etc. into analog signals that can be output through speakers or headphones, allowing people to hear sound. The module can connect an external DAC via the PCM or I2S interface, as shown in the following diagram:
 <img src="../media/hardware/audio-driver/codec3.png" style="border-style: solid; border-radius: 10px; color:  #f1f1f1;" border=3 alt="">
 
-## PWM Audio
+### PWM Audio
 PWM audio is a method of playing and processing audio using PWM (Pulse Width Modulation) signals, without the need of an external audio DAC (Digital-to-Analog Converter) chip. It is suitable for applications that do not require high audio quality but are cost-sensitive.
 
 The main principle of PWM audio is as follows:
@@ -96,23 +96,23 @@ The main principle of PWM audio is as follows:
 - By converting the digital data into corresponding PWM duty cycles, the PWM signal can be used to simulate the waveform changes of the audio signal.
 - By outputting the PWM signal to devices such as speakers or headphones, sound can be reproduced.
 
-## PA Management
+### PA Management
 The role of the PA (Power Amplifier) audio power amplifier is to amplify weak signals from the audio source or preamplifier and drive the speaker to produce sound. The audio analog signals output by the module or codec are not strong enough and require control and optimization from the audio power amplifier (PA) to improve the quality and efficiency of audio output and protect the audio devices from damage. When the module outputs audio to the outside, such as playing audio files or using TTS, the PA needs to be turned on. When the module is in recording mode, the PA needs to be turned off to reduce power consumption and avoid noise being amplified by the PA.
 
-# Common Audio Applications
+## Common Audio Applications
 
-## Audio Playback
+### Audio Playback
 Audio playback refers to the process of using an audio codec to convert audio files or audio streams into analog signals and play them through output channels such as earpieces, headphones, and speakers.
 - To perform audio playback, an audio object needs to be created, specifying the output channel. For example, *`aud = audio.Audio(0)`* means using the earpieces for output.
 - Audio playback can be done through the *`aud.play(priority, breakin, filename)`* method, specifying the playback priority, interrupt mode, and file name. It supports playing files in mp3, amr, and wav formats.
 - The *`aud.playStream(format, buf)`* method can be used to play audio stream, specifying the audio stream format and content. It supports playing audio streams in mp3, amr, and wav formats.
 For more interfaces and detailed usage of audio playback, please refer to [audio - Audio Playback](../../api_reference/medialib/audio/audio.Audio.md).
 
-## Voice Call
+### Voice Call
 Voice call refers to the process of converting voice signals into digital signals using a voice codec, transmitting them over the network to the other party, and then restoring them to voice signals using the other party's voice codec.
 For more interfaces and detailed usage of voice call, please refer to [voiceCall - Voice Call](../../api_reference/iotlib/voiceCall.md).
 
-## Recording
+### Recording
 External sound is converted into electrical signals through the microphone input device, and then converted into digital signals through the codec and transmitted to the module. The module converts the digital signals into audio files of different formats (such as AMR and WAV) and stores them into flash.
 The principle of recording is to convert sound signals into electrical signals or digital signals, and then store them on a medium for playback or processing.
 
@@ -120,12 +120,12 @@ The principle of recording is to convert sound signals into electrical signals o
 - The *`record.start(file_name, seconds)`* method can be used to start recording, specifying the recording file name and duration.
 For more interfaces and detailed usage of recording, please refer to [Record - Audio Record](../../api_reference/medialib/audio/audio.Record.md).
 
-# Audio Parameter Calibration
+## Audio Parameter Calibration
 
-## Overview
+### Overview
 The audio calibration tool can adjust the input gain (including analog gain and ADC gain), output gain (including analog gain, DAC gain, and algorithm gain), and sidetone gain of the built-in codec. The validation modes include real-time mode and non-real-time mode, which can be controlled via APIs. In the non-real-time mode, the adjusted parameters will take effect in the next playback/call. The tool can be adapted to various application scenarios and various input/output channels. After adjusting the audio parameters with the audio tool, they can be directly fixed in the NV file as the default audio parameters.
 
-## **Obtain NV Files and Usage Methods**
+### **Obtain NV Files and Usage Methods**
 
 **Obtain NV Files:**
 

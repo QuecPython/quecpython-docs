@@ -3,7 +3,7 @@
 ## 硬件准备
 
 - Windows 电脑一台，建议 `Win10` 系统
-- 一套 [EC200UEUAA QuecPython 标准开发板](https://developer.quectel.com/doc/quecpython/Dev_board_guide/zh/ec200x-evb.html)（含 LTE 天线、 Type-C 数据线等）
+- 一套 EC200UEUAA QuecPython 标准开发板（含 LTE 天线、 Type-C 数据线等）
 - 一根 [GNSS天线](https://e.tb.cn/h.TpAFyEz02BnCHRD?tk=fznae6ITVEX)
 - 一个排针跳线帽
 - 一张可正常使用的 Nano SIM 卡

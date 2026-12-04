@@ -2,7 +2,10 @@
 
 ## Supported Modules
 
-- [EG800Z-CN](https://www.quectel.com.cn/product/lte-standard-eg800z-series)
+- EG800Z-CN
+
+**Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
+
 
 ## Features
 

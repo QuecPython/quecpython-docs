@@ -3,9 +3,12 @@
 
 ## Supported Module List
 
-- [BG95-M1](https://www.quectel.com.cn/product/eg95)
-- [BG95-M3](https://www.quectel.com.cn/product/eg95)
-- [BG95-M8](https://www.quectel.com.cn/product/eg95)
+- BG95-M1
+- BG95-M3
+- BG95-M8
+
+**Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
+
 
 
 ## Feature List

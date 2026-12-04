@@ -3,7 +3,7 @@
 ## Hardware preparation
 
 - A Windows computer, recommended for the 'Win10' system
-- A set of [EC200UEUAA QuecPython standard development board ](https://developer.quectel.com/doc/quecpython/Dev_board_guide/en/ec200x-evb.html)(including LTE antenna, Type-C data cable, etc.)
+- A set of EC200UEUAA QuecPython standard development board (including LTE antenna, Type-C data cable, etc.)
 - One [GNSS antenna](https://e.tb.cn/h.TpAFyEz02BnCHRD?tk=fznae6ITVEX)
 - A pin and jumper cap
 - A functional Nano SIM card

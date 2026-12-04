@@ -5,12 +5,15 @@
 支持的模组列表
 
 - EC600N-CNLA
-- [EC600M-CNLA](https://www.quectel.com.cn/product/ec600m)
-- [EC800M-CNGA](https://www.quectel.com.cn/product/ec800m-cn)
-- [EC800M-CNGC](https://www.quectel.com.cn/product/ec800m-cn)
-- [EC800M-CNLC](https://www.quectel.com.cn/product/ec800m-cn)
-- [EC800M-CNLF](https://www.quectel.com.cn/product/ec800m-cn)
+- EC600M-CNLA
+- EC800M-CNGA
+- EC800M-CNGC
+- EC800M-CNLC
+- EC800M-CNLF
 - EC800E-CNLE
+
+**官网模组查询入口**：[点击进入](https://www.quectel.com.cn/shop)
+
 
 ## 功能列表
 

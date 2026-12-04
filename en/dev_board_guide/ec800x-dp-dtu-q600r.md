@@ -5,7 +5,10 @@
 Supported module list
 
 - EC800K-CN
-- [EC800M-CN](https://www.quectel.com.cn/product/ec800m-cn)
+- EC800M-CN
+
+**Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
+
 
 ## Feature List
 

@@ -7,7 +7,7 @@
 - A Windows computer, recommended for the 'Win10' system
 - A TypeC data cable
 - A SIM card
-- One [EG91X Evaluation Board](https://developer.quectel.com/doc/quecpython/Dev_board_guide/en/eg91x-evb.html)
+- One EG91X Evaluation Board
 - A CP2102 module
 - One antenna
 
