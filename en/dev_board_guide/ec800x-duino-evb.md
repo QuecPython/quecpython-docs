@@ -4,9 +4,12 @@
 
 ### Supported module models
 - EG800K
-- [EC800M](https://www.quectel.com.cn/product/ec800m-cn)
-- [EC800G](https://www.quectel.com.cn/product/ec800g-cn)
+- EC800M
+- EC800G
 - EC800E
+
+**Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
+
 
 ## Feature List
 

@@ -7,7 +7,7 @@
 - Windows 电脑一台，建议 `Win10` 系统。
 - 一根TypeC数据线
 - 一张SIM卡
-- 一块[QuecPython_EG91X系列C1-P02开发板](https://developer.quectel.com/doc/quecpython/Dev_board_guide/zh/eg91x-evb.html)
+- 一块QuecPython_EG91X系列C1-P02开发板
 - 一个CP2102模块
 - 一根天线
 

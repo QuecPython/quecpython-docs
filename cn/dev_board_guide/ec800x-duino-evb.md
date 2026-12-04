@@ -3,9 +3,12 @@
 ## 支持的模组列表
 
 - EG800K
-- [EC800M](https://www.quectel.com.cn/product/ec800m-cn)
-- [EC800G](https://www.quectel.com.cn/product/ec800g-cn)
+- EC800M
+- EC800G
 - EC800E
+
+**官网模组查询入口**：[点击进入](https://www.quectel.com.cn/shop)
+
 
 ## 功能列表
 

@@ -27,7 +27,7 @@
 
 > 开始前，用户需要下载适合自己模组型号的 QuecPython 固件包，[点此查看固件包下载方式](../media/dev-tools/VSCode-Plugin-quecpython/download-fw-pkg.png)。
 
-以下内容基于 [U-235 开发板](https://developer.quectel.com/doc/quecpython/Dev_board_guide/zh/ec600u-235.html)演示。
+以下内容基于 U-235 开发板演示。
 
 ### 固件烧录
 

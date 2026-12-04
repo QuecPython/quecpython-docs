@@ -6,9 +6,12 @@ Supported module list
 
 - EC600N-CN
 
-- [EC600U-CN](https://www.quectel.com.cn/product/ec600u-series)
+- EC600U-CN
 
-- [EC600M-CN](https://www.quectel.com.cn/product/ec600m)
+- EC600M-CN
+
+**Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
+
 
 ## Feature List
 

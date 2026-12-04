@@ -5,10 +5,13 @@
 Supported module list
 
 - EC800K-CN
-- [EC800M-CN](https://www.quectel.com.cn/product/ec800m-cn)
+- EC800M-CN
 - EC800E-CN
 - EG800K-CN
-- [EG800Z-CN](https://www.quectel.com.cn/product/lte-standard-eg800z-series)
+- EG800Z-CN
+
+**Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
+
 
 ## Feature List
 
@@ -36,7 +39,7 @@ The EC800X_pico series development board is a low-cost yet flexible development 
 
 The main interface layout of the development board is shown in the figure below.
 
-![](../../cn/dev_board_guide/media/ec800x-pico-evb/pin.png)
+![](./media/ec800x-pico-evb/pin.png)
 
 | Pin No. | Pin Definition |        Description        |                        DC Characteristics                        |
 | :-----: | :------------: | :-----------------------: | :--------------------------------------------------------------: |

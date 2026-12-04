@@ -6,7 +6,7 @@
 
 - Windows 电脑一台，建议 `Win10` 系统。
 
-- 一块 [QuecPython U-235 开发板](https://developer.quectel.com/doc/quecpython/Dev_board_guide/zh/ec600u-235.html)
+- 一块 QuecPython U-235 开发板
 
 - 一根TypeC数据线
 

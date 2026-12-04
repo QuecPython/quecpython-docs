@@ -5,10 +5,12 @@
 支持的模组列表
 
 - EC800K-CN
-- [EC800M-CN](https://www.quectel.com.cn/product/ec800m-cn)
+- EC800M-CN
 - EC800E-CN
 - EG800K-CN
-- [EG800Z-CN](https://www.quectel.com.cn/product/lte-standard-eg800z-series)
+- EG800Z-CN
+
+**官网模组查询入口**：[点击进入](https://www.quectel.com.cn/shop)
 
 ## 功能列表
 

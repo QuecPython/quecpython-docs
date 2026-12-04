@@ -2,13 +2,12 @@
 
 ## Development board
 
-- model：[EC200U-EU Quecpython standard EVB](https://developer.quectel.com/doc/quecpython/Dev_board_guide/en/ec200x-evb.html))
+- model：EC200U-EU Quecpython standard EVB)
 - Purchase link：[click](https://www.waveshare.com/ec200u-au-c4-p01.htm)
 - Development Board Documentation
   -  [specification](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/Quectel_EC200U_Series_LTE_Standard_Specification_V1.4.pdf)
   - [schematic](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/EC200U_A_C4-P01-Series-EVB_SCH.pdf)
   - [screen printing](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/EC200U_A_C4-P01-Series-EVB_Silkscreen.pdf)
-  - [user guidance](https://developer.quectel.com/doc/quecpython/Dev_board_guide/en/ec200x-evb.html)
 
 
 

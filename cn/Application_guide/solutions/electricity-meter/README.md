@@ -2,7 +2,7 @@
 
 
 
-智能电表解决方案基于 [QuecPython_EG91X系列C1-P02开发板](https://developer.quectel.com/doc/quecpython/Dev_board_guide/zh/eg91x-evb.html)实现，具有以下特性：	
+智能电表解决方案基于 QuecPython_EG91X系列C1-P02开发板实现，具有以下特性：	
 
 - 包含了串口通信模块、TCP 客户端、RFC1662 协议、DLMS 协议（开发中）等电表行业常用功能组件
 - 拥有基础的应用框架，用户可基于该框架完善应用程序开发

@@ -4,12 +4,15 @@
 
 Supported Module List
 
-- [BG95-M1](https://www.quectel.com.cn/product/bg95-bg95x-eg9x-compatible-design)
-- [BG95-M3](https://www.quectel.com.cn/product/bg95-bg95x-eg9x-compatible-design)
-- [BG95-M8](https://www.quectel.com.cn/product/bg95-bg95x-eg9x-compatible-design)
-- [EG915U-LA](https://www.quectel.com.cn/product/bg95-bg95x-eg9x-compatible-design)
-- [EG915U-EU](https://www.quectel.com.cn/product/bg95-bg95x-eg9x-compatible-design)
-- [EG912U-GL](https://www.quectel.com.cn/product/bg95-bg95x-eg9x-compatible-design)
+- BG95-M1
+- BG95-M3
+- BG95-M8
+- EG915U-LA
+- EG915U-EU
+- EG912U-GL
+
+**Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
+
 
 ## Feature List
 

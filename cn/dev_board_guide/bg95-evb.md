@@ -2,9 +2,12 @@
 
 ## 支持的模组列表
 
-- [BG95-M1](https://www.quectel.com.cn/product/eg95)
-- [BG95-M3](https://www.quectel.com.cn/product/eg95)
-- [BG95-M8](https://www.quectel.com.cn/product/eg95)
+- BG95-M1
+- BG95-M3
+- BG95-M8
+
+**官网模组查询入口**：[点击进入](https://www.quectel.com.cn/shop)
+
 
 
 ## 功能列表

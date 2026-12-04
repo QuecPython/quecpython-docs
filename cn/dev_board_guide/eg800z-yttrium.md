@@ -1,8 +1,11 @@
 # QuecPython_Yttrium 开发板介绍
 
-## 支持的模块列表
+## 支持的模组列表
 
-- [EG800Z-CN](https://www.quectel.com.cn/product/lte-standard-eg800z-series)
+- EG800Z-CN
+
+**官网模组查询入口**：[点击进入](https://www.quectel.com.cn/shop)
+
 
 ## 功能列表
 

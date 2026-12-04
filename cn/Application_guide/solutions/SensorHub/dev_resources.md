@@ -2,7 +2,7 @@
 
 ## 开发板资料
 
-- 型号：[EC200U-EU Quecpython 标准开发板](https://developer.quectel.com/doc/quecpython/Dev_board_guide/zh/ec200x-evb.html)
+- 型号：EC200U-EU Quecpython 标准开发板
 - 购买链接：[点击跳转](https://www.waveshare.com/ec200u-au-c4-p01.htm)
 
 **·** 开发板文档

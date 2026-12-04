@@ -5,12 +5,15 @@
 Supported module list
 
 - EC600N-CNLA
-- [EC600M-CNLA](https://www.quectel.com.cn/product/ec600m)
-- [EC800M-CNGA](https://www.quectel.com.cn/product/ec800m-cn)
-- [EC800M-CNGC](https://www.quectel.com.cn/product/ec800m-cn)
-- [EC800M-CNLC](https://www.quectel.com.cn/product/ec800m-cn)
-- [EC800M-CNLF](https://www.quectel.com.cn/product/ec800m-cn)
+- EC600M-CNLA
+- EC800M-CNGA
+- EC800M-CNGC
+- EC800M-CNLC
+- EC800M-CNLF
 - EC800E-CNLE
+
+**Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
+
 
 ## Feature List
 

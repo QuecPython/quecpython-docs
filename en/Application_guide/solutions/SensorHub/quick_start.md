@@ -3,7 +3,7 @@
 ## Hardware preparation
 
 - A Windows computer, recommended for the 'Win10' system
-- One set [EC200U-EU Quecpython standard EVB](https://developer.quectel.com/doc/quecpython/Dev_board_guide/en/ec200x-evb.html)
+- One set EC200U-EU Quecpython standard EVB
 - One SIM card
 
 ## Environment construction

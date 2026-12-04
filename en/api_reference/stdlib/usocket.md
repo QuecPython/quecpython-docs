@@ -100,9 +100,9 @@ Parses the domain name of DNS. Parses the domain name of the host (host) and por
 - `host` - The domain name of the host.
 - `port` - The port.
 - `family` - Address family, optional parameter: 
-	- `usocket.AF_INET` - Returns only IPv4 addresses 
-	- `usocket.AF_INET6` - Returns only IPv6 addresses 
-	- Not specified or set to 0 - Returns all address types (IPv4 + IPv6)
+    - `usocket.AF_INET` - Returns only IPv4 addresses 
+    - `usocket.AF_INET6` - Returns only IPv6 addresses 
+    - Not specified or set to 0 - Returns all address types (IPv4 + IPv6)
 
 **Return Value**
 

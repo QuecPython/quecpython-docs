@@ -5,7 +5,7 @@
 ## Hardware preparation
 
 - A Windows computer, recommended for the `Win10` system
-- A [QuecPython U-235 development board](https://developer.quectel.com/doc/quecpython/Dev_board_guide/en/ec600u-235.html)
+- A QuecPython U-235 development board
 - A TypeC data cable
 
 

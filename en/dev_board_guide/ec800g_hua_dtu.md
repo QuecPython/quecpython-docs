@@ -1,6 +1,9 @@
 # Introduction to the EC800GCN Hua Series DTU Development Board
 ## Supported Module List 
-- [EC800G-CN](https://www.quectel.com.cn/product/ec800g-cn)
+- EC800G-CN
+
+**Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
+
 ## Feature List
 ### Basic Overview
 The Hua series DTU products are equipped with Quectel EC800G-CN modules, supporting 4G Cat1 full network compatibility. They can achieve data transmission between serial ports and 4G (CAT1), offering wider coverage, faster speed, and lower latency compared to traditional 2G/3G networks. They are powered by wide voltage (9~36V). With a variety of interfaces available, including RS232, RS485, and TTL, they are easy to develop and support transparent transmission and Python secondary development. They are safe and reliable, featuring both software and hardware watchdogs. Compact in size and easy to install (22.6 * 74.6 mm). 

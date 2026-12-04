@@ -1,8 +1,11 @@
 # EC800GCN 华系列 DTU 开发板介绍
 
-## 支持的模块列表
+## 支持的模组列表
 
-- [EC800G-CN](https://www.quectel.com.cn/product/ec800g-cn)
+- EC800G-CN
+
+**官网模组查询入口**：[点击进入](https://www.quectel.com.cn/shop)
+
 
 
 ## 功能列表
