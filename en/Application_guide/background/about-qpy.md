@@ -8,62 +8,62 @@ Python is a high-level scripting language that combines interpretability, compil
 
 The following two examples compare the implementation of the same functionality in Python and C, highlighting the concise syntax and high readability of Python.
 
-.. tabset:: Reading and displaying keyboard input
+**Reading and displaying keyboard input**
 
-    ## Using C language
+**Using C language**
 
-    ```c
-    #include<stdio.h>
+```c
+#include<stdio.h>
 
-    int main(){
-        int number;
-        float decimal;
-        char string[20];
-        scanf("%d", &number);
-        scanf("%f", &decimal);
-        scanf("%s", string);
+int main(){
+    int number;
+    float decimal;
+    char string[20];
+    scanf("%d", &number);
+    scanf("%f", &decimal);
+    scanf("%s", string);
 
-        printf("%d\n", number);
-        printf("%f\n", decimal);
-        printf("%s\n", string);
+    printf("%d\n", number);
+    printf("%f\n", decimal);
+    printf("%s\n", string);
 
-        return 0;
+    return 0;
+}
+```
+
+**Using Python language**
+
+```python
+number = int(input())
+decimal = float(input())
+string = input()
+
+print(number)
+print(decimal)
+print(string)
+```
+
+**Simple for-loop**
+
+**Using C language**
+
+```c
+#include<stdio.h>
+
+int main()
+{
+    for(int i = 0; i < 10; i++){
+        printf("%d\n", i);
     }
-    ```
+}
+```
 
-    ## Using Python language
+**Using Python language**
 
-    ```python
-    number = int(input())
-    decimal = float(input())
-    string = input()
-
-    print(number)
-    print(decimal)
-    print(string)
-    ```
-
-.. tabset:: Simple for-loop
-
-    ## Using C language
-
-    ```c
-    #include<stdio.h>
-
-    int main()
-    {
-        for(int i = 0; i < 10; i++){
-            printf("%d\n", i);
-        }
-    }
-    ```
-
-    ## Using Python language
-
-    ```python
-    for i in range(0, 10):
-        print(i)
-    ```
+```python
+for i in range(0, 10):
+    print(i)
+```
 
 As an interpreted language, Python is highly portable and can run on various software and hardware platforms. Programs written in Python do not need to be compiled into binary code in advance; they can be executed directly from the source code. Additionally, Python has the most extensive and powerful libraries among scripting languages. These libraries cover most application scenarios, such as file I/O, GUI, network programming, and database access. When developing programs with Python, many functionalities can be implemented by calling existing libraries, which eliminates the need to write everything from scratch. Currently, Python is widely used in fields such as servers, databases, image processing, and artificial intelligence due to its simple syntax and rich functionality.
 
@@ -77,33 +77,27 @@ As an interpreted language, Python is highly portable and can run on various sof
 
 MicroPython is a lightweight and efficient implementation of the Python language, designed to run on microcontrollers. It can be understood as a Python interpreter that can be executed on microprocessors. It enables users to write Python scripts to control hardware. MicroPython inherits the comprehensive REPL (Read-Eval-Print Loop) interactive functionality of Python, allowing code to be entered and executed through the REPL serial interface, which facilitates testing. MicroPython also includes a built-in file system, allowing you to upload arbitrary file contents to the device and modify the directory structure as desired. Based on this characteristic, the device can store multiple program scripts and other files simultaneously, and you can manually select and run them as needed, similar to the mechanism of mobile apps, providing great flexibility. Additionally, thanks to the nature of the Python-interpreted language, when using MicroPython for development, there is no need to repeatedly compile code or download firmware due to code changes. Simply uploading the modified code to the device is sufficient.
 
-.. details:: About Interpreters
+**About Interpreters**
 
-    An interpreter is a concept that is opposite to a compiler. As an interpreted language, Python's source code is transformed into machine-readable and executable binary form during runtime, rather than before execution. The tool that facilitates this process is called an interpreter.
+An interpreter is a concept that is opposite to a compiler. As an interpreted language, Python's source code is transformed into machine-readable and executable binary form during runtime, rather than before execution. The tool that facilitates this process is called an interpreter.
 
-    <center>
-        <img src="../media/background/about-qpy/compiler-and-interpreter.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:80%;">
-        <br>
-        <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
-            Execution process differences between interpreted and compiled languages
-        </div>
-    </center>
-    For beginners, the interpreter can be loosely understood as the runtime environment for executing Python scripts. Currently, CPython is the most commonly used Python interpreter on computers. The term "Python" in most resources and tools typically refers to CPython. In the field of embedded systems, besides MicroPython, other interpreters such as CircuitPython and PikaPython are also popular among developers in China.
+![Execution process differences between interpreted and compiled languages](../media/background/about-qpy/compiler-and-interpreter.png)
 
-    For a more in-depth explanation of Python's code execution mechanism, you can refer to online resources such as "Differences and Workings of Compilers and Interpreters" and "An Introduction to Bytecode and Virtual Machines" or consult professional books on Python.
+*Execution process differences between interpreted and compiled languages*
 
-.. details:: About REPL
+For beginners, the interpreter can be loosely understood as the runtime environment for executing Python scripts. Currently, CPython is the most commonly used Python interpreter on computers. The term "Python" in most resources and tools typically refers to CPython. In the field of embedded systems, besides MicroPython, other interpreters such as CircuitPython and PikaPython are also popular among developers in China.
 
-    REPL, short for Read-Eval-Print Loop, is a simple interactive programming environment. REPL typically provides a Command-Line Interface (CLI) that receives user input, parses and executes it, and then returns the results to the user. In terms of functionality and usage, it is similar to the Command Prompt (CMD) in Windows or the Shell in macOS/Linux.
+For a more in-depth explanation of Python's code execution mechanism, you can refer to online resources such as "Differences and Workings of Compilers and Interpreters" and "An Introduction to Bytecode and Virtual Machines" or consult professional books on Python.
 
-    <center>
-        <img src="../media/background/about-qpy/python-repl.gif" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:70%;">
-        <br>
-        <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
-            Python REPL Environment
-        </div>
-    </center>
-    The advantage of REPL is that it makes exploratory programming and debugging more convenient. The "Read-Eval-Print Loop" cycle is usually more efficient and faster than the classic "Edit-Compile-Run-Debug" cycle. REPL is particularly helpful for learning a new programming language because it immediately responds to beginners' attempts.
+**About REPL**
+
+REPL, short for Read-Eval-Print Loop, is a simple interactive programming environment. REPL typically provides a Command-Line Interface (CLI) that receives user input, parses and executes it, and then returns the results to the user. In terms of functionality and usage, it is similar to the Command Prompt (CMD) in Windows or the Shell in macOS/Linux.
+
+![Python REPL Environment](../media/background/about-qpy/python-repl.gif)
+
+*Python REPL Environment*
+
+The advantage of REPL is that it makes exploratory programming and debugging more convenient. The "Read-Eval-Print Loop" cycle is usually more efficient and faster than the classic "Edit-Compile-Run-Debug" cycle. REPL is particularly helpful for learning a new programming language because it immediately responds to beginners' attempts.
 
 <center>    <img src="../media/background/about-qpy/mpy-and-rpi-pico.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:60%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Raspberry Pi Pico Development with MicroPython    </div> </center>
 

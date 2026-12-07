@@ -115,7 +115,6 @@
 </li>
 </ul>
 </div>
-
 </div>
 
 <div class="content-QuecPython">
