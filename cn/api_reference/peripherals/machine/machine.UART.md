@@ -1474,28 +1474,36 @@ uart.close()
 <div class="content-QuecPython">
 <div class="EC600U|EC200U|EC200A|EC200A-V1|UC200A|EC800N|EC600M|EG810M|EC800M|EG912N|EC600E|EC800E|EC600G|EC800G|EC600K|EC800K|EG800K|EG800P|FCM362K|BC32|BC92|EG915N|EC800Z|EG912U|EG800AK|EG800Z">
 
-<pre class="language-python"><code class="language-python">uart.control_485(UART.GPIOn, direction)
-</code></pre>
-<p>该方法用于控制485通信方向，串口发送数据之前和之后进行拉高拉低指定GPIO，用来指示485通信的方向。</p>
-<p><strong>参数描述：</strong></p>
-<ul>
-<li><p><code>GPIOn</code> - 需要控制的GPIO引脚号，参照<a href="machine.Pin.md">Pin模块</a>的引脚定义，int类型。<br/></p>
-</li>
-<li><p><code>direction</code> - 引脚电平变化，int类型，说明如下：<br/><code>1</code>表示引脚电平变化为：串口发送数据之前由低拉高、发送数据之后再由高拉低<br/><code>0</code>表示引脚电平变化为：串口发送数据之前由高拉低、发送数据之后再由低拉高<br/></p>
-</li>
-</ul>
-<p><strong>返回值描述：</strong></p>
-<p>成功返回整型值<code>0</code>，失败返回整型值<code>-1</code>。</p>
-<p><strong>示例：</strong></p>
-<pre class="language-python"><code class="language-python">from machine import UART
+```python
+uart.control_485(UART.GPIOn, direction)
+```
+
+该方法用于控制485通信方向，串口发送数据之前和之后进行拉高拉低指定GPIO，用来指示485通信的方向。
+
+**参数描述：**
+
+- `GPIOn` - 需要控制的GPIO引脚号，参照 [Pin模块](./machine.Pin.md) 的引脚定义，int类型。
+- `direction` - 引脚电平变化，int类型，说明如下：
+  - `1` 表示引脚电平变化为：串口发送数据之前由低拉高、发送数据之后再由高拉低
+  - `0` 表示引脚电平变化为：串口发送数据之前由高拉低、发送数据之后再由低拉高
+
+**返回值描述：**
+
+成功返回整型值 `0`，失败返回整型值 `-1`。
+
+**示例：**
+
+```python
+from machine import UART
 uart1 = UART(UART.UART1, 115200, 8, 0, 1, 0)
 uart1.control_485(UART.GPIO24, 1)
-</code></pre>
+```
 
 </div>
 
 <div class="BC25PA|BG95|FCM360W">
 <p><strong>该型号不支持此API</strong></p>
+
 </div>
 </div>
 

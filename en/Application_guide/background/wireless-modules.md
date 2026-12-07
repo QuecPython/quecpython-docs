@@ -8,47 +8,38 @@ QuecPython is a development framework that runs on wireless communication module
 
 In the [previous section](./iot-and-low-code.md), we introduced the four-layer structure of the IoT. The network layer plays a crucial role in device connectivity and data transmission. Due to the great quantity and extensive distribution, the connection via wired Ethernet cannot meet the requirement of IoT device development. Therefore, most IoT devices are wireless-communication-enabled, which utilize radio waves as the carrier for signal transmission. Currently, there are over ten common wireless communication methods, including Wi-Fi and Bluetooth, each with varying communication rates and distances.
 
-.. details:: About Communication
+**About Communication**
 
-    There are many types of wireless communication in the IoT and they are applicable to various scenarios, so there are great differences in the specific functional structure and technical details, but their basic processes and patterns are similar. For the sake of understanding, we will use an analogy of communication between people.
+There are many types of wireless communication in the IoT and they are applicable to various scenarios, so there are great differences in the specific functional structure and technical details, but their basic processes and patterns are similar. For the sake of understanding, we will use an analogy of communication between people.
 
-    Imagine a scenario where two individuals are located on adjacent mountaintops and need to communicate with each other in the absence of modern electronic devices.
+Imagine a scenario where two individuals are located on adjacent mountaintops and need to communicate with each other in the absence of modern electronic devices.
 
-    <center>
-        <img src="../media/background/wireless-modules/two-hills.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:30%;">
-        <br>
-        <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
-            Two solitary mountaintops
-        </div>
-    </center>
-    The simplest and most direct method is to shout and use sound as the information carrier while relying on air as the transmission medium. However, when the distance between the two individuals is far enough, the sound will be attenuated or interfered with, making this method impractical. In such cases, visual signals can be used for communication. The two individuals can use colored flags or torches as the information carrier while relying on light as the transmission medium. However, this method requires a prerequisite: both parties need to reach a consensus about the meaning of different flags or torch signals. Therefore, they can achieve low-efficiency but relatively reliable communication between distant mountaintops.
+![Two solitary mountaintops](../media/background/wireless-modules/two-hills.png)
 
-    <center>
-        <img src="../media/background/wireless-modules/flag-communication.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:50%;">
-        <br>
-        <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
-            Communicate using semaphore
-        </div>
-    </center>
-    This rudimentary two-individual communication process encompasses the basic elements of a communication system: the information source, destination, channel, information carrier, and encoding rules. The information source refers to the originator and sender of information; The destination is the receiver and processor of information; The channel is the pathway through which signals are transmitted between the source and destination; The information carrier is the physical quantity that carries the information; And the encoding rules is the agreed representation of information.
+*Two solitary mountaintops*
 
-    Modern communication systems also encompass similar elements but in a more complex and efficient manner. Users who have used dial-up access may be familiar with the term "modem". Telephone lines and networks are designed to transmit analog audio signals ranging from 300 Hz to 3400 Hz and are not suitable for direct transmission of network data. To enable bidirectional communication between computers over telephone lines, two basic requirements must be met:
+The simplest and most direct method is to shout and use sound as the information carrier while relying on air as the transmission medium. However, when the distance between the two individuals is far enough, the sound will be attenuated or interfered with, making this method impractical. In such cases, visual signals can be used for communication. The two individuals can use colored flags or torches as the information carrier while relying on light as the transmission medium. However, this method requires a prerequisite: both parties need to reach a consensus about the meaning of different flags or torch signals. Therefore, they can achieve low-efficiency but relatively reliable communication between distant mountaintops.
 
-    - Through the operating system and network interface, convert user raw data into standardized data formats that can be recognized and transmitted between network devices. This process, which involves standardizing data formats to improve information transmission efficiency and system effectiveness, is typically referred to as "coding". The corresponding process at the receiving end is known as "decoding".
-    - Through the modem, convert digital signals into analog signals suitable for transmission over telephone lines, and vice versa. This process, which involves various transformations of the original signal to enable publication through different communication media or carriers, is typically referred to as "modulation". The corresponding process at the receiving end is known as "demodulation". The purpose of modulation and demodulation is to adapt to the channel characteristics, overcome channel interference, and enhance signal transmission quality.
+![Communicate using semaphore](../media/background/wireless-modules/flag-communication.png)
 
-    In addition to telephone lines, there are many other communication media available, such as radio waves, optical fibers, and satellites. Different communication media possess distinct characteristics and advantages, requiring the use of different encoding and modulation techniques. For example, a radio wave can be propagated through the air without physical connections but is easily interfered with by other radio waves. To allocate and utilize frequency spectrum resources, techniques such as frequency multiplexing, code  multiplexing, and orthogonal multiplexing are employed. Optical fibers can transmit high-speed and high-capacity optical signals with low loss, high bandwidth, and resistance to interference, but require special optoelectronic conversion devices to achieve optical-to-electrical signal conversion by using pulse code modulation, phase modulation, and frequency-shift keying. Satellites can provide coverage over extensive areas for long-distance communication but require high-power transmitters and receivers. Techniques such as multiple access, frequency-hopping spread spectrum, and quadrature phase shift keying are employed to facilitate communication between satellites and ground stations.
+*Communicate using semaphore*
 
-    Communication technology is an interdisciplinary science involving various disciplines, including information theory, signal processing, circuit theory, microwave technology, antenna technology, and network technology. However, as users or ordinary developers, you do not need to delve into excessive details. Various terminal devices and communication modules handle most aspects for us. Our focus should be on selecting and utilizing specific communication methods.
+This rudimentary two-individual communication process encompasses the basic elements of a communication system: the information source, destination, channel, information carrier, and encoding rules. The information source refers to the originator and sender of information; The destination is the receiver and processor of information; The channel is the pathway through which signals are transmitted between the source and destination; The information carrier is the physical quantity that carries the information; And the encoding rules is the agreed representation of information.
 
-    <center>
-        <img src="../media/background/wireless-modules/wireless-communication-route-en.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:50%;">
-        <br>
-        <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
-            Diagram of a wireless communication system
-        </div>
-    </center>
-    > Please note that this section is not so comprehensive or rigorous in order to lower the comprehension threshold. This section does not provide an in-depth exploration of wireless communication principles or the specific details of various wireless communication methods used in IoT. If you are interested in the details, please refer to textbooks such as "Communication Principles", "Wireless Communication Principles and Applications" and "Internet of Things" for a more comprehensive self-study.
+Modern communication systems also encompass similar elements but in a more complex and efficient manner. Users who have used dial-up access may be familiar with the term "modem". Telephone lines and networks are designed to transmit analog audio signals ranging from 300 Hz to 3400 Hz and are not suitable for direct transmission of network data. To enable bidirectional communication between computers over telephone lines, two basic requirements must be met:
+
+- Through the operating system and network interface, convert user raw data into standardized data formats that can be recognized and transmitted between network devices. This process, which involves standardizing data formats to improve information transmission efficiency and system effectiveness, is typically referred to as "coding". The corresponding process at the receiving end is known as "decoding".
+- Through the modem, convert digital signals into analog signals suitable for transmission over telephone lines, and vice versa. This process, which involves various transformations of the original signal to enable publication through different communication media or carriers, is typically referred to as "modulation". The corresponding process at the receiving end is known as "demodulation". The purpose of modulation and demodulation is to adapt to the channel characteristics, overcome channel interference, and enhance signal transmission quality.
+
+In addition to telephone lines, there are many other communication media available, such as radio waves, optical fibers, and satellites. Different communication media possess distinct characteristics and advantages, requiring the use of different encoding and modulation techniques. For example, a radio wave can be propagated through the air without physical connections but is easily interfered with by other radio waves. To allocate and utilize frequency spectrum resources, techniques such as frequency multiplexing, code  multiplexing, and orthogonal multiplexing are employed. Optical fibers can transmit high-speed and high-capacity optical signals with low loss, high bandwidth, and resistance to interference, but require special optoelectronic conversion devices to achieve optical-to-electrical signal conversion by using pulse code modulation, phase modulation, and frequency-shift keying. Satellites can provide coverage over extensive areas for long-distance communication but require high-power transmitters and receivers. Techniques such as multiple access, frequency-hopping spread spectrum, and quadrature phase shift keying are employed to facilitate communication between satellites and ground stations.
+
+Communication technology is an interdisciplinary science involving various disciplines, including information theory, signal processing, circuit theory, microwave technology, antenna technology, and network technology. However, as users or ordinary developers, you do not need to delve into excessive details. Various terminal devices and communication modules handle most aspects for us. Our focus should be on selecting and utilizing specific communication methods.
+
+![Diagram of a wireless communication system](../media/background/wireless-modules/wireless-communication-route-en.png)
+
+*Diagram of a wireless communication system*
+
+> Please note that this section is not so comprehensive or rigorous in order to lower the comprehension threshold. This section does not provide an in-depth exploration of wireless communication principles or the specific details of various wireless communication methods used in IoT. If you are interested in the details, please refer to textbooks such as "Communication Principles", "Wireless Communication Principles and Applications" and "Internet of Things" for a more comprehensive self-study.
 
 The table below lists the characteristics and usage scenarios of commonly used wireless communication technologies in IoT, considering the diverse requirements of different IoT applications.
 
@@ -83,22 +74,21 @@ As shown in the diagram above, the core idea of a cellular network is to divide 
         Evolution from 1G to 5G
     </div>
 </center>
+**From 1G to 5G**
 
-.. details:: From 1G to 5G
+The term cellular networks was initially proposed by Bell Labs in the United States in 1947 and was first commercially deployed in Japan in 1979. The early cellular networks, known as the mobile communication systems of "The 1st Generation (1G)", could only provide analog voice telephony services. The 1G systems adopt Frequency Division Multiple Access (FDMA) technology to allocate different users to different frequency channels. Although the 1G systems started the era of mobile communication, they had some limitations, such as low spectrum efficiency, limited service types, lack of high-speed data services, poor security, and high device costs.
 
-    The term cellular networks was initially proposed by Bell Labs in the United States in 1947 and was first commercially deployed in Japan in 1979. The early cellular networks, known as the mobile communication systems of "The 1st Generation (1G)", could only provide analog voice telephony services. The 1G systems adopt Frequency Division Multiple Access (FDMA) technology to allocate different users to different frequency channels. Although the 1G systems started the era of mobile communication, they had some limitations, such as low spectrum efficiency, limited service types, lack of high-speed data services, poor security, and high device costs.
+To address the issues in analog systems, the 2nd Generation (2G) mobile communication systems, also known as digital mobile communication technology, emerged in the early 1990s. The 2G systems employed digital modulation techniques and adopted either Time Division Multiple Access (TDMA) or Code Division Multiple Access (CDMA) technology. The 2G systems brought significant improvements over the 1G systems, including increased system capacity, improved security, voice call quality, and the introduction of data services. The most representative 2G system is the Global System for Mobile Communication (GSM) widely used in Europe, which enabled global roaming and became one of the most adopted standards worldwide.
 
-    To address the issues in analog systems, the 2nd Generation (2G) mobile communication systems, also known as digital mobile communication technology, emerged in the early 1990s. The 2G systems employed digital modulation techniques and adopted either Time Division Multiple Access (TDMA) or Code Division Multiple Access (CDMA) technology. The 2G systems brought significant improvements over the 1G systems, including increased system capacity, improved security, voice call quality, and the introduction of data services. The most representative 2G system is the Global System for Mobile Communication (GSM) widely used in Europe, which enabled global roaming and became one of the most adopted standards worldwide.
+With the development of the internet, there was a growing demand for data services. To achieve higher data transmission rates, enhancements were introduced based on the 2G systems, such as General Packet Radio Service (GPRS) and Enhanced Data for GSM Evolution (EDGE). These technologies, referred to as 2.5G or 2.75G, provided higher data transfer rates compared to 2G but still could not meet the demand for high-speed broadband data services.
 
-    With the development of the internet, there was a growing demand for data services. To achieve higher data transmission rates, enhancements were introduced based on the 2G systems, such as General Packet Radio Service (GPRS) and Enhanced Data for GSM Evolution (EDGE). These technologies, referred to as 2.5G or 2.75G, provided higher data transfer rates compared to 2G but still could not meet the demand for high-speed broadband data services.
+In 2001, the 3rd Generation (3G) mobile communication systems, aiming at digital multimedia mobile communication, entered the commercial stage. The 3G systems adopted advanced Wideband Code Division Multiple Access (WCDMA) technology and utilized higher frequency bands with larger system bandwidth for data transmission, resulting in further improvements in data transfer rates. The 3G systems enabled simultaneous transmission of voice and data, supporting multimedia services such as images, music, and videos. Notable 3G systems include CDMA2000 in North America, WCDMA in Europe and Japan, and Time Division-Synchronous Code Division Multiple Access (TD-SCDMA) in China. These technologies were based on the standard IMT-2000 (International Mobile Telecommunications 2000) formulated by International Telecommunication Union (ITU).
 
-    In 2001, the 3rd Generation (3G) mobile communication systems, aiming at digital multimedia mobile communication, entered the commercial stage. The 3G systems adopted advanced Wideband Code Division Multiple Access (WCDMA) technology and utilized higher frequency bands with larger system bandwidth for data transmission, resulting in further improvements in data transfer rates. The 3G systems enabled simultaneous transmission of voice and data, supporting multimedia services such as images, music, and videos. Notable 3G systems include CDMA2000 in North America, WCDMA in Europe and Japan, and Time Division-Synchronous Code Division Multiple Access (TD-SCDMA) in China. These technologies were based on the standard IMT-2000 (International Mobile Telecommunications 2000) formulated by International Telecommunication Union (ITU).
+Along with the development of 3G networks, enhancements were introduced, such as High-Speed Downlink Packet Access (HSDPA), High-Speed Uplink Packet Access (HSUPA), and Enhanced High-Speed Packet Access (HSPA+). These technologies, known as 3.5G or 3.75G, provided higher data transfer rates and better user experiences compared to 3G.
 
-    Along with the development of 3G networks, enhancements were introduced, such as High-Speed Downlink Packet Access (HSDPA), High-Speed Uplink Packet Access (HSUPA), and Enhanced High-Speed Packet Access (HSPA+). These technologies, known as 3.5G or 3.75G, provided higher data transfer rates and better user experiences compared to 3G.
+In 2011, the 4th Generation (4G) mobile communication systems, designed for digital broadband data mobile internet communication, were officially launched. The 4G systems are based on the flat network architecture and are upgraded on the basis of the Long Term Evolution (LTE) of 3G systems. The LTE systems employed key technologies such as Orthogonal Frequency-Division Multiple Access (OFDMA), Adaptive Modulation and Coding (AMC), and Multiple-input Multiple-output (MIMO), significantly improving spectrum efficiency and network performance. The 4G systems offered extremely high data transmission speeds, over 50 times faster than 3G networks, providing video transmission quality the same as high-definition television. The most representative 4G system is Long Term Evolution Advanced (LTE-A), which operates in Time Division Duplexing (TDD) or Frequency Division Duplexing (FDD) modes. LTE-A adopted technologies like Carrier Aggregation (CA), relaying, and Coordinated Multiple Point (CoMP), making breakthroughs in network capacity and coverage.
 
-    In 2011, the 4th Generation (4G) mobile communication systems, designed for digital broadband data mobile internet communication, were officially launched. The 4G systems are based on the flat network architecture and are upgraded on the basis of the Long Term Evolution (LTE) of 3G systems. The LTE systems employed key technologies such as Orthogonal Frequency-Division Multiple Access (OFDMA), Adaptive Modulation and Coding (AMC), and Multiple-input Multiple-output (MIMO), significantly improving spectrum efficiency and network performance. The 4G systems offered extremely high data transmission speeds, over 50 times faster than 3G networks, providing video transmission quality the same as high-definition television. The most representative 4G system is Long Term Evolution Advanced (LTE-A), which operates in Time Division Duplexing (TDD) or Frequency Division Duplexing (FDD) modes. LTE-A adopted technologies like Carrier Aggregation (CA), relaying, and Coordinated Multiple Point (CoMP), making breakthroughs in network capacity and coverage.
-
-    With the rapid development of emerging technologies and applications such as smart devices, the Internet of Things (IoT), and cloud computing, the demand for mobile communication continues to increase. To meet the requirements of human information society in the future, the 5th Generation (5G) mobile communication system has emerged. 5G systems provide not only higher data transfer rates, lower latency, and increased reliability but also support massive connections and diverse business scenarios. Currently, 5G mobile communication systems have penetrated various fields such as industry, healthcare, and transportation, integrating deeply with devices and objects, enabling the vision of the Internet of Everything, providing strong support for social and economic development and improving the quality of human life.
+With the rapid development of emerging technologies and applications such as smart devices, the Internet of Things (IoT), and cloud computing, the demand for mobile communication continues to increase. To meet the requirements of human information society in the future, the 5th Generation (5G) mobile communication system has emerged. 5G systems provide not only higher data transfer rates, lower latency, and increased reliability but also support massive connections and diverse business scenarios. Currently, 5G mobile communication systems have penetrated various fields such as industry, healthcare, and transportation, integrating deeply with devices and objects, enabling the vision of the Internet of Everything, providing strong support for social and economic development and improving the quality of human life.
 
 Cellular networks, as a wireless communication technology, have undergone five generations of development since the creation. Each generation corresponds to different technologies and standards, providing users with higher data transmission speeds, better voice call quality, and a range of new features and functionalities. From 1G's analog voice communication to 5G's ubiquitous connectivity, cellular networks have become an indispensable information infrastructure in modern society.
 
@@ -170,17 +160,13 @@ Similar to regular smartphones, modules typically come with a built-in operating
 
 As shown in the diagram, in Standard Mode, the module is connected to the main controller (MCU), such as an STM32, via UART or USB interface for two-way communication using AT commands. The MCU serves as the core of the system, with the communication module acting as an independent peripheral device to the MCU. The main business logic (user app) runs on the MCU, and other external devices are connected to the MCU via interfaces like UART and I2C, controlled by the MCU.
 
-.. details:: About AT Commands
+**About AT Commands**
 
-    AT command is one of the oldest and most widely-used communication command sets in the industry. It establishes a complete bidirectional communication mechanism between users (or MCUs) and modules. Users (or MCUs) control the module by sending AT commands, which include various functions such as network connection, voice call, and positioning. The module then returns the execution results and status to the user. This "send and receive" mechanism and the simple processing method are well-suited for embedded environments with limited resources. Nowadays, most modules on the market come with built-in AT server programs that can receive, parse, and execute specific AT commands.
+AT command is one of the oldest and most widely-used communication command sets in the industry. It establishes a complete bidirectional communication mechanism between users (or MCUs) and modules. Users (or MCUs) control the module by sending AT commands, which include various functions such as network connection, voice call, and positioning. The module then returns the execution results and status to the user. This "send and receive" mechanism and the simple processing method are well-suited for embedded environments with limited resources. Nowadays, most modules on the market come with built-in AT server programs that can receive, parse, and execute specific AT commands.
 
-    <center>
-        <img src="../media/background/wireless-modules/at-command-architecture-en.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:50%;">
-        <br>
-        <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
-            Operation Mode of AT Commands
-        </div>
-    </center>
+![Operation Mode of AT Commands](../media/background/wireless-modules/at-command-architecture-en.png)
+
+*Operation Mode of AT Commands*
 
 For developers using modules in Standard Mode, the main development effort lies in the user app running on the MCU. The business codes in the app need to include complex functionalities such as sending AT commands and parsing return values, including handling Unsolicited Result Codes (URC), which is challenging for beginners.
 
@@ -206,54 +192,54 @@ Compared to the C language, scripting languages are generally simpler in syntax 
 
 The following examples demonstrate the codes for flashing an LED using both the C language and Python language on an EC100Y-CN module. It is evident that the scripting language code is more straightforward, intuitive, and easier to write and understand.
 
-.. tabset:: LED Flashing Code
+**LED Flashing Code**
 
-    ## Using QuecOpen (CSDK)
+**Using QuecOpen (CSDK)**
 
-    ```c
-    #include "ql_application.h"
-    #include "ql_gpio.h"
-    #include <stdio.h>
+```c
+#include "ql_application.h"
+#include "ql_gpio.h"
+#include <stdio.h>
 
-    static quec_gpio_cfg_t led_gpio_cfg[] =
+static quec_gpio_cfg_t led_gpio_cfg[] =
+{
+    {GPIO_PIN_NO_75, PIN_DIRECTION_OUT, PIN_NO_EDGE, PIN_PULL_DISABLE, PIN_LEVEL_LOW}
+};
+
+static void led_test(void *argv)
+{
+    ql_gpio_init(led_gpio_cfg[0].gpio_pin_num, led_gpio_cfg[0].pin_dir, led_gpio_cfg[0].pin_pull, led_gpio_cfg[0].pin_level);
+
+    while (1)
     {
-        {GPIO_PIN_NO_75, PIN_DIRECTION_OUT, PIN_NO_EDGE, PIN_PULL_DISABLE, PIN_LEVEL_LOW}
-    };
-
-    static void led_test(void *argv)
-    {
-        ql_gpio_init(led_gpio_cfg[0].gpio_pin_num, led_gpio_cfg[0].pin_dir, led_gpio_cfg[0].pin_pull, led_gpio_cfg[0].pin_level);
-
-        while (1)
-        {
-            ql_gpio_set_level(led_gpio_cfg[0].gpio_pin_num, PIN_LEVEL_LOW);
-            ql_rtos_task_sleep_s(1);
-            ql_gpio_set_level(led_gpio_cfg[0].gpio_pin_num, PIN_LEVEL_HIGH);
-            ql_rtos_task_sleep_s(1);
-        }
+        ql_gpio_set_level(led_gpio_cfg[0].gpio_pin_num, PIN_LEVEL_LOW);
+        ql_rtos_task_sleep_s(1);
+        ql_gpio_set_level(led_gpio_cfg[0].gpio_pin_num, PIN_LEVEL_HIGH);
+        ql_rtos_task_sleep_s(1);
     }
+}
 
-    application_init(led_test, "led_test", 2, 2);
-    ```
+application_init(led_test, "led_test", 2, 2);
+```
 
-    ## Using QuecPython
+**Using QuecPython**
 
-    ```python
-    from machine import Pin
-    import utime as time
+```python
+from machine import Pin
+import utime as time
 
-    led = Pin(Pin.GPIO15, Pin.OUT, Pin.PULL_DISABLE, 0)
+led = Pin(Pin.GPIO15, Pin.OUT, Pin.PULL_DISABLE, 0)
 
-    def led_test():
-        while 1:
-            led.write(0)
-            time.sleep(1)
-            led.write(1)
-            time.sleep(1)
+def led_test():
+    while 1:
+        led.write(0)
+        time.sleep(1)
+        led.write(1)
+        time.sleep(1)
 
-    if __name__ == "__main__":
-        led_test()
-    ```
+if __name__ == "__main__":
+    led_test()
+```
 
 However, using scripting languages for development filters many low-level details, which makes them less flexible and controllable compared to traditional C language development. Additionally, scripting languages generally have lower performance and slower execution speed compared to C language. Therefore, they may not be suitable for scenarios with high performance and real-time requirements.
 

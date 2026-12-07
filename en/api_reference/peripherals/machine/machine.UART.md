@@ -1444,28 +1444,37 @@ This method disables the UART.
 
 <div class="content-QuecPython">
 <div class="EC600U|EC200U|EC200A|EC200A-V1|UC200A|EC800N|EC600M|EC800M|EG810M|EG912N|EC600E|EC800E|EC600G|EC800G|EC600K|EC800K|EG800K|EG800P|FCM362K|BC32|BC92|EG915N|EC800Z|EG912U|EG800Z">
-<pre class="language-python"><code class="language-python">uart.control_485(UART.GPIOn, direction)
-</code></pre>
-<p>This method is used to control the 485 communication direction, and the specified GPIO is pulled up and down before and after the serial port sends data to indicate the 485 communication direction.</p>
-<p><strong>Parametric Description:</strong></p>
-<ul>
-<li><p><code>GPIOn</code> - GPIO Pin number to control, refer to pin definition in <a href="machine.Pin.md">Pin module</a>, int type.<br/></p>
-</li>
-<li><p><code>direction</code> - Pin level change, int type, described as follows:<br/><code>1</code>It indicates that the pin level change is: the serial port is pulled up by low before sending data, and then pulled down by high after sending data<br/><code>0</code>It indicates that the pin level change is: the serial port is pulled down by high before sending data, and then pulled up by low after sending data<br/></p>
-</li>
-</ul>
-<p><strong>Return value Description:</strong></p>
-<p>Returns an integer value on success<code>0</code>，Returns an integer value on failure<code>-1</code>。</p>
-<p><strong>Example:</strong></p>
-<pre class="language-python"><code class="language-python">from machine import UART<br/>uart1 = UART(UART.UART1, 115200, 8, 0, 1, 0)<br/>art1.control_485(UART.GPIO24, 1)
-</code></pre>
+
+```python
+uart.control_485(UART.GPIOn, direction)
+```
+
+This method is used to control the 485 communication direction, and the specified GPIO is pulled up and down before and after the serial port sends data to indicate the 485 communication direction.
+
+**Parametric Description:**
+
+- `GPIOn` - GPIO Pin number to control, refer to pin definition in [Pin module](./machine.Pin.md), int type.
+- `direction` - Pin level change, int type, described as follows:
+  - `1` It indicates that the pin level change is: the serial port is pulled up by low before sending data, and then pulled down by high after sending data
+  - `0` It indicates that the pin level change is: the serial port is pulled down by high before sending data, and then pulled up by low after sending data
+
+**Return value Description:**
+
+Returns an integer value on success `0`, returns an integer value on failure `-1`.
+
+**Example:**
+
+```python
+from machine import UART
+uart1 = UART(UART.UART1, 115200, 8, 0, 1, 0)
+uart1.control_485(UART.GPIO24, 1)
+```
+
 </div>
 
 <div class="BC25PA|BG95|FCM360W">
 <p><strong>This API is not supported by this model</strong></p>
 </div>
-
-
 </div>
 
 ### `uart.set_callback`
