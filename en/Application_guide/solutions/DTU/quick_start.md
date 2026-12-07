@@ -23,7 +23,7 @@
 
 Connect the hardware according to the following diagram:
 
-<img src="../../media/solutions/DTU/DTU_wires_connection.png" style="display: block; margin: 0 auto; zoom: 50%;" />
+<img src="../../media/solutions/DTU/DTU_wires_connection.png" style="display: block; margin: 0 auto; zoom:100%;" />
 
 1. Connect the rubber rod antenna.
 2. Insert the Nano Sim card.

@@ -7,7 +7,7 @@
 - 支持语音唤醒。
 - 使用 Python 语言，便于二次开发。
 
-<img src="../../media/solutions/xiaozhi_AI/EVB.jpg" style="zoom: 40%;" />
+<img src="../../media/solutions/xiaozhi_AI/EVB.jpg" style="zoom:100%;" />
 
 
 

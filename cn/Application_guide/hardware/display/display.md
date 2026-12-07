@@ -141,11 +141,11 @@ BPP < 8 时，一个字节映射到了多个像素，因此无法直接地控制
 
 下表将列出全部 8 种组合显示的方向。如果显示方向不正常，请查看下表中的配置开关使其正常工作。
 
-| <img src="../../media/hardware/display/original.png" style="zoom:50%;" />         | **L2R_U2D**                                      | <img src="../../media/hardware/display/mirror_y.png" style="zoom:50%;" />          | Y-mirroring<br />[L2R_D2U]                                        |
+| <img src="../../media/hardware/display/original.png" style="zoom:100%;" />         | **L2R_U2D**                                      | <img src="../../media/hardware/display/mirror_y.png" style="zoom:100%;" />          | Y-mirroring<br />[L2R_D2U]                                        |
 | ------------------------------------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| <img src="../../media/hardware/display/mirror_x.png" style="zoom:50%;" />         | **X_mirroring**<br />**[R2L_U2D]**               | <img src="../../media/hardware/display/mirror_xy.png" style="zoom:50%;" />         | **X-mirroring**<br />**Y-mirroring**<br />**[R2L_D2U]**           |
-| <img src="../../media/hardware/display/swap_xy.png" style="zoom:50%;" />          | **X/Y swapping<br />[U2D_L2R]**                  | <img src="../../media/hardware/display/swap_xy_mirror_y.png" style="zoom:50%;" />  | **X/Y swapping<br />Y-mirroring<br />[D2U_L2R]**                  |
-| <img src="../../media/hardware/display/swap_xy_mirror_x.png" style="zoom:50%;" /> | **X/Y swapping<br />X-mirroring<br />[U2D_R2L]** | <img src="../../media/hardware/display/swap_xy_mirror_xy.png" style="zoom:50%;" /> | **X/Y swapping<br />X-mirroring<br />Y-mirroring<br />[D2U_R2L]** |
+| <img src="../../media/hardware/display/mirror_x.png" style="zoom:100%;" />         | **X_mirroring**<br />**[R2L_U2D]**               | <img src="../../media/hardware/display/mirror_xy.png" style="zoom:100%;" />         | **X-mirroring**<br />**Y-mirroring**<br />**[R2L_D2U]**           |
+| <img src="../../media/hardware/display/swap_xy.png" style="zoom:100%;" />          | **X/Y swapping<br />[U2D_L2R]**                  | <img src="../../media/hardware/display/swap_xy_mirror_y.png" style="zoom:100%;" />  | **X/Y swapping<br />Y-mirroring<br />[D2U_L2R]**                  |
+| <img src="../../media/hardware/display/swap_xy_mirror_x.png" style="zoom:100%;" /> | **X/Y swapping<br />X-mirroring<br />[U2D_R2L]** | <img src="../../media/hardware/display/swap_xy_mirror_xy.png" style="zoom:100%;" /> | **X/Y swapping<br />X-mirroring<br />Y-mirroring<br />[D2U_R2L]** |
 
 对于不同屏幕控制器，屏幕显示方向的实现并不完全相同，通常分为以下的情况：
 

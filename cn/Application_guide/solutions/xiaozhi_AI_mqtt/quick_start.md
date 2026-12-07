@@ -45,7 +45,7 @@
 
 ### 脚本导入与运行
 
-1. 参考[此章节](../../../Getting_started/first_python.md#传输脚本文件到模组)，将源码目录下 `src` 文件夹中的所有文件导入到模组文件系统，如下图所示：<img src="../../media/solutions/AIbox/src.png" style="zoom:80%;" />
+1. 参考[此章节](../../../Getting_started/first_python.md#传输脚本文件到模组)，将源码目录下 `src` 文件夹中的所有文件导入到模组文件系统，如下图所示：<img src="../../media/solutions/AIbox/src.png" style="zoom:100%;" />
 
 2. 参考[此章节](../../../Getting_started/first_python.md#执行脚本文件)，执行主程序文件 `_main.py`。
 

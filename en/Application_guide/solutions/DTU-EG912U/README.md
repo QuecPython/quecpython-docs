@@ -11,7 +11,7 @@ Based on EG912U core version DTU, it supports 4G and can achieve data exchange b
 
 **Product icon**：
 
-<img src="../../media/solutions/DTU-EG912U/EG912U.1.png" style="zoom:50%;" />
+<img src="../../media/solutions/DTU-EG912U/EG912U.1.png" style="zoom:100%;" />
 
 ------
 

@@ -27,7 +27,7 @@
 
 
 
-<img src="../../media/solutions/Wear/connection.png" style="zoom: 15%;" />
+<img src="../../media/solutions/Wear/connection.png" style="zoom:100%;" />
 
 使用TypeC数据线连接开发板和电脑
 
@@ -56,7 +56,7 @@
 
 1. 参考[此章节](../../../Getting_started/first_python.md#传输脚本文件到模组)，将源码目录下 `code`文件夹中的所有以`.py`结尾文件导入到模组文件系统，如下图所示：
 
-   <img src="../../media/solutions/Wear/Downloadfile.png" style="zoom: 80%;" />
+   <img src="../../media/solutions/Wear/Downloadfile.png" style="zoom:100%;" />
 
    2.参考[此章节](../../../Getting_started/first_python.md#执行脚本文件)，执行主程序文件_main.py
 
@@ -70,7 +70,7 @@
 
 ### 表盘页面
 
-<img src="../../media/solutions/Wear/image-20231124093958921.png" alt="image-20231124093958921" style="zoom:80%;" />
+<img src="../../media/solutions/Wear/image-20231124093958921.png" alt="image-20231124093958921" style="zoom:100%;" />
 
 组成部分：
 
@@ -97,7 +97,7 @@
 
 ### 应用列表页面
 
-<img src="../../media/solutions/Wear/image-20231124094455949.png" alt="image-20231124094455949" style="zoom:80%;" />
+<img src="../../media/solutions/Wear/image-20231124094455949.png" alt="image-20231124094455949" style="zoom:100%;" />
 
 1. **心率检测：**
    - 点击跳转心率检测页面。
@@ -113,12 +113,12 @@
 
 ### 电话界面
 
-<img src="../../media/solutions/Wear/image-20231124095320999.png" alt="image-20231124095320999" style="zoom:80%;" />
+<img src="../../media/solutions/Wear/image-20231124095320999.png" alt="image-20231124095320999" style="zoom:100%;" />
 
 提供了电话的拨打， 去点/来电/通话等模式和显示等。
 
 ### 检测界面
 
-<img src="../../media/solutions/Wear/get_data.png" alt="image-20231124095012079" style="zoom: 14%;" />
+<img src="../../media/solutions/Wear/get_data.png" alt="image-20231124095012079" style="zoom:100%;" />
 
 检测界面包括了对体温/血氧/心率的检测， 以及检测状态和历史检测的显示等。

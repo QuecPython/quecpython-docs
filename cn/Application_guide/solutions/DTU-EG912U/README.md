@@ -11,7 +11,7 @@
 
  **产品图示**： 
 
-<img src="../../media/solutions/DTU-EG912U/EG912U1.png" style="zoom:50%;" />
+<img src="../../media/solutions/DTU-EG912U/EG912U1.png" style="zoom:100%;" />
 
 ------
 

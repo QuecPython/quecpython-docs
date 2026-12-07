@@ -153,7 +153,7 @@ OneWire.read(len)
 
 准备材料：DS18B20温度传感器，杜邦线三根。
 
-<img src="../../../media/hardware/peripheral-interfaces/GPIO/GPIO_DS18B20.png" alt="DS18B20" style="zoom:67%;" />
+<img src="../../../media/hardware/peripheral-interfaces/GPIO/GPIO_DS18B20.png" alt="DS18B20" style="zoom:100%;" />
 
 首先正确连接硬件，DS18B20有三个引脚，分别是VCC供电，DQ单线传输数据，GND接地。按照下图连接硬件，DQ连接的位置在 EC600U 模组上对应的GPIO号为GPIO15。
 

@@ -141,7 +141,7 @@ The EVB is equipped with various sensors and other peripherals. The pins of peri
 
   ![download_firmware2](./media/readme/download_firmware2.png)
 
-  <img src="./media/readme/download_firmware3.png" alt="download_firmware3" style="zoom:97%;" />
+  <img src="./media/readme/download_firmware3.png" alt="download_firmware3" style="zoom:100%;" />
 
   ### REPL Debugging
 

@@ -4,11 +4,11 @@
 
 The software adopts a modular architecture design, mainly including four parts: core application framework, tool library, extension modules, and device interaction modules. Each module has clear responsibilities and low coupling, facilitating maintenance and expansion.
 
-​	<img src="../../media/solutions/meter-box/software.png" style="zoom: 33%;" />
+​	<img src="../../media/solutions/meter-box/software.png" style="zoom:100%;" />
 
 ## Business flow
 
-​	<img src="../../media/solutions/meter-box/flow.png" style="zoom: 50%;" />
+​	<img src="../../media/solutions/meter-box/flow.png" style="zoom:100%;" />
 
 ## Code details
 

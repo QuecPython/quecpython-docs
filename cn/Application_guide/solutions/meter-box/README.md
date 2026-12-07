@@ -5,7 +5,7 @@
 - 支持quectel云，可远程查看数据
 - 使用 Python 语言，便于二次开发。
 
-​	<img src="../../media/solutions/meter-box/product.png" style="zoom:50%;" />
+​	<img src="../../media/solutions/meter-box/product.png" style="zoom:100%;" />
 
 
 

@@ -21,11 +21,11 @@
 
  1.插入SIM卡，使用Type-C数据线连接电脑
 
-​	<img src="../../media/solutions/meter-box/connect.png" style="zoom: 67%;" />
+​	<img src="../../media/solutions/meter-box/connect.png" style="zoom:100%;" />
 
 2.按下开机按钮开机
 
-​	<img src="../../media/solutions/meter-box/switch.png" style="zoom: 80%;" />
+​	<img src="../../media/solutions/meter-box/switch.png" style="zoom:100%;" />
 
 ## 设备开发
 
@@ -41,7 +41,7 @@
 
 ### 脚本导入与运行
 
-1. 参考[此章节](../../../Getting_started/first_python.md#传输脚本文件到模组)，将源码目录下 `src` 文件夹中的所有文件导入到模组文件系统，如下图所示：<img src="../../media/solutions/meter-box/download.png" style="zoom:80%;" />
+1. 参考[此章节](../../../Getting_started/first_python.md#传输脚本文件到模组)，将源码目录下 `src` 文件夹中的所有文件导入到模组文件系统，如下图所示：<img src="../../media/solutions/meter-box/download.png" style="zoom:100%;" />
 
 2. 参考[此章节](../../../Getting_started/first_python.md#执行脚本文件)，执行主程序文件 `_main.py`。
 

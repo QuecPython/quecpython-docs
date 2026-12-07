@@ -68,7 +68,7 @@ for i in range(0, 10):
 As an interpreted language, Python is highly portable and can run on various software and hardware platforms. Programs written in Python do not need to be compiled into binary code in advance; they can be executed directly from the source code. Additionally, Python has the most extensive and powerful libraries among scripting languages. These libraries cover most application scenarios, such as file I/O, GUI, network programming, and database access. When developing programs with Python, many functionalities can be implemented by calling existing libraries, which eliminates the need to write everything from scratch. Currently, Python is widely used in fields such as servers, databases, image processing, and artificial intelligence due to its simple syntax and rich functionality.
 
 <center>
-    <img src="../media/background/about-qpy/python-opencv.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:30%;">
+    <img src="../media/background/about-qpy/python-opencv.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         Facial Recognition Implemented with Just a Few Lines of Python Code
@@ -99,24 +99,24 @@ REPL, short for Read-Eval-Print Loop, is a simple interactive programming enviro
 
 The advantage of REPL is that it makes exploratory programming and debugging more convenient. The "Read-Eval-Print Loop" cycle is usually more efficient and faster than the classic "Edit-Compile-Run-Debug" cycle. REPL is particularly helpful for learning a new programming language because it immediately responds to beginners' attempts.
 
-<center>    <img src="../media/background/about-qpy/mpy-and-rpi-pico.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:60%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Raspberry Pi Pico Development with MicroPython    </div> </center>
+<center>    <img src="../media/background/about-qpy/mpy-and-rpi-pico.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Raspberry Pi Pico Development with MicroPython    </div> </center>
 
 Currently, MicroPython already supports dozens of hardware modules including STM32, Raspberry Pi Pico, and ESP32.
 
 ## Introduction to QuecPython
 
-<center>    <img src="../media/background/about-qpy/qpy-intro-en.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:60%;">
+<center>    <img src="../media/background/about-qpy/qpy-intro-en.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
 </center>
 
 Quectel has ported MicroPython to a variety of 4G and NB-IoT modules, and added a large number of wireless communication-related libraries, collectively known as QuecPython. In the [previous document](./wireless-modules.md), we introduced the module secondary development solution based on scripting languages, which is exactly the development solution of QuecPython. With QuecPython, you can use Python scripts to quickly and conveniently develop Quectel communication modules, easily implementing common IoT features such as remote control and data connection to cloud platforms.
 
 Compared to traditional microcontroller (MCU) development and QuecOpen (CSDK) development, the biggest advantage of QuecPython development lies in its simplicity. The following diagram shows the approximate workflow of traditional development and QuecPython development. It is easy to see that QuecPython, using a scripting language, only requires the initial burning of the specialized QuecPython firmware inside the module. After that, once the code is written and modified, it can be immediately run without the need for cumbersome compilation and burning steps, significantly improving the speed of code debugging.
 
-<center>    <img src="../media/background/about-qpy/csdk-and-qpy-dev-steps-en.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:30%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Comparison of Module Development Processes Based on QuecOpen and QuecPython    </div> </center>
+<center>    <img src="../media/background/about-qpy/csdk-and-qpy-dev-steps-en.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Comparison of Module Development Processes Based on QuecOpen and QuecPython    </div> </center>
 
 Another advantage of QuecPython is the built-in rich and practical libraries. In addition to the core standard library of MicroPython, QuecPython provides a series of IoT-related libraries, including voice calls, SMS, MQTT, and base station positioning, and supports mainstream cloud platforms such as Alibaba Cloud and Tencent Cloud. With less than 20 lines of code, a simple connection to Alibaba Cloud can be realized.
 
-<center>    <img src="../media/background/about-qpy/qpy-solutions-en.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:60%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Typical Products Developed with QuecPython    </div> </center>
+<center>    <img src="../media/background/about-qpy/qpy-solutions-en.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Typical Products Developed with QuecPython    </div> </center>
 
 Currently, QuecPython solutions have been applied in various scenarios such as smart home appliances, industrial control, and intelligent transportation. Companies have launched dozens of products based on QuecPython solutions, including car locators, DTUs, and 4G intercoms. Due to its low learning curve and short development cycle, QuecPython is also very suitable for rapid prototyping and course experiments.
 
@@ -144,7 +144,7 @@ Compared to traditional MCU development, QuecPython is more similar to developin
 
 ### Differences from QuecOpen Development
 
-<center>    <img src="../media/background/about-qpy/quecopen-and-quecpython.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:25%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Schematic Diagram of the Difference Between QuecPython and QuecOpen in System Architecture    </div> </center>
+<center>    <img src="../media/background/about-qpy/quecopen-and-quecpython.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Schematic Diagram of the Difference Between QuecPython and QuecOpen in System Architecture    </div> </center>
 
 - **Development Difficulty**: Compared to QuecOpen, QuecPython has a lower entry barrier, abundant and open resources, and a quick learning curve. It eliminates the need for repetitive firmware compilation and burning, making debugging easier. QuecPython also comes with a wide range of built-in functional libraries, reducing the need for custom development. Overall, the development cycle is significantly shorter and the cost is lower compared to QuecOpen.
 - **Performance**: From an architectural standpoint, QuecPython ported the MicroPython interpreter on top of the QuecOpen system as a running task. The user's scripts are parsed and executed within the MicroPython interpreter. This mechanism results in QuecPython having lower performance compared to QuecOpen.

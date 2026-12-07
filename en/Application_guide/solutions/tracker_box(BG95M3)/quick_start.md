@@ -24,11 +24,11 @@ Power on the smart tracker by following these steps:
 
    Method 1: Press the power button on the side of the device.
 
-   <img src="../../media/solutions/tracker_box(BG95M3)/power_button.PNG" style="zoom: 20%;" />
+   <img src="../../media/solutions/tracker_box(BG95M3)/power_button.PNG" style="zoom:100%;" />
 
    Method 2: Connect the smart tracker to a laptop or power bank using the included USB-C cable, and the device will automatically turn on.
 
-   <img src="../../media/solutions/tracker_box(BG95M3)/usb-c_sim.jpg" style="zoom: 20%;" />
+   <img src="../../media/solutions/tracker_box(BG95M3)/usb-c_sim.jpg" style="zoom:100%;" />
 
 ## Connect to the Asset Management SaaS Platform
 
@@ -87,6 +87,6 @@ After starting to run, startup information will be printed.
 2. View the real-time sensor data and LBS location data of the smart tracker. 
 3. If you need to update the sensor data or LBS location, click the refresh button in the upper right corner of the control panel.
 
-<img src="../../media/solutions/tracker_box(BG95M3)/wonderfree4.png" style="zoom: 25%;" />
+<img src="../../media/solutions/tracker_box(BG95M3)/wonderfree4.png" style="zoom:100%;" />
 
-<img src="../../media/solutions/tracker_box(BG95M3)/wonderfree5.png" style="zoom: 25%;" />
+<img src="../../media/solutions/tracker_box(BG95M3)/wonderfree5.png" style="zoom:100%;" />

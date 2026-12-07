@@ -8,7 +8,7 @@
 - 拥有基础的应用框架，用户可基于该框架完善应用程序开发
 - 使用 Python 语言，便于二次开发。
 
-<img src="../../media/solutions/electricity-meter/EG915U_EVB.png" style="zoom: 25%;" >	
+<img src="../../media/solutions/electricity-meter/EG915U_EVB.png" style="zoom:100%;" >	
 
 ------
 

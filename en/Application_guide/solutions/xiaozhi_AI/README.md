@@ -6,7 +6,7 @@ The Xiaozhi AI chatbot solution has the following features:
 - Support for voice wake-up.
 - Written in Python language, facilitating secondary development.
 
-<img src="../../media/solutions/xiaozhi_AI/EVB.jpg" style="zoom: 40%;" />
+<img src="../../media/solutions/xiaozhi_AI/EVB.jpg" style="zoom:100%;" />
 
 
 

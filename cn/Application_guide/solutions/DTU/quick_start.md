@@ -23,7 +23,7 @@
 
 按照下图进行硬件连接：
 
-<img src="../../media/solutions/DTU/DTU_wires_connection.png" style="display: block; margin: 0 auto; zoom: 50%;" />
+<img src="../../media/solutions/DTU/DTU_wires_connection.png" style="display: block; margin: 0 auto; zoom:100%;" />
 1. 连接胶棒天线。
 2. 插入 Nano Sim 卡。
 3. 使用 mini USB 数据线连接至电脑，在 QPYCom 选择串口处展开，可以看到 Quectel REPL Prot ，将他打开。

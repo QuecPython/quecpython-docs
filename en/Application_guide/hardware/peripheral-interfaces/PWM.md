@@ -6,7 +6,7 @@ Pulse Width Modulation (PWM) is a very effective technology that uses the digita
 
 See following diagram 
 
-<img src="../../media/hardware/peripheral-interfaces/PWM/pwm_basic.png" style="zoom:50%;" />
+<img src="../../media/hardware/peripheral-interfaces/PWM/pwm_basic.png" style="zoom:100%;" />
 
 In the figure above:
 
@@ -26,7 +26,7 @@ For example, T is 10ms and W is 8ms, then the duty cycle is 8/10= 80%, which is 
 
 Under the appropriate signal frequency, the effective voltage output can be changed by changing the duty cycle. Assuming that the high level of the IO port is 5V and the low level is 0V, the analog voltage signal simulated by digital signal is obtained by changing the duty ratio of the square wave output from the IO port. At a certain frequency, the duty ratio is 50%, and the simulated output voltage of 2.5V can be obtained; When the duty ratio is 75%, the simulated output voltage of 3.75V can be obtained; When the duty ratio is 25%, a simulated 1.25V output voltage can be obtained. As shown in the picture below:
 
-<img src="../../media/hardware/peripheral-interfaces/PWM/pwm_dengxiao.png" style="zoom:80%;" />
+<img src="../../media/hardware/peripheral-interfaces/PWM/pwm_dengxiao.png" style="zoom:100%;" />
 
 The PWM is widely used in motor control, steering manipulation, breathing light and screen back-light control. 
 

@@ -28,7 +28,7 @@
 
 Connect the hardware as shown in the following diagram:
 
-<img src="../../media/solutions/electricity-meter/connection1.png" style="zoom: 23%;" /><img src="../../media/solutions/electricity-meter/connection2.png" style="zoom: 24%;" />	
+<img src="../../media/solutions/electricity-meter/connection1.png" style="zoom:100%;" /><img src="../../media/solutions/electricity-meter/connection2.png" style="zoom:100%;" />	
 
 1. Insert SIM card
 2. Connect the antenna to the antenna connector marked with the word 'LTE'.
@@ -64,7 +64,7 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md) Burn firmwar
 
 2. Refer to [this chapter](../../../Getting_started/first_python.md#Writing the First Script File)  To transfer files between modules, import all files from the `code` folder in the source code directory into the module file system, as shown in the following figure:
 
-<img src="../../media/solutions/electricity-meter/downloadfile.png" style="zoom: 72%;" />	
+<img src="../../media/solutions/electricity-meter/downloadfile.png" style="zoom:100%;" />	
 
 3. Refer to [this chapter](../../../Getting_started/first_python.md#Executing the Script File) Execute the script file and execute the main program file `demo.py`. (During normal startup, the module will automatically execute the `main.py` file)
 
@@ -78,7 +78,7 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md) Burn firmwar
 
 After executing `demo.py`, the program will start various service modules and connect to the configured TCP server
 
-<img src="../../media/solutions/electricity-meter/start.png" style="zoom:70%;" >	
+<img src="../../media/solutions/electricity-meter/start.png" style="zoom:100%;" >	
 
 
 
@@ -99,7 +99,7 @@ Here, the serial port assistant is used to send information to simulate electric
 
 After receiving the RFC1662 message from the electricity meter, the module will first parse it and then send it to the TCP server:
 
-<img src="../../media/solutions/electricity-meter/module_rfc.png" style="zoom:65%;"   >	
+<img src="../../media/solutions/electricity-meter/module_rfc.png" style="zoom:100%;"   >	
 
 The TCP server received a message from the electricity meter:
 

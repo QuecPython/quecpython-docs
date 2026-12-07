@@ -14,7 +14,7 @@
 
 ### UML
 
-<img src="../../media/solutions/electricity-meter/UML.png" style="zoom:85%;" />	
+<img src="../../media/solutions/electricity-meter/UML.png" style="zoom:100%;" />	
 
 
 

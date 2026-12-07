@@ -6,7 +6,7 @@
 - 支持quectel云，APP远程查看数据。
 - 使用python语言，便于二次开发
 
-<img src="../../media/solutions/SensorHub/1.png" style="zoom: 35%;" />
+<img src="../../media/solutions/SensorHub/1.png" style="zoom:100%;" />
 
 ------
 

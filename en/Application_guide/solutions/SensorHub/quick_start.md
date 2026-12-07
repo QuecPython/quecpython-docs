@@ -20,7 +20,7 @@
 
 Connect the hardware according to the following diagram:
 
-<img src="../../media/solutions/SensorHub/EVB_link1.png" style="zoom: 90%;" /><img src="../../media/solutions/SensorHub/EVB_link2.png" style="zoom: 15%;" />
+<img src="../../media/solutions/SensorHub/EVB_link1.png" style="zoom:100%;" /><img src="../../media/solutions/SensorHub/EVB_link2.png" style="zoom:100%;" />
 
 
 
@@ -94,7 +94,7 @@ Location update: When the module displacement exceeds 50 meters, the cloud will 
 
 Proactively refresh APP data. By clicking the refresh button in the upper right corner of the APP, the APP will initiate a command to the server to actively read data for updating panel data
 
-<img src="../../media/solutions/SensorHub/app.png" style="zoom: 67%;" />
+<img src="../../media/solutions/SensorHub/app.png" style="zoom:100%;" />
 
 Temperature, humidity, air pressure, color, and Lbs data have been successfully obtained
 

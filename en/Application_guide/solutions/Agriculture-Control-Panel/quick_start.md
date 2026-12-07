@@ -54,7 +54,7 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md), burn firmwa
 
 1. Refer to [this chapter](../../../Getting_started/first_python.md#Writing the First Script File) To transfer files between modules, import all files from the `code` folder in the source code directory into the module file system, as shown in the following figure:
 
-   <img src="../../media/solutions/Agriculture-Control-Panel/Downloadfile.png" style="zoom:80%;display: block; margin: 0 auto;" />·
+   <img src="../../media/solutions/Agriculture-Control-Panel/Downloadfile.png" style="zoom:100%;display: block; margin: 0 auto;" />·
 
 2. Refer to [this chapter](../../../Getting_started/first_python.md#Executing the Script File) Execute the script file and execute the main program file `main.py`. (During normal startup, the module will automatically execute the `main.py` file)
 

@@ -8,7 +8,7 @@ The Smart Tracker Solution is implemented based on the QuecPython **BG95-M3** st
 
 • Uses Python language, facilitating secondary development.
 
-<img src="../../media/solutions/tracker_box(BG95M3)/box.png" style="zoom: 35%;" />
+<img src="../../media/solutions/tracker_box(BG95M3)/box.png" style="zoom:100%;" />
 
 ------
 

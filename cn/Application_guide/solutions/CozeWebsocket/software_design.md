@@ -4,7 +4,7 @@
 
 ### 框架设计图
 
-<img src="../../media/solutions/CozeWebsocket/software.png" style="zoom: 80%;" />
+<img src="../../media/solutions/CozeWebsocket/software.png" style="zoom:100%;" />
 
  
 

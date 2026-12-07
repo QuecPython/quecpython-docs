@@ -28,7 +28,7 @@
 
 按照下图进行硬件连接：
 
-<img src="../../media/solutions/electricity-meter/connection1.png" style="zoom: 23%;" />	<img src="../../media/solutions/electricity-meter/connection2.png" style="zoom: 24%;" />	
+<img src="../../media/solutions/electricity-meter/connection1.png" style="zoom:100%;" />	<img src="../../media/solutions/electricity-meter/connection2.png" style="zoom:100%;" />	
 
 1. 插入SIM卡
 2. 将天线连接至标识有 `LTE` 字样的天线连接座上。
@@ -64,7 +64,7 @@
 
 2. 参考[此章节](../../../Getting_started/first_python.md#传输脚本文件到模组)，将源码目录下 `code`文件夹中的所有文件导入到模组文件系统，如下图所示：
 
-<img src="../../media/solutions/electricity-meter/downloadfile.png" style="zoom: 72%;" />	
+<img src="../../media/solutions/electricity-meter/downloadfile.png" style="zoom:100%;" />	
 
 3. 参考[此章节](../../../Getting_started/first_python.md#执行脚本文件)，执行主程序文件`demo.py`
 
@@ -78,7 +78,7 @@
 
 执行`demo.py`之后，程序会启动各个服务模块，并且连接上配置的TCP服务器
 
-<img src="../../media/solutions/electricity-meter/start.png" style="zoom:70%;" >	
+<img src="../../media/solutions/electricity-meter/start.png" style="zoom:100%;" >	
 
 
 
@@ -99,7 +99,7 @@
 
 模组收到电表发来的RFC1662报文后会先进行解析，再发送给TCP服务器：
 
-<img src="../../media/solutions/electricity-meter/module_rfc.png" style="zoom:65%;"   >	
+<img src="../../media/solutions/electricity-meter/module_rfc.png" style="zoom:100%;"   >	
 
 TCP服务器收到电表发来的信息：
 

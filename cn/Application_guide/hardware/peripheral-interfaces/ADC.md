@@ -13,7 +13,7 @@
 ADC全称Analog-to-Digital Converter,即模拟至数字信号转换器，作用是将物理世界中计算机无法直接识别的模拟信号，转换为能够识别的二进制数字信号。
 ADC的基本工作原理是采样和量化。首先，ADC对模拟信号进行采样，即在一定的时间间隔内测量模拟信号的值。然后，采样的模拟信号被量化，即将连续的模拟信号离散化为一系列离散的数字值。这些数字值通常使用二进制表示。
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_yuanli.png" style="zoom:70%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_yuanli.png" style="zoom:100%;" />
 
 
 
@@ -29,7 +29,7 @@ ADC的触发方式通常分软件触发和硬件触发，软件触发当设置�
 
 ADC通常位于PMU上，位于Analog IP中，PMU的典型结构图如下：
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/PMIC_example.png" style="zoom:80%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/PMIC_example.png" style="zoom:100%;" />
 
 各平台ADC差异如下表：
 
@@ -121,7 +121,7 @@ PROG 脚是充电电流检设置和检测脚，PROG 脚通过一个电阻 R~PROG
 
 连接硬件：如下图所示，ME4055A的CHRG和STDBY分别接模组的GPIO，BAT接电池正极，VCC接电源，通过把电池电压分压，接入到模组的ADC管脚，以测量电池电压。
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_me4055a.png" style="zoom:50%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_me4055a.png" style="zoom:100%;" />
 
 [点此链接](https://github.com/QuecPython/QuecPython_lib_bundles/blob/master/libraries/battery/battery.py)下载 `battery.py`，`battery.py` 实现了电池电压采集、充电状态采集、充电事件上报、电池电量计算功能。其中充电状态检测和电池电压采集代码如下：
 
@@ -179,7 +179,7 @@ def __get_adc_vbatt(self):
 
 下载 `battery.py` 到模组的 usr 分区后，可以通过 `from usr.battery import Battery` 来导入 `Battery` 类；创建一个 `Battery` 类对象，我们就可以调用相关方法。usr 分区是 Python 虚拟机文件系统的一个分区，可以存放用户的脚本，如下图：
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_user.png" style="zoom:80%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_user.png" style="zoom:100%;" />
 
 `battery.py` 的 API 介绍如下。
 
@@ -307,7 +307,7 @@ K3按下时，测试点的电压为0V。
 
 连接硬件：如下图所示电路，由K1、K2、K3三个按键和三个电阻组成，图中的ADC port连接模组的ADC0管脚。
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_key.png" style="zoom:60%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_key.png" style="zoom:100%;" />
 
 为提高 ADC 电压测量的准确度，ADC 接口在布线时需做包地处理。
 
@@ -352,7 +352,7 @@ while True:
 
 本例程通过打印ADC测量的电压值和光敏电阻的阻值来观察不同光亮对光敏电阻的影响。
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_photoresister.png" style="zoom:50%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_photoresister.png" style="zoom:100%;" />
 
 ```python
 from misc import ADC

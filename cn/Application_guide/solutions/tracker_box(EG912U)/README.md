@@ -6,7 +6,7 @@
 - 强大丰富的接口。
 - 使用python语言，便于二次开发
 
-<img src="../../media/solutions/tracker_box(EG912U)/box.png" style="zoom: 35%;" />
+<img src="../../media/solutions/tracker_box(EG912U)/box.png" style="zoom:100%;" />
 
 ------
 
