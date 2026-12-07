@@ -4,7 +4,7 @@
 
 ### Framework design diagram
 
- <img src="../../media/solutions/CozeWebsocket/software.png" style="zoom:100%;" />
+ <img src="../../media/solutions/CozeWebsocket/software.png" style="zoom: 80%;" />
 
 
 

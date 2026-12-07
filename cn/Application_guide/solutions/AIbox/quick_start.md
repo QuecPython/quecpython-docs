@@ -19,7 +19,7 @@
 
 按照下图进行硬件连接：
 
-<img src="../../media/solutions/AIbox/AIbox.jpg" style="zoom:100%;" /> 
+<img src="../../media/solutions/AIbox/AIbox.jpg" style="zoom:60%;" /> 
 
 
 1. 使用 Type-C 数据线连接AIbox和电脑。

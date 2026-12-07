@@ -33,7 +33,7 @@ According to the steps shown in the figure below, obtain the IMEI number and pro
 
 Connect the hardware according to the following diagram:
 
-<img src="../../media/solutions/poc/wire_connection.png" style="zoom:100%;" > 
+<img src="../../media/solutions/poc/wire_connection.png" style="zoom: 80%;" > 
 
 1. Connect the horn to the pins labeled `SPK+` and `SPK -` in the diagram.
 2. Connect the LCD screen to the pin bank labeled with the word `LCD`.
@@ -57,7 +57,7 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md) Burn firmwar
 
 1. Refer to [this chapter](../../../Getting_started/first_python.md#Writing the First Script File)  Import all files from the `code` folder in the source code directory into the module file system, as shown in the following figure:
 
-<img src="../../media/solutions/poc/files.png" style="zoom:100%;" />
+<img src="../../media/solutions/poc/files.png" style="zoom:80%;" />
 
 2. Refer to [this chapter](../../../Getting_started/first_python.md#Executing the Script File) Execute the script file and execute the main program file `poc_main.py`. (During normal startup, the module will automatically execute the `main.py` file)
 3. Refer to [this chapter](../../../Getting_started/first_python.md#Stop-a-Running-Program), stop program running.
@@ -68,11 +68,11 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md) Burn firmwar
 
 After executing the ` poc_main.py ` script, the program starts running and enters the ` WelcomeScreen ` interface. At the same time, it obtains the SIM card status and current account, and broadcasts the information of the currently logged in user and the group they have joined through TTS voice.
 
-<img src="../../media/solutions/poc/Logging.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/Logging.png" style="zoom: 16%;" /> 
 
 > 🚩 **Warning**
 > When the SIM card is not inserted, it will not enter the main interface. After inserting the SIM card and restarting the device, it can run normally.
-> <img src="../../media/solutions/poc/no_sim_card.png" style="zoom:100%;" />
+> <img src="../../media/solutions/poc/no_sim_card.png" style="zoom: 16%;" />
 
 ### Main screen
 
@@ -82,19 +82,19 @@ The main interface contains multiple option lists, and each option corresponds t
 - Double click the `key2` key to enter the selected interface.
 - Long press the `key2` key to return to the previous interface.
 
-<img src="../../media/solutions/poc/MainScreen.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/MainScreen.png" style="zoom: 16%;" /> 
 
 ### Group List
 
 Entering the group management interface can query the list of groups that the current account has joined, and the message prompt box will indicate which group it is currently in, as shown in the following figure:
 
-<img src="../../media/solutions/poc/group.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/group.png" style="zoom: 16%;" /> 
 
 ### Member list
 
 By entering the member list interface, all members of the current group can be queried, as shown in the following figure:
 
-<img src="../../media/solutions/poc/member.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/member.png" style="zoom:16%;" /> 
 
 ### Intercom
 
@@ -104,8 +104,8 @@ By entering the member list interface, all members of the current group can be q
 - When the other party is speaking, the menu bar displays the `earpiece` icon.
 
 **Active call icon:**
-<img src="../../media/solutions/poc/speak.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/speak.png" style="zoom: 16%;" /> 
 
 **Call icon for the other party:**
 
-<img src="../../media/solutions/poc/listen.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/listen.png" style="zoom: 16%;" /> 

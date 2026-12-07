@@ -30,11 +30,11 @@ Follow the steps below to power the smart tracker:
 
 - Method 1: Press the power button on the side of the device.
 
-  <img src="../../media/solutions/tracker_box(EG912U)/power_button.PNG" style="zoom:100%;" />
+  <img src="../../media/solutions/tracker_box(EG912U)/power_button.PNG" style="zoom: 20%;" />
 
   
 
-- Method 2: Connect the smart tracker to your laptop or power bank using the included USB-C cable, and the device will automatically power on.<img src="../../media/solutions/tracker_box(EG912U)/usb-c_sim.jpg" style="zoom:100%;" />
+- Method 2: Connect the smart tracker to your laptop or power bank using the included USB-C cable, and the device will automatically power on.<img src="../../media/solutions/tracker_box(EG912U)/usb-c_sim.jpg" style="zoom: 20%;" />
 
 3.After startup, the smart tracker will connect to the cellular network and link to the Acceleronix asset management SaaS platform.
 
@@ -95,6 +95,6 @@ After starting to run, startup information will be printed.
 1.  View the real-time sensor data and LBS location data of the smart tracker. 
 1. If you need to update sensor data or LBS location, click the refresh button in the upper right corner of the control panel.
 
-<img src="../../media/solutions/tracker_box(EG912U)/wonderfree4.png" style="zoom:100%;" />
+<img src="../../media/solutions/tracker_box(EG912U)/wonderfree4.png" style="zoom: 25%;" />
 
-<img src="../../media/solutions/tracker_box(EG912U)/wonderfree5.png" style="zoom:100%;" />
+<img src="../../media/solutions/tracker_box(EG912U)/wonderfree5.png" style="zoom: 25%;" />

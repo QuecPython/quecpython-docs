@@ -27,7 +27,7 @@ Connect the hardware according to the following diagram:
 
 
 
-<img src="../../media/solutions/Wear/connection.png" style="zoom:100%;" />	
+<img src="../../media/solutions/Wear/connection.png" style="zoom: 15%;" />	
 
 Connect the development board and computer using a TypeC data cable
 
@@ -54,7 +54,7 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md), burn firmwa
 
 1. Refer to [this chapter](../../../Getting_started/first_python.md#Writing the First Script File)  To transfer files between modules, import all files ending in '. py' from the 'code' folder in the source code directory into the module file system, as shown in the following figure:
 
-   <img src="../../media/solutions/Wear/Downloadfile.png" style="zoom:100%;" />		
+   <img src="../../media/solutions/Wear/Downloadfile.png" style="zoom: 80%;" />		
 
 2. Refer to [this chapter](../../../Getting_started/first_python.md#Executing the Script File) Execute the script file and execute the main program file `main.py`. (During normal startup, the module will automatically execute the `main.py` file)
 
@@ -68,7 +68,7 @@ The wearing plan provides homepage, dial screen, application screen, standby scr
 
 ### watch dial
 
-<img src="../../media/solutions/Wear/image-20231124093958921.png" style="zoom:100%;" />	
+<img src="../../media/solutions/Wear/image-20231124093958921.png" style="zoom:80%;" />	
 
 component:
 
@@ -89,7 +89,7 @@ component:
 
 ### App screens
 
-<img src="../../media/solutions/Wear/image-20231124094455949.png" style="zoom:100%;" />	
+<img src="../../media/solutions/Wear/image-20231124094455949.png" style="zoom:80%;" />	
 
 1. **Heart rate monitoring:**
   - Click to jump to the heart rate detection page.
@@ -105,12 +105,12 @@ component:
 
 ### Phone screen
 
-<img src="../../media/solutions/Wear/image-20231124095320999.png" style="zoom:100%;" />	
+<img src="../../media/solutions/Wear/image-20231124095320999.png" style="zoom:80%;" />	
 
 Provides modes and displays for making phone calls, going/calling/calling, etc.
 
 ### Detection screen
 
-<img src="../../media/solutions/Wear/2023-11-24_145207.png" style="zoom:100%;" />	
+<img src="../../media/solutions/Wear/2023-11-24_145207.png" style="zoom: 80%;" />	
 
 The detection interface includes temperature/blood oxygen/heart rate detection, as well as display of detection status and historical detection.

@@ -22,7 +22,7 @@
 
 Connect the hardware according to the following diagram:
 
-<img src="../../media/solutions/AIbox/AIbox.jpg" style="zoom:100%;" /> 
+<img src="../../media/solutions/AIbox/AIbox.jpg" style="zoom:60%;" /> 
 
 
 1. Connect the development board to the computer using a Type-C data cable.

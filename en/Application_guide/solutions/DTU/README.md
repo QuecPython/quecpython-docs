@@ -14,7 +14,7 @@ The Hua series DTU products are equipped with the Mobile EC800G-CN module, which
 
 **Product Diagram**
 
-<img src="../../media/solutions/DTU/HuaDTU.jpg" style="zoom:100%;" />
+<img src="../../media/solutions/DTU/HuaDTU.jpg" style="zoom:50%;" />
 
 ------
 

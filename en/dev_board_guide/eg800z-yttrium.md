@@ -31,7 +31,7 @@ Top view and bottom view of the evaluation board:
 
 <img src="./media/yttrium/yttrium-zm.jpg" alt="img" />
 
-<img src="./media/yttrium/yttrium-bm.jpg" alt="img" style="zoom:100%;" />
+<img src="./media/yttrium/yttrium-bm.jpg" alt="img" style="zoom:80%;" />
 
 ## Downloads
 
@@ -215,7 +215,7 @@ The board features 4 functional buttons and 2 status LEDs:
 
 ![download_firmware2](./media/readme/download_firmware2.png)
 
-<img src="./media/readme/download_firmware3.png" alt="download_firmware3" style="zoom:100%;" />
+<img src="./media/readme/download_firmware3.png" alt="download_firmware3" style="zoom:97%;" />
 
 2. **Burning Steps**:
    - Open QPYcom, go to the download page, and click **Create** to set up a new firmware project.

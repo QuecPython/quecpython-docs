@@ -42,7 +42,7 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md) to burn the 
 
 ### Script Import and Execution
 
-1. Refer to [this chapter](../../../Getting_started/first_python.md#Writing the First Script File)  to import all files in the `src` folder under the source code directory into the module file system, as shown in the following figure: <img src="../../media/solutions/AIbox/src.png" style="zoom:100%;" />
+1. Refer to [this chapter](../../../Getting_started/first_python.md#Writing the First Script File)  to import all files in the `src` folder under the source code directory into the module file system, as shown in the following figure: <img src="../../media/solutions/AIbox/src.png" style="zoom:80%;" />
 2. Refer to [this chapter](../../../Getting_started/first_python.md#Executing the Script File) Execute the script file and execute the main program file `main.py`. (During normal startup, the module will automatically execute the `main.py` file)
 3. Refer to [this chapter](../../../Getting_started/first_python.md#Stop-a-Running-Program), stop program running.
 

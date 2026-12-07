@@ -38,7 +38,7 @@
 
 按照下图进行硬件连接：
 
-<img src="../../media/solutions/poc/wire_connection.png" style="zoom:100%;" > 
+<img src="../../media/solutions/poc/wire_connection.png" style="zoom: 80%;" > 
 
 1. 将喇叭连接至图中标识有 `SPK+` 和 `SPK-` 的排针上。
 2. 将 LCD 屏连接至标识有 `LCD` 字样的排针上。
@@ -62,7 +62,7 @@
 
 1. 参考[此章节](../../../Getting_started/first_python.md#传输脚本文件到模组)，将源码目录下 `code` 文件夹中的所有文件导入到模组文件系统，如下图所示：
 
-<img src="../../media/solutions/poc/files.png" style="zoom:100%;" />
+<img src="../../media/solutions/poc/files.png" style="zoom:80%;" />
 
 2. 参考[此章节](../../../Getting_started/first_python.md#执行脚本文件)，执行主程序文件 `poc_main.py`。
 3. 参考[此章节](../../../Getting_started/first_python.md#停止程序运行)，停止程序运行。
@@ -73,11 +73,11 @@
 
 执行 `poc_main.py` 脚本后，程序开始运行，进入到 `WelcomeScreen` 界面，同时获取  SIM 卡状态和当前账号，并通过 TTS 语音播报当前登录用户及其加入的群组信息。
 
-<img src="../../media/solutions/poc/Logging.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/Logging.png" style="zoom: 16%;" /> 
 
 > 🚩 **Warning**
 > 未插入 SIM 卡时不会进入到主界面，插入 SIM 卡并重启设备后即可正常运行。
-> <img src="../../media/solutions/poc/no_sim_card.png" style="zoom:100%;" />
+> <img src="../../media/solutions/poc/no_sim_card.png" style="zoom: 16%;" />
 
 ### 主界面
 
@@ -87,19 +87,19 @@
 - 双击 `key2` 键，进入所选中的界面。
 - 长按 `key2` 键，返回上一级界面。
 
-<img src="../../media/solutions/poc/MainScreen.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/MainScreen.png" style="zoom: 16%;" /> 
 
 ### 群组列表
 
 进入群组管理界面可以查询到当前账号所加入的群组列表，并且消息提示框会提示当前所在哪个群组，如下图：
 
-<img src="../../media/solutions/poc/group.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/group.png" style="zoom: 16%;" /> 
 
 ### 成员列表
 
 进入成员列表界面可以查询到当前所在群组的所有成员，如下图：
 
-<img src="../../media/solutions/poc/member.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/member.png" style="zoom:16%;" /> 
 
 ### 对讲
 
@@ -109,8 +109,8 @@
 - 对方讲话时，菜单栏显示 `听筒` 图标。
 
 **主动呼叫图示：**
-<img src="../../media/solutions/poc/speak.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/speak.png" style="zoom: 16%;" /> 
 
 **对方呼叫图示：**
 
-<img src="../../media/solutions/poc/listen.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/poc/listen.png" style="zoom: 16%;" /> 

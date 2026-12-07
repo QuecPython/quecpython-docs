@@ -8,11 +8,11 @@
 - 进入页面后先选择驱动栏，然后在驱动栏选择与自己模组型号和电脑系统匹配的驱动，不同平台的模组所需要的驱动程序不一致，需要根据模组型号去下载对应的驱动包
 - 模组型号可以通过模组上的镭雕获取,也可以通过AT指令获取，镭雕如下图所示，镭雕上型号为EG912U
 
-<img src="media/readme/EG912u-GL.png" style="zoom:100%;" />
+<img src="media/readme/EG912u-GL.png" style="zoom: 80%;" />
 
 -  文件类型栏选择`驱动`，可以搜索出型号(EG912U)的USB驱动[QuecPython_USB Driver Win10_U_G](https://images.quectel.com/python/2023/04/Quectel_Windows_USB_DriverU_V1.0.19.zip)点击下载按钮下载驱动:
 
-<img src="media/readme/driver_eg912u.png" style="zoom:100%;" />
+<img src="media/readme/driver_eg912u.png" style="zoom: 80%;" />
 
 | 模组型号                                                     | 操作系统                                              | 驱动名称                                                     |
 | ------------------------------------------------------------ | ----------------------------------------------------- | ------------------------------------------------------------ |

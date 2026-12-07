@@ -4,7 +4,7 @@
 
 ### Framework design diagram
 
-<img src="../../media/solutions/xiaozhi_AI/software.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/xiaozhi_AI/software.png" style="zoom: 80%;" /> 
 
 ### Business system startup process
 

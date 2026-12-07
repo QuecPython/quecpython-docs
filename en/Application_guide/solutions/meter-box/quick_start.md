@@ -26,11 +26,11 @@ Follow the diagram below for hardware connection:
 
 1. Insert the SIM card and connect to the computer using a Type-C data cable
 
-   ​	<img src="../../media/solutions/meter-box/connect.png" style="zoom:100%;" />
+   ​	<img src="../../media/solutions/meter-box/connect.png" style="zoom: 80%;" />
 
 2. Press the power button to turn on
 
-   ​	<img src="../../media/solutions/meter-box/switch.png" style="zoom:100%;" />
+   ​	<img src="../../media/solutions/meter-box/switch.png" style="zoom: 67%;" />
 
 ## Device development
 
@@ -46,7 +46,7 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md), burn the co
 
 ### Script Import and Execution
 
-1. Refer to [this chapter](../../../Getting_started/first_python.md#Writing the First Script File) , import all files in the `src` folder under the source code directory into the module file system, as shown in the following figure:&#x20;<img src="../../media/solutions/meter-box/download.png" style="zoom:100%;" />
+1. Refer to [this chapter](../../../Getting_started/first_python.md#Writing the First Script File) , import all files in the `src` folder under the source code directory into the module file system, as shown in the following figure:&#x20;<img src="../../media/solutions/meter-box/download.png" style="zoom:80%;" />
 2. Refer to [this chapter](../../../Getting_started/first_python.md#Executing the Script File) Execute the script file and execute the main program file `main.py`. (During normal startup, the module will automatically execute the `main.py` file)
 3. Refer to [this chapter](../../../Getting_started/first_python.md#Stop-a-Running-Program), stop program running.
 
@@ -56,7 +56,7 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md), burn the co
 
 After executing the `_main.py` script, the program starts running.
 
-<img src="../../media/solutions/meter-box/start.png" style="zoom:100%;" />
+<img src="../../media/solutions/meter-box/start.png" style="zoom:80%;" />
 
 ### Cloud Platform Receives Uplink Data
 

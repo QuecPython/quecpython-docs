@@ -16,7 +16,7 @@ ADC, short for Analog-to-Digital Converter, plays the role of transforming analo
 
 The basic working principle of ADC involves sampling and quantization. First, ADC samples the analog signal, which means it measures the value of the analog signal at regular time intervals. Then, the sampled analog signal is quantized, which means it is discretized into a series of discrete numerical values. These numerical values are typically represented in binary.
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_yuanli.png" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_yuanli.png" style="zoom:70%;" />
 
 The resolution of an ADC represents its ability to quantify analog signals with precision. It refers to the number of discrete values that the ADC can represent. Resolution is typically measured in bits, such as 8-bit, 10-bit, 12-bit, and so on. For example, an 8-bit ADC can divide the input range into 2^8 (256) different discrete levels, while a 12-bit ADC can divide it into 2^12 (4096) discrete levels. Higher resolution means that the ADC can more accurately quantify analog signals.
 
@@ -34,7 +34,7 @@ ADCs find wide-ranging applications in various fields, including data acquisitio
 
 ADCs are typically located on the PMU (Power Management Unit) and are part of the Analog IP. A typical structure diagram of the PMU is shown below:
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/PMIC_example.png" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/PMIC_example.png" style="zoom:80%;" />
 
 The differences in ADC specifications for various platforms are summarized in the following table:
 
@@ -125,7 +125,7 @@ The principle of battery voltage detection involves using the voltage divider me
 
 Hardware Connection: As shown in the diagram below, ME4055A's CHRG and STDBY are connected to the module's GPIO pins, BAT is connected to the positive terminal of the battery, and VCC is connected to the power supply. By dividing the battery voltage and connecting it to the module's ADC pin, the battery voltage is measured.
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_me4055a.png" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_me4055a.png" style="zoom:50%;" />
 
 You can download `battery.py` by [clicking this link](https://github.com/QuecPython/QuecPython_lib_bundles/blob/master/libraries/battery/battery.py). `battery.py` implements functions for battery voltage acquisition, charging status detection, charging event reporting, and battery capacity calculation. Below are the scripts for charging status detection and battery voltage acquisition:
 
@@ -189,7 +189,7 @@ from usr.battery import Battery
 
 Once you've imported the `Battery` class, you can create a `Battery` class object and use its related methods. The usr partition is a part of the Python virtual machine's file system where you can store user scripts.
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_user.png" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_user.png" style="zoom:80%;" />
 
 The API documentation for `battery.py` is as follows:
 
@@ -319,7 +319,7 @@ The software can periodically read the voltage at the ADC pin and use this infor
 
 The hardware circuit is as shown in the diagram below, consisting of three buttons (K1, K2, K3) and three resistors. The ADC port in the diagram is connected to the module's ADC0 pin.
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_key.png" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_key.png" style="zoom:60%;" />
 
 To improve the accuracy of ADC voltage measurements, it is recommended to ground the ADC interface during wiring.
 
@@ -370,7 +370,7 @@ By reading the ADC voltage values, you can calculate the resistance value of the
 
 The hardware circuit is as shown in the diagram below: R2 is the LDR, R1 is 10K (you can choose the value of R1 based on the specific parameters of the LDR), and the ADC port is the test point connected to the module's ADC pin.
 
-<img src="../../media/hardware/peripheral-interfaces/ADC/adc_photoresister.png" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/ADC/adc_photoresister.png" style="zoom:50%;" />
 
 In this example, you can observe the impact of different light levels on the LDR by printing the ADC-measured voltage values and the resistance values of the LDR.
 

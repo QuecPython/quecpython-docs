@@ -21,7 +21,7 @@
 
 按照下图进行硬件连接：
 
-<img src="../../media/solutions/xiaozhi_AI/connect.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/xiaozhi_AI/connect.png" style="zoom:40%;" /> 
 
 
 1. 将`WiFi`天线连接至图中标识有`WiFi`字样的天线连接座上。
@@ -47,7 +47,7 @@
 
 1. 参考[此章节](../../../Getting_started/first_python.md#传输脚本文件到模组)，将源码目录下 `src` 文件夹中的所有文件导入到模组文件系统，如下图所示：
 
-   <img src="../../media/solutions/AIbox/src.png" style="zoom:100%;" />
+   <img src="../../media/solutions/AIbox/src.png" style="zoom:80%;" />
 
    2.参考[此章节](../../../Getting_started/first_python.md#执行脚本文件)，执行主程序文件_main.py
 

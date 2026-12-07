@@ -4,7 +4,7 @@
 
 该软件采用模块化架构设计，主要包含以下核心应用框架、工具库、扩展模块和设备交互模块四个部分，各模块职责清晰、耦合度低，便于维护和扩展。
 
-​	<img src="../../media/solutions/meter-box/software.png" style="zoom:100%;" />
+​	<img src="../../media/solutions/meter-box/software.png" style="zoom: 33%;" />
 
 ## 业务流程
 

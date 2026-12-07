@@ -57,7 +57,7 @@
 
 1. 参考[此章节](../../../Getting_started/first_python.md#传输脚本文件到模组)，将源码目录下 `code`文件夹中的所有文件导入到模组文件系统，如下图所示：
 
-   <img src="../../media/solutions/Agriculture-Control-Panel/Downloadfile.png" style="zoom:100%;" />·
+   <img src="../../media/solutions/Agriculture-Control-Panel/Downloadfile.png" style="zoom:80%;" />·
 
 2. 参考[此章节](../../../Getting_started/first_python.md#执行脚本文件)，执行主程序文件`main.py`。(正常开机时，模组会自动执行`main.py`文件)
 

@@ -6,7 +6,7 @@ This Smart Tracker solution is implemented based on the QuecPython EG912U standa
 - Powerful and rich interfaces.
 - Using the python language is convenient for secondary development
 
-<img src="../../media/solutions/tracker_box(EG912U)/box.png" style="zoom:100%;" />
+<img src="../../media/solutions/tracker_box(EG912U)/box.png" style="zoom: 35%;" />
 
 ## Contents
 

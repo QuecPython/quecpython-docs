@@ -6,7 +6,7 @@ The **meter solution** has the following features:
 
 * Uses Python language for easy secondary development.
 
-​	<img src="../../media/solutions/meter-box/product.png" style="zoom:100%;" />
+​	<img src="../../media/solutions/meter-box/product.png" style="zoom: 67%;" />
 
 
 

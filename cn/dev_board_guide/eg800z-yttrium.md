@@ -31,7 +31,7 @@ QuecPython_Yttrium 开发板是专为开发调试和方案演示场景设计的 
 
 <img src="./media/yttrium/yttrium-zm.jpg" alt="img"  />
 
-<img src="./media/yttrium/yttrium-bm.jpg" alt="img" style="zoom:100%;" />
+<img src="./media/yttrium/yttrium-bm.jpg" alt="img" style="zoom:80%;" />
 
 ## 资料下载
 

@@ -4,7 +4,7 @@
 
 ### 框架设计图
 
-<img src="../../media/solutions/xiaozhi_AI/software.png" style="zoom:100%;" />
+<img src="../../media/solutions/xiaozhi_AI/software.png" style="zoom: 80%;" />
 
 ### 业务系统启动流程
 

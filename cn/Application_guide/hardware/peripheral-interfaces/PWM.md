@@ -6,13 +6,13 @@ PWM（Pulse Width Modulation）简称脉宽调制，是利用微处理器的数�
 
 示意图如下：
 
-<img src="../../media/hardware/peripheral-interfaces/PWM/pwm_basic.png" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/PWM/pwm_basic.png" style="zoom:50%;" />
 
 上图中，T 表示周期，W 表示脉宽，ton 是高电平阶段，toff 是低电平阶段，则 T=ton+toff，频率 f=1/T，占空比=W/T。例如 T 是 10ms，W 时间是 8ms，那么占空比是 8/10= 80%，这就是占空比为 80%的脉冲信号。
 
 在合适的信号频率下，可以通过改变占空比的方式来改变输出的有效电压。假设 IO 口高电平为 5V、低电平则为 0V，通过改变 IO 口输出的方波的占空比，获得使用数字信号模拟成的模拟电压信号。在一定的频率下，占空比为 50%，可以得到模拟的 2.5V 输出电压；占空比为 75%，就可以得到模拟的 3.75V 输出电压；占空比为 25%，就可以得到模拟的 1.25V 输出电压。如下图所示：
 
-<img src="../../media/hardware/peripheral-interfaces/PWM/pwm_dengxiao.png" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/PWM/pwm_dengxiao.png" style="zoom:80%;" />
 
 PWM 的应用范围很广，常见应用于电机控制、舵机控制、呼吸灯、屏幕背光控制等。
 

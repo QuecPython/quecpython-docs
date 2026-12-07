@@ -20,7 +20,7 @@
 
 Connect the hardware according to the following diagram:
 
-<img src="../../media/solutions/xiaozhi_AI/connect.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/xiaozhi_AI/connect.png" style="zoom:40%;" /> 
 
 
 1. Connect the `WiF` antenna to the antenna socket marked with the word `WiFi` in the picture.
@@ -46,7 +46,7 @@ Refer to [this chapter](../../../Getting_started/flash_firmware.md) Burn the cor
 
 1. Refer to [this chapter](../../../Getting_started/first_python.md#Writing the First Script File)  Import all files from the 'src' folder in the source code directory into the module file system, as shown in the following figure:
 
-<img src="../../media/solutions/CozeWebsocket/src.png" style="zoom:100%;" />
+<img src="../../media/solutions/CozeWebsocket/src.png" style="zoom:80%;" />
 
 2. Refer to [this chapter](../../../Getting_started/first_python.md#Executing the Script File) Execute the script file and execute the main program file `main.py`. (During normal startup, the module will automatically execute the `main.py` file)
 

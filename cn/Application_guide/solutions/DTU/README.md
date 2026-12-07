@@ -14,7 +14,7 @@
 
 **产品图示**：
 
-<img src="../../media/solutions/DTU/HuaDTU.jpg" style="zoom:100%;" />
+<img src="../../media/solutions/DTU/HuaDTU.jpg" style="zoom:50%;" />
 
 ------
 

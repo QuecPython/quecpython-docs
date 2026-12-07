@@ -152,7 +152,7 @@ Design a class that can read the temperature sensor DS18B20. DS18B20,  a widely 
 
 Materials: DS18B20 Temperature Sensor, 3 jumper wires.
 
-<img src="../../../media/hardware/peripheral-interfaces/GPIO/GPIO_DS18B20.png" alt="DS18B20" style="zoom:100%;" />
+<img src="../../../media/hardware/peripheral-interfaces/GPIO/GPIO_DS18B20.png" alt="DS18B20" style="zoom:67%;" />
 
 
 

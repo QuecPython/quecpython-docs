@@ -6,7 +6,7 @@ This solution is based on the EC200U-EU QuecPython standard development board an
 - Support Quectel cloud and remote data viewing through the app
 - Using Python language for easy secondary development
 
-<img src="../../media/solutions/SensorHub/1.png" style="zoom:100%;" />
+<img src="../../media/solutions/SensorHub/1.png" style="zoom: 35%;" />
 
 ------
 

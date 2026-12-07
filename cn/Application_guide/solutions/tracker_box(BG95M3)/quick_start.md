@@ -29,11 +29,11 @@
 
 - 方式 1：按下设备侧面的电源按钮。
 
-  <img src="../../media/solutions/tracker_box(BG95M3)/power_button.PNG" style="zoom:100%;" />
+  <img src="../../media/solutions/tracker_box(BG95M3)/power_button.PNG" style="zoom: 20%;" />
 
   
 
-- 方式 2：使用随附的 USB-C 线缆将智能追踪器连接至笔记本电脑或充电宝，设备将自动开机。<img src="../../media/solutions/tracker_box(BG95M3)/usb-c_sim.jpg" style="zoom:100%;" />
+- 方式 2：使用随附的 USB-C 线缆将智能追踪器连接至笔记本电脑或充电宝，设备将自动开机。<img src="../../media/solutions/tracker_box(BG95M3)/usb-c_sim.jpg" style="zoom: 20%;" />
 
 3.开机后，智能追踪器将连接至蜂窝网络并链接到 Acceleronix 资产管理 SaaS 平台。
 
@@ -92,6 +92,6 @@ Acceleronix 开发的资产管理 SaaS 平台为特定行业提供全面解决�
 2. 查看智能追踪器的实时传感器数据和 LBS 位置数据。
 3. 如需更新传感器数据或 LBS 位置，点击控制面板右上角的刷新按钮
 
-<img src="../../media/solutions/tracker_box(BG95M3)/wonderfree4.png" style="zoom:100%;" />
+<img src="../../media/solutions/tracker_box(BG95M3)/wonderfree4.png" style="zoom: 25%;" />
 
-<img src="../../media/solutions/tracker_box(BG95M3)/wonderfree5.png" style="zoom:100%;" />
+<img src="../../media/solutions/tracker_box(BG95M3)/wonderfree5.png" style="zoom: 25%;" />

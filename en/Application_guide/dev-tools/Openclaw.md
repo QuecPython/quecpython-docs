@@ -223,7 +223,7 @@ Note: Minimum recommended input context:
 
 3. Automatic resource download
 
-    <img src="../media/dev-tools/Openclaw/15.png" style="zoom:100%;" />
+    <img src="../media/dev-tools/Openclaw/15.png" style="zoom:30%;" />
 
 ## 5. Frequently Asked Questions (FAQs)
 

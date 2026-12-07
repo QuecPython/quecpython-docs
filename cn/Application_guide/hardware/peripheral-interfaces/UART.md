@@ -84,7 +84,7 @@ CTS：输入功能，连接对方的RTS，当己方CTS检测到高电平时，�
 
 FIFO（First-In, First-Out）是一种基本的数据结构，其核心思想是：先进入的数据先出去。FIFO可以在硬件和软件中实现，且有同步和异步之分（本节仅介绍同步FIFO）。
 
-<img src="../../media/hardware/peripheral-interfaces/UART/UART_Data_Queue.svg.png" alt="Data_Queue.svg" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/UART/UART_Data_Queue.svg.png" alt="Data_Queue.svg" style="zoom: 50%;" />
 
 #### 软件FIFO：
 

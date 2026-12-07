@@ -90,7 +90,7 @@ Input capability, which connects to the RTS of other party. When the CTS of its 
 
 As one kind of basic data structures, the synchronous and asynchronous FIFO (First-In, First-Out) can be implemented in HW and SW. (In this chapter, it will introduce synchronous FIFO only)
 
-<img src="../../media/hardware/peripheral-interfaces/UART/UART_Data_Queue.svg.png" alt="Data_Queue.svg" style="zoom:100%;" />
+<img src="../../media/hardware/peripheral-interfaces/UART/UART_Data_Queue.svg.png" alt="Data_Queue.svg" style="zoom: 50%;" />
 
 #### SW FIFO
 

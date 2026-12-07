@@ -82,7 +82,7 @@ QuecPython BG&EG 系列核心板(PH-7(C4-P02))是专门针对 QuecPython 制造�
 
 - 选择与模组型号匹配的驱动，该开发板搭载的模组有BG95和EG91XU两种型号，以EG912U为例，在下载页面搜索该型号的USB驱动[QuecPython_USB Driver Win10_U_G](https://images.quectel.com/python/2023/04/Quectel_Windows_USB_DriverU_V1.0.19.zip)点击下载，如果开发板搭载的是其他型号同样按照以上操作即可。
 
-<img src="media/readme/driver_eg912u.png" style="zoom:100%;" />
+<img src="media/readme/driver_eg912u.png" style="zoom: 80%;" />
 
 - 下载后解压驱动压缩包，找到**setup.exe** 或者是 **setup.bat**，双击运行即可，安装完之后打开设备管理器就可以看到设备管理器中端口的黄色感叹号消失了，说明安装成功，能够正常通信。
 

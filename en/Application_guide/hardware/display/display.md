@@ -132,11 +132,11 @@ The screen display orientation is completely implemented by the screen hardware,
 
 The following table lists all 8 combinations of display orientations. If the display orientation is not correct, please refer to the configuration switches in the table to make it work correctly.
 
-| <img src="../../media/hardware/display/original.png" style="zoom:100%;" />         | **L2R_U2D**                                      | <img src="../../media/hardware/display/mirror_y.png" style="zoom:100%;" />          | Y-mirroring<br />[L2R_D2U]                                        |
+| <img src="../../media/hardware/display/original.png" style="zoom:50%;" />         | **L2R_U2D**                                      | <img src="../../media/hardware/display/mirror_y.png" style="zoom:100%;" />          | Y-mirroring<br />[L2R_D2U]                                        |
 | ------------------------------------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| <img src="../../media/hardware/display/mirror_x.png" style="zoom:100%;" />         | **X_mirroring**<br />**[R2L_U2D]**               | <img src="../../media/hardware/display/mirror_xy.png" style="zoom:100%;" />         | **X-mirroring**<br />**Y-mirroring**<br />**[R2L_D2U]**           |
-| <img src="../../media/hardware/display/swap_xy.png" style="zoom:100%;" />          | **X/Y swapping<br />[U2D_L2R]**                  | <img src="../../media/hardware/display/swap_xy_mirror_y.png" style="zoom:100%;" />  | **X/Y swapping<br />Y-mirroring<br />[D2U_L2R]**                  |
-| <img src="../../media/hardware/display/swap_xy_mirror_x.png" style="zoom:100%;" /> | **X/Y swapping<br />X-mirroring<br />[U2D_R2L]** | <img src="../../media/hardware/display/swap_xy_mirror_xy.png" style="zoom:100%;" /> | **X/Y swapping<br />X-mirroring<br />Y-mirroring<br />[D2U_R2L]** |
+| <img src="../../media/hardware/display/mirror_x.png" style="zoom:50%;" />         | **X_mirroring**<br />**[R2L_U2D]**               | <img src="../../media/hardware/display/mirror_xy.png" style="zoom:100%;" />         | **X-mirroring**<br />**Y-mirroring**<br />**[R2L_D2U]**           |
+| <img src="../../media/hardware/display/swap_xy.png" style="zoom:50%;" />          | **X/Y swapping<br />[U2D_L2R]**                  | <img src="../../media/hardware/display/swap_xy_mirror_y.png" style="zoom:100%;" />  | **X/Y swapping<br />Y-mirroring<br />[D2U_L2R]**                  |
+| <img src="../../media/hardware/display/swap_xy_mirror_x.png" style="zoom:50%;" /> | **X/Y swapping<br />X-mirroring<br />[U2D_R2L]** | <img src="../../media/hardware/display/swap_xy_mirror_xy.png" style="zoom:100%;" /> | **X/Y swapping<br />X-mirroring<br />Y-mirroring<br />[D2U_R2L]** |
 
 For different screen controllers, the implementation of screen display orientation is not exactly the same. Generally, it can be divided into the following cases:
 
