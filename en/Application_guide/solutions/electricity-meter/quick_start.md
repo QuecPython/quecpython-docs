@@ -28,7 +28,7 @@
 
 Connect the hardware as shown in the following diagram:
 
-<img src="../../media/solutions/electricity-meter/connection1.png" style="zoom: 23%;" /><img src="../../media/solutions/electricity-meter/connection2.png" style="zoom: 24%;" />	
+<img src="../../media/solutions/electricity-meter/connection1.png" style="zoom: 23%;" /><img src="../../media/solutions/electricity-meter/connection2.png" style="zoom:100%;" />	
 
 1. Insert SIM card
 2. Connect the antenna to the antenna connector marked with the word 'LTE'.

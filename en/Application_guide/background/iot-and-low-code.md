@@ -7,7 +7,7 @@
 In the late 20th century, with the rise of computer networks and communication technologies, the Internet began to enter and integrate into people's lives. Traditional internet systems usually revolve around humans, where data generation and transmission are controlled by people, and the application of data results is reflected in individuals. Taking short videos on the internet as an example, activities such as shooting, uploading, and watching videos all require active participation from users. The short video platform analyzes and processes user-generated data, and then pushes relevant content based on preferences, ultimately influencing the users themselves. It can be seen that most processes in traditional internet systems revolve around human operation and development.
 
 <center>
-    <img src="../media/background/iot-and-low-code/internet-of-human.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:50%;">
+    <img src="../media/background/iot-and-low-code/internet-of-human.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
     Traditional Human-centric Internet
@@ -21,7 +21,7 @@ The Internet of Things is a network that connects all objects, forming an interc
 Modern IoT is essentially an extension of the internet. It uses the infrastructure of the traditional internet as a medium for information transmission, breaking the constraints of time and space. It enables "things" to become the main producers and consumers of data, greatly reducing the distance between "people and things" and "things and things". For example, in smart agriculture irrigation, moisture sensors embedded in the soil periodically upload soil moisture information to a cloud platform. When the platform's program detects soil dryness, it remotely activates the irrigation device in the field according to preset rules, thereby controlling the soil moisture content at an appropriate level. In this scenario, human intervention is not required, and all processes are completed through interactions between things. The data involved is directly related to the "things" themselves.
 
 <center>
-    <img src="../media/background/iot-and-low-code/internet-of-things.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:30%;">
+    <img src="../media/background/iot-and-low-code/internet-of-things.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
     Object-centric IoT
@@ -45,7 +45,7 @@ A complete IoT application involves various technologies, processes, and roles. 
 The Terminal Layer, also known as the Perception Layer or Perception Control Layer, is the most fundamental layer in the IoT architecture. The core function of the Terminal Layer is to interact with the physical world, enabling the perception of real-world objects (such as environmental parameters and device status) and control of specific devices.
 
 <center>
-    <img src="../media/background/iot-and-low-code/smart-home-light.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:30%;">
+    <img src="../media/background/iot-and-low-code/smart-home-light.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
     Typical Terminal in Contemporary Smart Homes: Smart Bulb
@@ -61,7 +61,7 @@ The Network Layer is responsible for transmitting the data collected by devices 
 The Access Layer mainly deals with the functions of the physical layer and data link layer in the traditional OSI model, which essentially involves various methods for devices to access networks and establish interconnections. In terms of media, it can be divided into wired network access and wireless network access. Wired network access methods include Ethernet, serial communication (such as RS-232 and RS-485), and USB, among others. Wireless network access methods include Wi-Fi, Bluetooth, cellular networks (such as 2G/3G/4G/5G, which will be detailed in the [next document](./wireless-modules.md)), and low-power wide-area networks (such as LoRaWAN and NB-IoT), among others.
 
 <center>
-    <img src="../media/background/iot-and-low-code/router.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:30%;">
+    <img src="../media/background/iot-and-low-code/router.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
     Wireless Routers Serve as the Gateway to the Network in Many Scenarios
@@ -75,7 +75,7 @@ The Transport Layer is built on top of the Access Layer and includes communicati
 The Platform Layer is the intermediate layer in the IoT architecture where data is processed, stored, and analyzed. In the past, this layer was typically composed of independent servers. With the development of technologies like microservices and cloud computing, modern IoT platform layers typically include cloud-based system platforms, data analytics engines, and middleware, enabling developers to build and deploy applications on top of the IoT infrastructure.
 
 <center>
-    <img src="../media/background/iot-and-low-code/thingsboard-architecture.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:50%;">
+    <img src="../media/background/iot-and-low-code/thingsboard-architecture.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
     Microservices Architecture of the ThingsBoard Platform
@@ -103,7 +103,7 @@ In the case of the air conditioner project, the initial requirement might be as 
 > Press a button in an app on a mobile phone or tablet. The app sends a command to the server, and the server sends a command to a local device in the user's home, which controls the air conditioner to start.
 
 <center>
-    <img src="../media/background/iot-and-low-code/temperature-remote-control.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:30%;">
+    <img src="../media/background/iot-and-low-code/temperature-remote-control.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
     Conceptual Remote Control of an Air Conditioner
@@ -138,7 +138,7 @@ Combining the IoT four-layer architecture introduced earlier and the refined req
 In fact, most IoT engineering projects include these three aspects. In simpler terms, IoT development often involves developing the "ends" of data (data generation and consumption) and the "middle" (overall logic).
 
 <center>
-    <img src="../media/background/iot-and-low-code/iot-application-structure.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:60%;">
+    <img src="../media/background/iot-and-low-code/iot-application-structure.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
     Common IoT Application Structure
@@ -152,7 +152,7 @@ With a clear overall framework for the project, developers can further analyze t
 For the device-side development, the goal is to create a Wi-Fi-based smart plug. Therefore, during the development process, developers need to control the Wi-Fi chip or module to implement the necessary network configuration, connection, and bidirectional communication with the cloud platform. Additionally, the smart plug needs to integrate an infrared emitter to control the air conditioner via infrared signals. Developers need to consider factors such as the emission power and installation angle of the infrared emitter, as well as study the infrared codes for controlling the air conditioner.
 
 <center>
-    <img src="../media/background/iot-and-low-code/smart-plug.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:60%;">
+    <img src="../media/background/iot-and-low-code/smart-plug.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
     Typical Structure of a Smart Plug
@@ -188,7 +188,7 @@ The concept of low-code development emerged as a response to the challenges face
 The core idea behind low-code development is to allow developers to focus on business logic without wasting energy on non-business aspects. This idea can be traced back to fourth-generation programming languages and the popular rapid application development (RAD) tools of the late 20th century and early 21st century. Users with experience in Microsoft Visual Basic/Microsoft Visual C++ or industrial configuration software often understand this concept easily. In Microsoft Visual Basic, a complete user interface can be drawn with simple drag-and-drop actions. Developers only need to write business code related to event handling without worrying about interface-related code. In configuration software, besides the interface being created by drag-and-drop, much of the business logic is encapsulated as functional blocks. Developers can achieve complete system functionality by dragging and dropping these blocks and making simple configurations. These "building block" development methods reflect the core idea of low-code development.
 
 <center>
-    <img src="../media/background/iot-and-low-code/configuration-software.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:50%;">
+    <img src="../media/background/iot-and-low-code/configuration-software.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         Managing Network Devices with Configuration Tools
@@ -202,7 +202,7 @@ Another important advantage of low-code development is the assurance of program 
 Currently, low-code development finds extensive applications across various domains, including web and mobile app development, process automation, and data integration. In web and mobile app development, low code is used to create custom user interfaces, workflows, and data models. In process automation, low-code development aids in automating repetitive tasks and simplifying business processes. When it comes to data integration, low-code development facilitates the creation of custom integrations between different systems and applications.
 
 <center>
-    <img src="../media/background/iot-and-low-code/node-red.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:30%;">
+    <img src="../media/background/iot-and-low-code/node-red.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         Node-RED, a Low-code Platform that Has Been Widely Used in the Internet of Things

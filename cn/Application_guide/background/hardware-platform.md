@@ -15,7 +15,7 @@
 EC618 是移芯通信推出的首颗 Cat.1bis 芯片，也是全球首款基带、射频、电源实现一体化设计的高集成度 Cat.1bis 芯片。EC618 内部集成了电源管理芯片，外围器件数量减少了 30% 以上，支持 WiFiScan，支持无外部 32K 晶体工作模式，以更低的成本满足客户多样化的功能需求。EC618 的尺寸仅有 6.1x6.1mm，是目前市场上最小的 Cat.1bis 芯片。EC618 的功耗表现也非常出色，PSM 功耗低至 1.3uA，连接态功耗下降了 50% 以上。EC618 采用了 Cortex-M3 双核架构，充分满足场景算力需求。EC618 还具备丰富的外设接口：UART，I2C，SPI，USB，PWM，ADC，PCM/I2S ，Keypad，OneWire 等适配 Cat.1 各种典型应用。
 
 <center>
-    <img src="../media/background/hardware-platform/EC618.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:60%;">
+    <img src="../media/background/hardware-platform/EC618.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         EC618 芯片功能框图
@@ -31,7 +31,7 @@ EC618 是移芯通信推出的首颗 Cat.1bis 芯片，也是全球首款基带�
 紫光展锐公司的 8910DM 芯片是一款 LTE Cat.1bis 物联网芯片，它采用了 28nm 成熟工艺，支持 LTE Cat.1bis 和 GSM 双模，上行速率达 5Mbps，下行速率达 10Mbps。此外，它还集成了蓝牙通讯和 Wi-Fi 室内定位，可实现更稳定的连接，支持 VoLTE，并通过系统优化设计实现显著的低功耗优势 。8910DM 的推出解决了目前物联网连接中的痛点，填补了低功耗窄带物联网与传统宽带物联网之间的蜂窝通信方案空白。其相比 NB-IoT、2G 模组在网络覆盖、速度和延时上具有优势，相比传统 LTE Cat.4 模组则拥有更低的成本和功耗，同时适配当前国内的 4G 网络，非常适用于对性价比、时延性、覆盖范围、通信速度有要求的应用场景。
 
 <center>
-    <img src="../media/background/hardware-platform/UIS8910DM.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:80%;">
+    <img src="../media/background/hardware-platform/UIS8910DM.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         UIS8910DM 芯片功能框图
@@ -43,7 +43,7 @@ EC618 是移芯通信推出的首颗 Cat.1bis 芯片，也是全球首款基带�
 紫光展锐公司的 V8850 芯片是业界首个融合室内外定位的安全可信 Cat.1bis 芯片。它在上一代产品基础上进行了智能化升级，具备高集成度更小尺寸、室内外融合定位、更强 Open CPU 能力、更低功耗、工规宽温、安全可信等六大亮点。V8850 高度集成了 BB/RF/PMIC/GNSS，拥有更小尺寸 8.2x8.2mm, 可使模组尺寸较上一代减小 30%, 最小可至 16x18mm，适合对于设备尺寸要求较高的更广泛应用场景。V8850 支持多种卫星定位系统（GPS/北斗/GLONASS/Galileo），并且通过与 Wi-Fi 室内定位技术融合，实现室内外无缝切换定位。
 
 <center>
-    <img src="../media/background/hardware-platform/UIS8850DG.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:60%;">
+    <img src="../media/background/hardware-platform/UIS8850DG.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         UIS8850DG 芯片功能框图
@@ -55,7 +55,7 @@ EC618 是移芯通信推出的首颗 Cat.1bis 芯片，也是全球首款基带�
 紫光展锐公司的春藤 8908A 芯片平台是一款超低功耗、超大容量、超强覆盖的 NB-IoT 芯片解决方案。它采用 40nm 工艺，在定点场景和移动场景下的业务成功率、业务时延、功耗等关键性能上表现优异。频率范围覆盖 690~2200MHz 宽频段，可以适配全球主流运营商网络。春藤 8908A 支持多种电源管理模式，并且具有超低待机功耗，在 eDRX 模式下待机电流仅为 1.2uA。此外，春藤 8908A 还支持多种安全特性，包括硬件安全引擎、安全启动、安全调试和安全存储等。
 
 <center>
-    <img src="../media/background/hardware-platform/RDA8908A.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:80%;">
+    <img src="../media/background/hardware-platform/RDA8908A.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         IVY8908A 芯片功能框图
@@ -72,7 +72,7 @@ EC618 是移芯通信推出的首颗 Cat.1bis 芯片，也是全球首款基带�
 以物联网应用及一系列可穿戴跟踪器提供支持可靠、优化的蜂窝连接为宗旨，高通推出 Qualcomm 9X05 LTE 调制解调器，其在单芯片上集成了支持蜂窝物联网产品及服务所需的关键创新，包括全球多模 LTE category M1（eMTC）和 NB2（NB-IoT）以及 2G/E-GPRS 连接、应用处理、地理定位、基于硬件的安全、IoT平台及软件解决方案支持及配套开发者工具，同时内部集成高通第 9 代 GNSS 引擎系统，支持 GPS/GLONASS/BeiDou/Galileo。
 
 <center>
-    <img src="../media/background/hardware-platform/MDM9205.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:80%;">
+    <img src="../media/background/hardware-platform/MDM9205.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         MDM9205 芯片功能框图
@@ -90,7 +90,7 @@ EC618 是移芯通信推出的首颗 Cat.1bis 芯片，也是全球首款基带�
 ASR1603 是一款高性价比、超低功耗的多模蜂窝芯片，采用 22nm 工艺制造。与其前身相比，ASR1603 减少了 14% 的面积，降低了 20%~25% 的功耗，并丰富了外围接口。此外，ASR1603 还是一款高集成度的片上系统（SoC）设备，集成了应用程序处理子系统、通信子系统、音频编解码器和嵌入式 pSRAM + Flash，能够支持最紧凑的单芯片 LTE/GSM 多模数据模块、POC、POS 和其他物联网解决方案。
 
 <center>
-    <img src="../media/background/hardware-platform/ASR1603.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:80%;">
+    <img src="../media/background/hardware-platform/ASR1603.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         ASR1603 芯片功能框图
@@ -102,7 +102,7 @@ ASR1603 是一款高性价比、超低功耗的多模蜂窝芯片，采用 22nm 
 ASR1606 是 ASR160x 系列的新一代成员，兼容并继承了 ASR160x 系列软件基线及优势。它不仅针对物联网应用场景提供了更为丰富的外围接口，而且针对芯片集成度、整体性能、存储空间进行了进阶优化。ASR1606 采用 22nm 制程工艺，将 CPU、Modem 通信单元、射频、Codec 音频单元、pSRAM & Flash 存储单元以及 PMU 集成在单芯片 SoC 上，搭载 Cortex-R5 处理器，可强化中低速率应用场景及运行低功耗 RTOS 系统设备的处理性能，适用于环境监测、智慧城市、移动支付、共享经济、工业物联网等领域。
 
 <center>
-    <img src="../media/background/hardware-platform/ASR1606.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:80%;">
+    <img src="../media/background/hardware-platform/ASR1606.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         ASR1606 芯片功能框图
@@ -114,7 +114,7 @@ ASR1606 是 ASR160x 系列的新一代成员，兼容并继承了 ASR160x 系列
 ASR1803S 是一款基于先进工艺的 4G 基带射频一体化芯片，是集成了射频和内存的高集成度基带通信芯片。该芯片采用 22nm 先进工艺，支持 6 层 1 阶 PCB，拥有 450MHz~2.7GHz 的频宽，支持 RTOS 操作系统，所占内存小。同时该芯片集成有应用处理器（ARM Cortex-A7），可用于支持 Linux 环境下的各种应用程序，为客户不同产品开发提供灵活选择。ASR1803S 支持全新的动态电压调节技术，能有效降低工作电压，降低功耗，并且支持 QSPI NOR/NAND flash，令 boot 速度更快。该芯片可广泛应用于民用及工业与行业应用当中，如 POS 机、POC 对讲机、数据卡 Dongle、MiFi 终端以及各类水、电、气表的行业综合应用中。
 
 <center>
-    <img src="../media/background/hardware-platform/ASR1803.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:80%;">
+    <img src="../media/background/hardware-platform/ASR1803.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         ASR1803 芯片功能框图

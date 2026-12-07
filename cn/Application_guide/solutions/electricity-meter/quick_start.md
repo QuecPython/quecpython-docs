@@ -28,7 +28,7 @@
 
 按照下图进行硬件连接：
 
-<img src="../../media/solutions/electricity-meter/connection1.png" style="zoom: 23%;" />	<img src="../../media/solutions/electricity-meter/connection2.png" style="zoom: 24%;" />	
+<img src="../../media/solutions/electricity-meter/connection1.png" style="zoom: 23%;" />	<img src="../../media/solutions/electricity-meter/connection2.png" style="zoom:100%;" />	
 
 1. 插入SIM卡
 2. 将天线连接至标识有 `LTE` 字样的天线连接座上。

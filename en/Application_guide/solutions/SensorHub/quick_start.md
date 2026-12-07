@@ -20,7 +20,7 @@
 
 Connect the hardware according to the following diagram:
 
-<img src="../../media/solutions/SensorHub/EVB_link1.png" style="zoom: 90%;" /><img src="../../media/solutions/SensorHub/EVB_link2.png" style="zoom: 15%;" />
+<img src="../../media/solutions/SensorHub/EVB_link1.png" style="zoom: 90%;" /><img src="../../media/solutions/SensorHub/EVB_link2.png" style="zoom:100%;" />
 
 
 

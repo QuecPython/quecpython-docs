@@ -58,7 +58,7 @@ The table below lists the characteristics and usage scenarios of commonly used w
 A cellular network, also known as a mobile network, is a wireless communication technology that enables mobile devices, such as smartphones and tablets, to transmit voice, data, multimedia, and other services in different geographical areas. The cellular network is the foundational infrastructure of modern mobile telephone and personal communication systems, playing a crucial role in driving the process of society digitization.
 
 <center>
-    <img src="../media/background/wireless-modules/cellular-network-architecture.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:40%;">
+    <img src="../media/background/wireless-modules/cellular-network-architecture.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         Diagram of 5G Millimeter Wave Cellular Network Structure
@@ -68,7 +68,7 @@ A cellular network, also known as a mobile network, is a wireless communication 
 As shown in the diagram above, the core idea of a cellular network is to divide a large service area into multiple smaller cells. Each cell is equipped with a base station responsible for wireless communication with mobile devices within that cell. These base stations are interconnected through wired or wireless connections, forming a network that covers the entire service area. In traditional theory, these cells are designed as hexagonal, circular, or square shapes, with hexagons being the most common. The interconnection between cells enables complete coverage of the region, resembling a honeycomb, which is why this technology is referred to as cellular networks. Nowadays, the coverage areas of many base stations no longer have a cellular shape, but the term has persisted.
 
 <center>
-    <img src="../media/background/wireless-modules/5g-evolution.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:35%;">
+    <img src="../media/background/wireless-modules/5g-evolution.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">
     <br>
     <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">
         Evolution from 1G to 5G
@@ -132,21 +132,21 @@ Currently, in China, the most commonly used cellular communication standards in 
 
 A wireless communication module, also known as a module or module unit, is an essential component for achieving data connection to IoT platforms and remote communication. It has been widely used in various IoT scenarios. From the perspective of functionality, a module serves as a bridge between local devices and networks. Just like plugging a USB network card into a computer to start accessing the internet, adding a module to an embedded system enables the connection to a wireless network.
 
-<center>    <img src="../media/background/wireless-modules/device-with-ec20.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:10%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Mainboard of an IoT Device Integrated with a Quectel EC20 Module    </div> </center>
+<center>    <img src="../media/background/wireless-modules/device-with-ec20.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Mainboard of an IoT Device Integrated with a Quectel EC20 Module    </div> </center>
 
 Many users who encounter modules for the first time may feel unfamiliar with this strange device covered by a metal shield. Modules are different from traditional chips and discrete components. In reality, the essence of a module is a small Printed Circuit Board Assembly (PBCA). When we remove the metal shield on the surface of the module, we can still see a familiar (but denser) PCB circuit structure inside.
 
-<center>    <img src="../media/background/wireless-modules/ec20-naked-top.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:20%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Internal View of a 4G Module    </div> </center>
+<center>    <img src="../media/background/wireless-modules/ec20-naked-top.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Internal View of a 4G Module    </div> </center>
 
 Users with experience in embedded system development should be familiar with "core boards" or System on Modules (SoM). Similarly, modules can be understood as "core boards" with high density, small size, shielding covers, and integrated various components required for wireless communication. They are used to complete the communication functions between local circuits and IoT platforms efficiently. In the introduction to communication at the beginning of this section, we talked about the concepts of encoding (decoding) and modulation (demodulation). In wireless communication processes, especially cellular communication processes, these steps tend to evolve and expand to be extremely complex. The role of the module is to help us complete these complex steps to achieve simple and efficient communication.
 
 The internal structure of a module is complex. As shown in the following image, it includes various integrated components such as the main chip (Qualcomm MDM9607), memory, power management chip, power amplifier, RF front-end, as well as numerous small-sized packaged resistors and capacitors. Clearly, the complexity and precision of modules are much greater than that of traditional circuit boards.
 
-<center>    <img src="../media/background/wireless-modules/ec20-inner-components.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:20%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Components of the EC20 Mini PCIe Module    </div> </center>
+<center>    <img src="../media/background/wireless-modules/ec20-inner-components.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">        Components of the EC20 Mini PCIe Module    </div> </center>
 
 The main chip, also referred to as the baseband chip or modem chip by some manufacturers, is the core of the entire module. Its role, functions, and features are similar to the SoC (System on Chip) in smartphones. With technological advancements and improvements in chip manufacturing processes, the main chip in modern modules usually integrates application processors (APs), baseband and RF functionalities, runs a complete operating system (RTOS or Linux), provides various interfaces such as GPIO and USB, and can perform various communication operations as required. In this sense, a module is both like a smartphone without a screen and battery and a more complex MCU.
 
-<center>    <img src="../media/background/wireless-modules/qcx216-diagram.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:40%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">       Diagram of the Latest Qualcomm QCX216 4G Modem Chip    </div> </center>
+<center>    <img src="../media/background/wireless-modules/qcx216-diagram.png" style="border-radius: 0.3125em; box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08); zoom:100%;">    <br>    <div style="color: orange; border-bottom: 1px solid #d9d9d9; display: inline-block; color: #999; padding: 2px;">       Diagram of the Latest Qualcomm QCX216 4G Modem Chip    </div> </center>
 
 ## Application Modes of Modules
 
