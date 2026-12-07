@@ -1502,7 +1502,7 @@ uart1.control_485(UART.GPIO24, 1)
 </div>
 
 <div class="BC25PA|BG95|FCM360W">
-**该型号不支持此API**
+<p><strong>该型号不支持此API</strong></p>
 
 </div>
 </div>
