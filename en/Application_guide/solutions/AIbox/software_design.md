@@ -49,7 +49,7 @@ class Application(object):
         Pin(Pin.GPIO33, Pin.OUT, Pin.PULL_PD, 1)
         # Initialize the screen
         self.lvgl=lvglManager()
-        # 初始化充电管理
+        # Initialize charging management
         self.charge_manager = ChargeManager()
 
         # Initialize audio management
@@ -119,14 +119,14 @@ Uniformly manage the audio input and output, encoding and decoding, and voice re
 class AudioManager(object):
 
     def __init__(self, channel=0, volume=11, pa_number=29):
-        self.aud = audio.Audio(channel)  # 初始化音频播放通道
+        self.aud = audio.Audio(channel)  # Initialize the audio playback channel
         self.aud.set_pa(pa_number)
-        self.aud.setVolume(volume)  # 设置音量
+        self.aud.setVolume(volume)  # Set volume
         self.aud.setCallback(self.audio_cb)
         self.rec = audio.Record(channel)
         self.__skip = 0
 
-    # ========== 音频文件 ====================
+    # ========== Audio file ====================
 
     def audio_cb(self, event):
         if event == 0:

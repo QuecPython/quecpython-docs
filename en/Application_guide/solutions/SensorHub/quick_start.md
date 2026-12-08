@@ -8,7 +8,7 @@
 
 ## Environment construction
 
-- Download and install driver：[QuecPython_USB_Driver_Win10_ASR](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverA_Customer_V1.1.13.zip)
+- Download and install driver:[QuecPython_USB_Driver_Win10_ASR](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverA_Customer_V1.1.13.zip)
 
 
 - Download and install [VSCode](https://code.visualstudio.com/)

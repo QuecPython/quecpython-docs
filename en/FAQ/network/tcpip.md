@@ -16,7 +16,7 @@ There is no auto-reconnection in low layer and the reconnection is processed in 
 
 You can set the keep-alive time of **usocket.TCP_KEEPALIVE**. It is recommended to write the function of sending ping packets regularly.
 
-### **What QoS does QuecPython MQTT support?？**
+### **What QoS does QuecPython MQTT support?**
 
 Currently both QoS0 and QoS1 are supported without QoS2. 
 

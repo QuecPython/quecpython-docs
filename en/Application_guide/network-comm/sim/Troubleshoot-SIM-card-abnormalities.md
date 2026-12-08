@@ -10,7 +10,7 @@ Step 1: Connect the terminal device to the computer's USB port through the USB d
 
 Step 2: Open the QPYcom tool on the computer and open the QuecPython REPL command port to enter interactive mode.
 
-![打开QPYcom](../../media/network-comm/sim/qpycom-open-repl.png)
+![Open QPYcom](../../media/network-comm/sim/qpycom-open-repl.png)
 
 Step 3: In the command prompt, call the API to check the network registration status as follows:
 
@@ -19,7 +19,7 @@ import sim
 sim.getStatus()
 ```
 
-![API查询SIM卡状态-未插卡](../../media/network-comm/sim/api-query-sim-status-no-card.png)
+![Query SIM card status via API - No SIM card inserted](../../media/network-comm/sim/api-query-sim-status-no-card.png)
 
 If the return value of `sim.getStatus()` is 0, it means that the device did not detect a SIM card. In this case, you need to make sure that the SIM card is inserted. If the user has already inserted the SIM card and restarted the device, and the status value is still 0, the possible reasons could be:
 
@@ -42,7 +42,7 @@ When the SIM card status value is 2, it means that the user has enabled PIN code
 
 For example, if the user is using a China Unicom SIM card and the default PIN code is '1234', and this card has enabled PIN code verification, and the status value obtained is 2, then you can follow these steps to restore it:
 
-![SIM卡被PIN锁定](../../media/network-comm/sim/sim-enable-pin-verification.png)
+![SIM card locked by PIN](../../media/network-comm/sim/sim-enable-pin-verification.png)
 
 Step 1: Enter the PIN code for verification using the following method.
 

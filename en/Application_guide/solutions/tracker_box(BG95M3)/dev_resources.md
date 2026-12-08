@@ -8,7 +8,7 @@
 
 ## Software documentation
 
-- The USB driver of the QuecPython module：[QuecPython_USB_Driver_Win10_ASR](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverQ_NDIS_V2.7.14.zip)
+- The USB driver of the QuecPython module:[QuecPython_USB_Driver_Win10_ASR](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverQ_NDIS_V2.7.14.zip)
   - Firmware Download[QuecPython firmware](https://developer.quectel.com/wp-content/uploads/2024/09/QPY_OCPU_V0003_BG95M3_FW.zip)
 
 ##  Development tools

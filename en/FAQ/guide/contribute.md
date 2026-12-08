@@ -57,13 +57,13 @@ git checkout -b add/API-reference_machine_pin # Used for adding new problem "API
 
 Please add or update Q\&A according to following format specifications:
 
-**General rules**：
+**General rules**:
 
 *   When adding a new Q\&A, remember to make the question a tertiary heading and add ordinal number.
 
 *   Example: `### 1. What is the downlink bandwidth in CAT1? `
 
-**Question format**：
+**Question format**:
 
 *   The problem must be described concisely and clearly, such as:
     *   QPYcom fails to burn firmware. **(UNCLEAR)**
@@ -71,7 +71,7 @@ Please add or update Q\&A according to following format specifications:
 
 *   Questions should be as short as possible. Normally, please refine the main questions as titles and describe the background and details in the text of the answer if the description is excessive.
 
-**Answer format**：
+**Answer format**:
 
 *   If you need to quote codes in the text, please separate it from the text from code syntax.
 
@@ -168,7 +168,7 @@ We will merge the branch into the main branch via github merge request,see follo
 
      ` Describe the merge point by point .`
 
-*    Example：
+*    Example:
 
     Title:
 

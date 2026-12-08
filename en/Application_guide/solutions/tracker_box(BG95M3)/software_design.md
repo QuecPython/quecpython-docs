@@ -138,9 +138,9 @@ class GnssService(object):
             return False
         return True
     def status(self):
-        # 0	int	GNSS模块处于关闭状态
-        # 1	int	GNSS模块固件升级中
-        # 2	int GNSS模块定位中，这种模式下即可开始读取GNSS定位数据，定位数据是否有效需要用户获取到定位数据后，解析对应语句来判断，比如判断GNRMC语句的status是 A 还是 V，A 表示定位有效，V表示定位无效。
+        # 0	int	GNSS module is off
+        # 1	int	GNSS module firmware upgrade in progress
+        # 2	int GNSS module is positioning. GNSS positioning data can be read in this mode; whether the data is valid must be judged after obtaining it, by parsing the corresponding sentence. For example, check the status field of the GNRMC sentence: A means a valid fix, V means invalid.
         return self.__gnss.get_state()
 
     def enable(self, flag=True):
@@ -313,7 +313,7 @@ def otaPlanCallback(self, plans):
         
     def sotaInfoCallback(self, comp_no, version, url, md5, crc):
         logger.info("sotaInfo comp_no:{} version:{} url:{} md5:{} crc:{}".format(comp_no, version, url, md5, crc))
-        # 当使用url下载固件完成，且MCU更新完毕后，需要获取MCU最新的版本信息，并通过setMcuVer进行更新
+        # After the firmware is downloaded via URL and the MCU update is complete, fetch the latest MCU version and update it through setMcuVer.
         Qth.setMcuVer("MCU1", "V1.0.0", self.sotaInfoCallback, self.sotaResultCallback)
 
     def sotaResultCallback(comp_no, result):

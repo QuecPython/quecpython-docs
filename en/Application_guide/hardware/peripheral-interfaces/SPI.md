@@ -32,7 +32,7 @@ The BC25PA platform only supports SPI working modes 0 and 3, and other platforms
 ```python
 class machine.SPI(port, mode, clk)
 ```
-Parameters：
+Parameters:
 - port - channel selection, Type: int. Before selecting a channel, It is recommended to check the WIKI  and approach the channel corresponding to the SPI pin used.
 - mode - SPI working mode. When selecting the working mode, please check the external SPI communication chip data manual to see which modes will be supported by chip. For example, MCP2515 only supports two modes: 0 and 3. In such situation, only mode 0 or mode 3 can be selected.
 - clk - clock frequency. Different platforms support different maximum and minimum clock frequencies. The maximum and minimum clock frequencies will be varied in accordance with different platforms. For example, the ASR platform supports a maximum clock frequency of 52MHz and a minimum of 812kHz. When selecting the clock frequency, it is suggested to select a higher frequency as much as possible to increase the communication rate in condition that it is lower than the maximum supported clock frequency of the external SPI communication chip.
@@ -42,12 +42,12 @@ Parameters：
 SPI.read(recv_data, datalen)
 ```
 This method is used to read the data.
-Parameters：
+Parameters:
 
 - recv_data - Read data array. Type: bytearray. After the data is read successfully, the corresponding data will be written into recv_data.
 - datalen - Read data length. Type: int. Please note that datalen cannot be larger than the actual length of recv_data.
 
-Return Value：
+Return Value:
 Success: 0, Failure: -1
 
 ### SPI Write interface 
@@ -55,7 +55,7 @@ Success: 0, Failure: -1
 SPI.write(write_data, datalen)
 ```
 This method is used to write the data.
- Parameters：
+ Parameters:
 
 - write_data - data that needs to be written, Type: bytes.
 - datalen - the length of the written data. Type: int. Please note that datalen cannot be larger than the actual length of data.
@@ -66,7 +66,7 @@ SPI.write_read(recv_data, data, datalen)
 ```
 This method is used to write and read data simultaneously. SPI communication in essence is the data exchange between the master device and the slave device. In each clock cycle, the SPI device will send and receive the data with one bit (regardless of the master device or the slave device), which means the data with one bit is exchanged. Therefore, the SPI device will write data when reading data and vice versa.  The above read interface and write interface in SPI just ignore the other party's data in stage of usage.
 
-Parameters：
+Parameters:
 
 - recv_data - read data array, Type: bytearray. 
 - data - The data has been sent, Type: bytes.
@@ -78,7 +78,7 @@ Parameters：
 ### Interact with MCU
 When interacting with the MCU, the cellular module acts as the Master device and the MCU acts as the Slave device. Before that, relevant corresponding protocol which defines the connotation of data read and written by cellular module clearly shall be provided by MCU side. At this time, the MCU side is similar to an ordinary SPI peripheral and needs to provide the reading and writing meaning of the register. When the cellular module writes a value into the register, the MCU can obtain the commands of the cellular module; meanwhile, the MCU can independently update the register (analog) value and wait for the cellular module to read and obtain the MCU data.
 
-Examples are as follows:：
+Examples are as follows::
 
 1.Virtual register table in MCU
 
@@ -87,14 +87,14 @@ Examples are as follows:：
 |0      | W      | 1|GPIO1 /MCU GPIO1 level status. When writing 1, MCU pulls GPIO1 in high level.|
 |1      | R      | 1|Whether the initialization in MCU is done|
 
-2. The protocol is defined as follows：
+2. The protocol is defined as follows:
 
 The cellular module sends: 0x7F (packet header) + 8-bit control segment (0: read command, 1: write command) + 8-bit register number + 8-bit data length + N bytes of data (That will be empty when reading the command)
 
 When the MCU receives the cellular module data and determines that the data is legal, the MCU will reply:
 0x7E (packet header) + 8-bit register number + 8-bit data length + N bytes of data (That will be empty when reading the command)
 
-3. Example：
+3. Example:
 
 Cellular module -> MCU: 0x7F 0x00 0x01 0x01 (read 1 data from register)
 MCU -> Cellular module: 0x7E 0x01 0x01 0x01 (MCU initialization is complete)
@@ -134,7 +134,7 @@ For specific examples, please refer to codes in [WIKI-LCD](../../../api_referenc
 ### MCP2515 CAN Controller
 Most CAN controllers in market use SPI bus communication, among which, the MCP2515 is the most widely used. Therefore, in this chapter, it will introduce how to use the Quecpython SPI module to communicate with MCP2515.
 
-The MCP2515 connection diagram is as follows：
+The MCP2515 connection diagram is as follows:
 
 <img src="../../media/hardware/peripheral-interfaces/SPI/MCP2515.png" style="border-style: solid; border-radius: 10px; color:  #f1f1f1;" border=3 alt="">
 
@@ -174,7 +174,7 @@ def setRegister(self, reg, value):
     if(ret != 0): 
         print("setRegister ret = ",ret)
 
-# Write multiple register values continuously. INSTRUCTION.INSTRUCTION_WRITE：0x02 (write command)
+# Write multiple register values continuously. INSTRUCTION.INSTRUCTION_WRITE:0x02 (write command)
 # Parameters: reg: register number, values: the values to be written into registers (bytearray)
 def setRegisters(self, reg, values):
     write_buf = bytearray([INSTRUCTION.INSTRUCTION_WRITE, reg]) + values
@@ -200,7 +200,7 @@ def setRegisters(self, reg, values):
 
 7.**Level mismatch problem**: If the levels of the master device and the slave device (i.e., 3.3V and 5V) do not match, it may cause communication problems or device damage.
 
-8.**Device compatibility issues**: Since there is no official standard for SPI, the implementation of different devices may be varied， which may cause compatibility issues between devices.
+8.**Device compatibility issues**: Since there is no official standard for SPI, the implementation of different devices may be varied, which may cause compatibility issues between devices.
 
 9.**Line Noise and Interference**: If the SPI line is too long or there exists high-frequency noise in the environment, it may affect the SPI signal quality and cause communication errors.
 

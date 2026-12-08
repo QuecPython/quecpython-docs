@@ -157,7 +157,7 @@ Taking the EG915U series module as an example:
 
 3. Drag the progress bar or enter in the text box to change the size of the usr partition, The size of the bak partition will be automatically updated to the new value.
 
-4. Click the **Confirm** button to start generating firmware and wait for the new firmware to be generated..
+4. Click the **Confirm** button to start generating firmware and wait for the new firmware to be generated.
 
 ![](../media/system/memory-device/REGIN_ADJUST3.png)
 

@@ -115,7 +115,7 @@ The NMEA message of GNSS is a commonly used data format in transmitting position
 
     
 
-* \$GPGSA：GNSS DOP and active satellite message
+* \$GPGSA:GNSS DOP and active satellite message
   * Mode: M-Manual 2D/3D mode, A-Auto 2D/3D mode
 
   * Positioning mode

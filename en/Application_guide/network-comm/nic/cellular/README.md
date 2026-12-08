@@ -10,7 +10,7 @@ In the development of cellular wireless communication, GSM, UMTS, LTE, and other
 
 ![](../../../media/network-comm/nic/cellular/cellular-history-1.png)
 
-【Note】 LTE-A Pro (4.5G*) :
+[Note] LTE-A Pro (4.5G*) :
 In the 3GPP technical specification, 4.5G is named LTE-Advanced Pro and is the new construction benchmark for mobile broadband networks. It includes Release 13, which has already been released, and Release 14, which is coming next.
 
 To make it easier for you to understand, the development roadmap of mobile communication technology is simplified as follows:

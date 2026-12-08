@@ -26,19 +26,19 @@ This document introduces the method of making QuecPython FOTA upgrade packages.
 
 ### MiniFOTA Upgrade Solution 
 
-1、Click the "upgrade" icon and select **ASR Fota**.
+1.Click the "upgrade" icon and select **ASR Fota**.
 
-2、In the pop-up window, select **Minimum system Fota**.
+2.In the pop-up window, select **Minimum system Fota**.
 
-3、Select the current firmware file.
+3.Select the current firmware file.
 
-4、Select the target firmware file.
+4.Select the target firmware file.
 
-5、Select the file system bin file, i.e., the partition storing user files. You need to select the `customer_fs.bin` from the firmware package after merging user files. Refer to the following steps for how to obtain it. (Optional)
+5.Select the file system bin file, i.e., the partition storing user files. You need to select the `customer_fs.bin` from the firmware package after merging user files. Refer to the following steps for how to obtain it. (Optional)
 
-6、Select the output folder for the upgrade package.
+6.Select the output folder for the upgrade package.
 
-7、Click **OK** to generate the upgrade package.
+7.Click **OK** to generate the upgrade package.
 
 ![](../media/firmware-upgrade/firmware-ota/OTA7.png)
 Method to Obtain the File System Bin File from the Firmware Package:
@@ -87,7 +87,7 @@ Method to Obtain the File System Bin File from the Firmware Package:
 
 ### DFOTA Upgrade Solution 
 
-Method for obtaining compressed files：
+Method for obtaining compressed files:
 
 Compress the BF_AVAS_02_02 and BF_CORE_02_02 files in the original firmware package into one compressed file, and obtain the compressed file of this firmware package.
 

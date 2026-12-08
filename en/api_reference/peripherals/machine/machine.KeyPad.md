@@ -29,7 +29,7 @@ class machine.KeyPad(row,col)
 </thead>
 <tbody>
 <tr>
-  <td>6（series only suprrort 4 Row,see Pin Correspondences）</td>
+  <td>6(series only suprrort 4 Row,see Pin Correspondences)</td>
   <td>4</td>
 </tr>
 </tbody>
@@ -89,8 +89,8 @@ class machine.KeyPad(row,col)
 </thead>
 <tbody>
 <tr>
-  <td>5（EG810MEU series only suprrort 3 Row,see Pin Correspondences）</td>
-  <td>5（EG810MEU series only suprrort 3 Row,see Pin Correspondences）</td>
+  <td>5(EG810MEU series only suprrort 3 Row,see Pin Correspondences)</td>
+  <td>5(EG810MEU series only suprrort 3 Row,see Pin Correspondences)</td>
 </tr>
 </tbody>
 </table>

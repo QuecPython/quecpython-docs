@@ -18,7 +18,7 @@ cellLocator.getLocation(serverAddr, port, token, timeout [, profileIdx])
 
 This method gets the module's latitude and longitude coordinate information.
 
-**Parameter：**
+**Parameter:**
 
 * `serverAddr` - String type. Server domain name with a length less than 255 bytes. For domain name, please contact Quectel technical support.
 * `port` - Integer type. Server port. Currently only port 80 is supported.
@@ -26,7 +26,7 @@ This method gets the module's latitude and longitude coordinate information.
 * `timeout` - Integer type. Timeout. Range: 1–300.  Unit: s. Default value: 300.
 * `profileIdx` - Integer type. PDP context ID. Range: 1–3. It is an optional parameter and the default is the one that has been successfully dialed. Setting other values may require a dedicated APN and password.<br>
 
-**Return Value：**
+**Return Value:**
 
 Returns the longitude and latitude coordinate information in tuple format: `(longtitude, latitude, accuracy)`. `(0.0, 0.0, 0)` indicates invalid coordinate information.
 

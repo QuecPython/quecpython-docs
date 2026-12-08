@@ -3,7 +3,7 @@
 ## Development board
 
 - model: EC600MCNLE QuecPython Standard EVB
-- Purchase link：[click](https://www.quecmall.com/goods-detail/2c90800c916a8eb501918d85528b017b)
+- Purchase link:[click](https://www.quecmall.com/goods-detail/2c90800c916a8eb501918d85528b017b)
 - EVB docs
   - [specification](https://developer.quectel.com/wp-content/uploads/2024/10/EC600X系列开发板产品规格及用户指导.pdf)
   - [schematic](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/12/EC600X_Series_EVB_SCH.pdf)

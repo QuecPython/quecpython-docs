@@ -2,7 +2,7 @@
 
 The `ble` module  provides BLE GATT Server (slave) and BLE GATT Client (master) features based on the BLE 4.2 protocol.
 
-**Example**：
+**Example**:
 
 ```python
 #BLE Server
@@ -1287,7 +1287,7 @@ if __name__ == '__main__':
 
 ```
 
-**Note**：
+**Note**:
 
 Currently, only EC200U/EC600U/EG915U/EG912U/FCM360W series module supports `ble` feature.
 
@@ -1301,7 +1301,7 @@ ble.gattStart()
 
 Enables BLE GATT feature.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1313,7 +1313,7 @@ ble.gattStop()
 
 Disables BLE GATT feature.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1325,7 +1325,7 @@ ble.getStatus()
 
 Gets the BLE status.
 
-**Return Value：**
+**Return Value:**
 
 - `0` - Disabled;  `1` - Enabled ;  `-1` -  Failed to get the status.
 
@@ -1337,11 +1337,11 @@ ble.getPublicAddr()
 
 Gets the public address used by the BLE protocol stack. This interface can only be called after BLE has been initialized and started successfully. For example, you can call the interface after the event of event_id being 0  (indicating a successful start)  is triggered in the callback.
 
-**Return Value：**
+**Return Value:**
 
 - Returns a bytearray type BLE address (size: 6 bytes) for successful execution and returns `-1` for failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 >>> addr = ble.getPublicAddr()
@@ -1352,7 +1352,7 @@ b'\xdb3\xf5\x1ek\xac'
 mac = [ac:6b:1e:f5:33:db]
 ```
 
-**Note**：
+**Note**:
 
 If there is a default Bluetooth MAC address set at the factory, the MAC address got by this interface will be the same as the default Bluetooth MAC address. If there is no default setting, the address got by this interface will be a randomly generated static address after the Bluetooth is enabled. Thus, the address will not be the same every time the Bluetooth feature is enabled after the module is rebooted.
 
@@ -1366,7 +1366,7 @@ ble.serverInit(user_cb)
 
 Initializes BLE Server and registers a callback function.
 
-**Parameter：**
+**Parameter:**
 
 - `user_cb` - Function type. Callback function. The meaning of the callback function parameters: `args[0]` is fixed to represent event_id; `args[1]` is fixed to represent the status, `0` indicating successful execution and non-`0` indicating failed execution. The number of callback function parameters is not fixed at two, but depends on the first parameter `args[0]`. The following table lists the number of parameters and explanations for different event IDs.
 
@@ -1376,19 +1376,19 @@ Initializes BLE Server and registers a callback function.
 |    1     |        2         | args[0]: event_id. Stops BT/BLE.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation. |
 |    16    |        4         | args[0]: event_id. Connects BLE.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: connect_id.<br/>args[3]: addr. BT/BLE address in bytearray type. |
 |    17    |        4         | args[0]: event_id. Disconnects BLE.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: connect_id.<br/>args[3]: addr. BT/BLE address in bytearray type. |
-|    18    |        7         | args[0]: event_id. BLE update connection parameter.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: connect_id.<br/>args[3]: max_interval. Maximum interval. Interval: 1.25 ms. Range: 6–3200. Time range: 7.5 ms–4 s.<br/>args[4]: min_interval. Minimum interval. Interval: 1.25 ms. Range: 6–3200. Time range: 7.5 ms–4 s.<br/>args[5]: latency. The time at which the slave ignored the connection status event. It should meet the following condition:（1+latecy)\*max_interval\*2\*1.25<timeout\*10<br/>args[6]: timeout. Disconnect if there is no interaction during the timeout. Interval: 10 ms，Range: 10–3200 ms. Time range: 100 ms–32 s. |
+|    18    |        7         | args[0]: event_id. BLE update connection parameter.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: connect_id.<br/>args[3]: max_interval. Maximum interval. Interval: 1.25 ms. Range: 6–3200. Time range: 7.5 ms–4 s.<br/>args[4]: min_interval. Minimum interval. Interval: 1.25 ms. Range: 6–3200. Time range: 7.5 ms–4 s.<br/>args[5]: latency. The time at which the slave ignored the connection status event. It should meet the following condition:(1+latecy)\*max_interval\*2\*1.25<timeout\*10<br/>args[6]: timeout. Disconnect if there is no interaction during the timeout. Interval: 10 ms,Range: 10–3200 ms. Time range: 100 ms–32 s. |
 |    20    |        4         | args[0]: event_id. BLE connection MTU.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: handle.<br/>args[3]: MTU value. |
 |    21    |        7         | args[0]: event_id. BLE server. When the BLE client writes a characteristic value or descriptor, the server gets the notice. <br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: data_len. The length of the data to be got.<br/>args[3]: data. An array that stores the data got.<br/>args[4]: attr_handle. Integer type. Attribute handle.<br/>args[5]: short_uuid. Integer type.<br/>args[6]: long_uuid. A 16-byte array that stores long UUID. |
 |    22    |        7         | args[0]: event_id. When the BLE client reads a characteristic value or descriptor, the server gets the notice.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: data_len. The length of the data to be got.<br/>args[3]: data. An array that stores the got data.<br/>args[4]: attr_handle. Integer type, attribute handle.<br/>args[5]: short_uuid. Integer type.<br/>args[6]: long_uuid. A 16-byte array that stores long UUID. |
 |    25    |        2         | args[0]: event_id. Server sends notification, and receives notice sent by the peer end.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation. |
-|    63    |        2         | args[0] ：event_id. Completion of the SMP pairing process notification.<br/>args[1] ：status. The operation status. 0 - successful operation; other values - failed operation. |
-|    64    |        5         | args[0] ：event_id. user confirmation of the SMP pairing notification.<br/>args[1] ：status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2] ：connect_id.<br/>args[3] ：pair_mode. Pairing mode, Integer type.<br/>         0 - Pairing failure.<br/>         1 - Legacy Pairing: Just Works, no PIN code is required.<br/>         2 - Legacy Pairing: Passkey Entry output, display PIN code, not need to enter the PIN code.<br/>         3 - Legacy Pairing: Passkey Entry input, need to enter the PIN code.<br/>         4 - Legacy Pairing: OOB, not support.<br/>         5 - Secure Connections Pairing: Just Works, no PIN code is required.<br/>         6 - Secure Connections Pairing: Numeric Comparison,display PIN code, not need to enter the PIN code.<br/>         7 - Secure Connections Pairing: Passkey Entry output, display PIN code, not need to enter the PIN code.<br/>         8 - Secure Connections Pairing: Passkey Entry input, need to enter the PIN code.<br/>         9 - Secure Connections Pairing: OOB, not support.<br/>args[4] ：pin_code. PIN code, Integer type. |
+|    63    |        2         | args[0] :event_id. Completion of the SMP pairing process notification.<br/>args[1] :status. The operation status. 0 - successful operation; other values - failed operation. |
+|    64    |        5         | args[0] :event_id. user confirmation of the SMP pairing notification.<br/>args[1] :status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2] :connect_id.<br/>args[3] :pair_mode. Pairing mode, Integer type.<br/>         0 - Pairing failure.<br/>         1 - Legacy Pairing: Just Works, no PIN code is required.<br/>         2 - Legacy Pairing: Passkey Entry output, display PIN code, not need to enter the PIN code.<br/>         3 - Legacy Pairing: Passkey Entry input, need to enter the PIN code.<br/>         4 - Legacy Pairing: OOB, not support.<br/>         5 - Secure Connections Pairing: Just Works, no PIN code is required.<br/>         6 - Secure Connections Pairing: Numeric Comparison,display PIN code, not need to enter the PIN code.<br/>         7 - Secure Connections Pairing: Passkey Entry output, display PIN code, not need to enter the PIN code.<br/>         8 - Secure Connections Pairing: Passkey Entry input, need to enter the PIN code.<br/>         9 - Secure Connections Pairing: OOB, not support.<br/>args[4] :pin_code. PIN code, Integer type. |
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 def ble_callback(args):
@@ -1449,7 +1449,7 @@ def ble_callback(args):
             print('[callback] ble connect mtu failed.')
             ble.gattStop()
             return
-    elif event_id == 21:  # Server：when the BLE client writes a characteristic value or descriptor, the server gets the notice.
+    elif event_id == 21:  # Server:when the BLE client writes a characteristic value or descriptor, the server gets the notice.
         if status == 0:
             print('[callback] ble recv successful.')
             data_len = args[2]
@@ -1465,7 +1465,7 @@ def ble_callback(args):
             print('[callback] ble recv failed.')
             ble.gattStop()
             return
-    elif event_id == 22:  # Server：when the BLE client reads a characteristic value or descriptor, the server gets the notice.
+    elif event_id == 22:  # Server:when the BLE client reads a characteristic value or descriptor, the server gets the notice.
         if status == 0:
             print('[callback] ble recv read successful.')
             data_len = args[2]
@@ -1500,7 +1500,7 @@ ble.serverRelease()
 
 Releases BLE server resources.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1512,23 +1512,23 @@ ble.setLocalName(code, name)
 
 Sets the BLE name.
 
-**Parameter：**
+**Parameter:**
 
-- `code`- Integer type. Encoding scheme. 0 - UTF8，1 - GBK.
+- `code`- Integer type. Encoding scheme. 0 - UTF8,1 - GBK.
 - `name`- String type. Encoding scheme. BLE name.  The maximum length is 29 bytes.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 >>> ble.setLocalName(0, 'QuecPython-BLE')
 0
 ```
 
-**Note**：
+**Note**:
 
 For BLE, when a device is advertising, if you need the scanning software to discover the name of the advertising device during scanning, it is necessary to include the Bluetooth name in the advertising data or include the device name in the scan response data.
 
@@ -1540,7 +1540,7 @@ ble.setAdvParam(min_adv,max_adv,adv_type,addr_type,channel,filter_policy,discov_
 
 Sets advertising parameters.
 
-**Parameter：**
+**Parameter:**
 
 - See the table below for parameter description:
 
@@ -1556,11 +1556,11 @@ Sets advertising parameters.
 | no_br_edr     | unsigned int | Disables BR/EDR. The default value is 1. Set it to 0 to enable BR/EDR. |
 | enable_adv    | unsigned int | Enables advertising. The default value is 1. Set it to 0 to disable advertising. |
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 def ble_gatt_set_param():
@@ -1589,15 +1589,15 @@ ble.setAdvData(data)
 
 Sets the content of the advertising data.
 
-**Parameter：**
+**Parameter:**
 
 - `data`-Bytearray type. Advertising data, with a maximum length of 31 bytes. The content of the advertising data is in the format of `length+type+data`. A combination of multiple sets of data in this format can be included in a single advertising data. In the example below, there are two sets of data combinations: the first one is "0x02, 0x01, 0x05", where 0x02 indicates that there are two data following it, which are 0x01 and 0x05 respectively (0x01 representing the type and 0x05 representing the specific data); the second set is the BLE name data combination, with the length being the BLE name length plus 1, the type being 0x09, and the specific data being the corresponding encoding value of the name. For the specific meanings of the type values, please refer to the official Bluetooth protocol standard document.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 def ble_gatt_set_data():
@@ -1627,15 +1627,15 @@ ble.setAdvRspData(data)
 
 Sets the scan response data.
 
-**Parameter：**
+**Parameter:**
 
 - `data`- Bytearray type. Scan response data with a maximum length of 31 bytes. The format for the scan response data is the same as that of the advertising data set by the `setAdvData` function.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 def ble_gatt_set_rsp_data():
@@ -1657,7 +1657,7 @@ def ble_gatt_set_rsp_data():
     return 0
 ```
 
-**Note**：
+**Note**:
 
 It is meaningful to set the scan response data only when the client device is in an active scan mode.
 
@@ -1669,7 +1669,7 @@ ble.addService(primary, server_id, uuid_type, uuid_s, uuid_l)
 
 Adds a service.
 
-**Parameter：**
+**Parameter:**
 
 - `primary`- Integer type. Service type. 1 indicates primary service and other values indicate non-primary service.
 - `server_id`- Integer type. Server ID to identify a service.  
@@ -1677,11 +1677,11 @@ Adds a service.
 - `uuid_s`- Integer type. Short UUID with 2 bytes (16 bit). When `uuid_type` is set to 0, the value is 0.
 - `uuid_l`- Bytearray type. Long UUID with 16 bytes (128bit). When `uuid_type` is set to 1, the value is bytearray([0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00]).
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 def ble_gatt_add_service():
@@ -1706,7 +1706,7 @@ ble.addChara(server_id, chara_id, chara_prop, uuid_type, uuid_s, uuid_l)
 
 Adds a characteristic in the service.
 
-**Parameter：**
+**Parameter:**
 
 - `server_id`- Integer type. Server ID to identify a service.
 - `chara_id`- Integer type. Characteristic ID.
@@ -1727,11 +1727,11 @@ Adds a characteristic in the service.
 - `uuid_s`- Integer type. Short UUID with 2 bytes (16 bit). When `uuid_type` is set to 0, the value is 0.
 - `uuid_l`- Bytearray type. Long UUID with 16 bytes (128bit). When `uuid_type` is set to 1, the value is bytearray([0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00]).
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 def ble_gatt_add_characteristic():
@@ -1757,7 +1757,7 @@ ble.addCharaValue(server_id, chara_id, permission, uuid_type, uuid_s, uuid_l, va
 
 Adds a characteristic value in the characteristic.
 
-**Parameter：**
+**Parameter:**
 
 - `server_id`- Integer type. Server ID to identify a service.
 - `chara_id`- Integer type. Characteristic ID. 
@@ -1781,11 +1781,11 @@ Adds a characteristic value in the characteristic.
 - `uuid_l`- Bytearray type. Long UUID with 16 bytes (128bit). When `uuid_type` is set to 1, the value is bytearray([0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00]).
 - `value`- Bytearray type. Characteristic value data.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 def ble_gatt_add_characteristic_value():
@@ -1815,14 +1815,14 @@ ble.changeCharaValue(server_id, chara_id, value)
 
 Changes characteristic value.
 
-**Parameter：**
+**Parameter:**
 
 - `server_id`- Integer type. Server ID to identify a service.
 - `chara_id`- Integer type. Characteristic ID. 
 
 - `value`- Bytearray type. Characteristic value data.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1834,7 +1834,7 @@ ble.addCharaDesc(server_id, chara_id, permission, uuid_type, uuid_s, uuid_l, val
 
 Adds a characteristic description in the characteristic. Note that the characteristic description and the characteristic value share the same characteristic. 
 
-**Parameter：**
+**Parameter:**
 
 - `server_id`- Integer type. Server ID to identify a service.
 - `chara_id`- Integer type. Characteristic ID. 
@@ -1857,11 +1857,11 @@ Adds a characteristic description in the characteristic. Note that the character
 - `uuid_s`- Integer type. Short UUID with 2 bytes (16 bit). When `uuid_type` is set to 0, the value is 0.
 - `uuid_l`- Bytearray type. Long UUID with 16 bytes (128bit). When `uuid_type` is set to 1, the value is bytearray([0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00]).
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 def ble_gatt_add_characteristic_desc():
@@ -1889,12 +1889,12 @@ ble.addOrClearService(option, mode)
 
 Adds all the service information that has been added to the module, or clears all the service information that has been added in the module.
 
-**Parameter：**
+**Parameter:**
 
 - `option`- Integer type. Operation type. 0 - Clear all services; 1 - Add all services.
 - `mode`- Integer type. Whether to keep the default system GAP and GATT service.  0 - Delete; 1 - Keep.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1906,13 +1906,13 @@ ble.sendNotification(connect_id, attr_handle, value)
 
 Sends notification.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. Connection ID. 
 - `attr_handle`- Integer type. Attribute handle.
 - `value`- Bytearray type. The data to be sent. The maximum length is MTU.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1924,13 +1924,13 @@ ble.sendIndication(connect_id, attr_handle, value)
 
 Sends indication.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. Connection ID. 
 - `attr_handle`- Integer type. Attribute handle.
 - `value`- Bytearray type. The data to be sent. The maximum length is MTU.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1942,7 +1942,7 @@ ble.advStart()
 
 Starts advertising.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1954,7 +1954,7 @@ ble.advStop()
 
 Stops advertising.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1968,7 +1968,7 @@ ble.clientInit(user_cb)
 
 Initializes BLE Client and registers a callback function.
 
-**Parameter：**
+**Parameter:**
 
 - `user_cb`- Function type. Callback function. The meaning of the callback function parameters: `args[0]` is fixed to represent event_id; `args[1]` is fixed to represent the status, `0` indicating successful execution and non-`0` indicating failed execution. The number of callback function parameters is not fixed at two, but depends on the first parameter `args[0]`. The following table lists the number of parameters and explanations for different event IDs.
 
@@ -1978,7 +1978,7 @@ Initializes BLE Client and registers a callback function.
 |    1     |        2         | args[0]: event_id. Stops BT/BLE.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation. |
 |    16    |        4         | args[0]: event_id. Connects BLE.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: connect_id.<br/>args[3]: addr. BT/BLE address in bytearray type. |
 |    17    |        4         | args[0]: event_id. Disconnects BLE.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: connect_id.<br/>args[3]: addr. BT/BLE address in bytearray type. |
-|    18    |        7         | args[0]: event_id. BLE update connection parameter.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: connect_id.<br/>args[3]: max_interval. Maximum interval. Interval: 1.25 ms. Range: 6–3200. Time range: 7.5 ms–4 s.<br/>args[4]: min_interval. Minimum interval. Interval: 1.25 ms. Range: 6–3200. Time range: 7.5 ms–4 s.<br/>args[5]: latency. The time at which the slave ignored the connection status event. It should meet the following condition:（1+latecy)\*max_interval\*2\*1.25<timeout\*10<br/>args[6]: timeout. Disconnect if there is no interaction during the timeout. Interval: 10ms，Range: 10–3200 ms. Time range: 100 ms–32 s. |
+|    18    |        7         | args[0]: event_id. BLE update connection parameter.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: connect_id.<br/>args[3]: max_interval. Maximum interval. Interval: 1.25 ms. Range: 6–3200. Time range: 7.5 ms–4 s.<br/>args[4]: min_interval. Minimum interval. Interval: 1.25 ms. Range: 6–3200. Time range: 7.5 ms–4 s.<br/>args[5]: latency. The time at which the slave ignored the connection status event. It should meet the following condition:(1+latecy)\*max_interval\*2\*1.25<timeout\*10<br/>args[6]: timeout. Disconnect if there is no interaction during the timeout. Interval: 10ms,Range: 10–3200 ms. Time range: 100 ms–32 s. |
 |    19    |        9         | args[0]: event_id. BLE scan report.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: event_type.<br/>args[3]: The name of the scanned device.<br/>args[4]: Device address type.<br/>args[5]: Device address in bytearray type.<br/>args[6]: rssi. Signal strength.<br/>args[7]: data_len. The length of the raw data scanned.<br/>args[8]: data. The raw data scanned. |
 |    20    |        4         | args[0]: event_id. BLE connection MTU.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: handle.<br/>args[3]: MTU value. |
 |    23    |        4         | args[0]: event_id. Client receives notification.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: data_len. Data length.<br/>args[3]: data. Raw data containing handle and other data. The format and description of the raw data is described in the example at the beginning. |
@@ -1995,10 +1995,10 @@ Initializes BLE Client and registers a callback function.
 |    35    |        2         | args[0]: event_id. Writes characteristic descriptor.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation. |
 |    36    |        4         | args[0]: event_id. Reads characteristic descriptor.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: data_len. Data length.<br/>args[3]: data. Raw data. |
 |    37    |        3         | args[0]: event_id. Attribute error.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: errcode. Error code. |
-|    63    |        2         | args[0] ：event_id. Completion of the SMP pairing process notification.<br/>args[1] ：status. The operation status. 0 - successful operation; other values - failed operation. |
-|    64    |        5         | args[0] ：event_id. user confirmation of the SMP pairing notification.<br/>args[1] ：status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2] ：connect_id.<br/>args[3] ：pair_mode. Pairing mode, Integer type.<br/>         0 - Pairing failure.<br/>         1 - Legacy Pairing: Just Works, no PIN code is required.<br/>         2 - Legacy Pairing: Passkey Entry output, display PIN code, not need to enter the PIN code.<br/>         3 - Legacy Pairing: Passkey Entry input, need to enter the PIN code.<br/>         4 - Legacy Pairing: OOB, not support.<br/>         5 - Secure Connections Pairing: Just Works, no PIN code is required.<br/>         6 - Secure Connections Pairing: Numeric Comparison,display PIN code, not need to enter the PIN code.<br/>         7 - Secure Connections Pairing: Passkey Entry output, display PIN code, not need to enter the PIN code.<br/>         8 - Secure Connections Pairing: Passkey Entry input, need to enter the PIN code.<br/>         9 - Secure Connections Pairing: OOB, not support.<br/>args[4] ：pin_code. PIN code, Integer type. |
+|    63    |        2         | args[0] :event_id. Completion of the SMP pairing process notification.<br/>args[1] :status. The operation status. 0 - successful operation; other values - failed operation. |
+|    64    |        5         | args[0] :event_id. user confirmation of the SMP pairing notification.<br/>args[1] :status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2] :connect_id.<br/>args[3] :pair_mode. Pairing mode, Integer type.<br/>         0 - Pairing failure.<br/>         1 - Legacy Pairing: Just Works, no PIN code is required.<br/>         2 - Legacy Pairing: Passkey Entry output, display PIN code, not need to enter the PIN code.<br/>         3 - Legacy Pairing: Passkey Entry input, need to enter the PIN code.<br/>         4 - Legacy Pairing: OOB, not support.<br/>         5 - Secure Connections Pairing: Just Works, no PIN code is required.<br/>         6 - Secure Connections Pairing: Numeric Comparison,display PIN code, not need to enter the PIN code.<br/>         7 - Secure Connections Pairing: Passkey Entry output, display PIN code, not need to enter the PIN code.<br/>         8 - Secure Connections Pairing: Passkey Entry input, need to enter the PIN code.<br/>         9 - Secure Connections Pairing: OOB, not support.<br/>args[4] :pin_code. PIN code, Integer type. |
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2010,7 +2010,7 @@ ble.clientRelease()
 
 Releases BLE client resources.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2022,7 +2022,7 @@ ble.setScanParam(scan_mode, interval, scan_window, filter_policy, addr_type)
 
 Sets the scan parameters.
 
-**Parameter：**
+**Parameter:**
 
 - `scan_mode`- Integer type. Scan mode. `0` indicates passive scanning and `1` indicating active scanning. Default value: `1`.
 - `interval`- Integer type. Scan interval. Range: 0x0004–0x4000. Time interval = `interval` \* 0.625. Unit: ms.
@@ -2030,11 +2030,11 @@ Sets the scan parameters.
 - `filter_policy`- Integer type. Scan filter policy. Default value: `0`. `0` - Allow all advertisement packets except directed advertising packets not addressed to this device. `1` - Allow only advertisement packets from devices where the advertiser’s address is in the Whitelist. and directed advertising packets which are not addressed for this device shall be ignored. `2` - Allow all undirected advertisement packets, and directed advertising packets where the initiator address is a resolvable private address, and directed advertising packets addressed to this device. `3` - Allow all advertisement packets from devices where the advertiser’s address is in the Whitelist, and directed advertising packets where the initiator address is a resolvable private address, and directed advertising packets addressed to this device.
 - `addr_type`- Integer type. Local address type. 0 - Public address; 1 - Random address.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Note**：
+**Note**:
 
 The `scan_window` should not be greater than the `interval`. If they are equal, it indicates continuous scanning, and the BLE controller will run continuously, occupying system resources and preventing other tasks from being executed. Therefore, continuous scanning is not allowed. It is also not recommended to set the time interval too short, because more frequent scanning consumes more power.
 
@@ -2046,7 +2046,7 @@ ble.scanStart()
 
 Starts scanning.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2058,7 +2058,7 @@ ble.scanStop()
 
 Stops scanning.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2070,11 +2070,11 @@ ble.setScanFilter(act)
 
 Enables or disables scan filtering. If enabled, only one advertising data packet from the same device will be reported during the scan; if disabled, all advertising data packets from the same device will be reported.
 
-**Parameter：**
+**Parameter:**
 
 - `act`-Integer type. Controls whether to enable scan filtering. `0` - Disable; `1` - Enable. Default value: 1.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2086,12 +2086,12 @@ ble.connect(addr_type, addr)
 
 Connects the device according to the specified device address.
 
-**Parameter：**
+**Parameter:**
 
 - `addr_type`- Integer type. Address type. 0 - Public address; 1 - Random address.
 - `addr`- Bytearray type. BLE address. Size: 6 bytes.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2103,11 +2103,11 @@ ble.cancelConnect(addr)
 
 Cancels the connection that is being established.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. BLE address. Size: 6 bytes.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2119,11 +2119,11 @@ ble.disconnect(connect_id)
 
 Disconnects the connection that has been established.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2135,11 +2135,11 @@ ble.discoverAllService(connect_id)
 
 Discovers all services. 
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2151,14 +2151,14 @@ ble.discoverByUUID(connect_id, uuid_type, uuid_s, uuid_l)
 
 Discovers the services of specified UUID.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id` - Integer type. The connection ID obtained when the connection was established.
 - `uuid_type` - Integer type. UUID type. `0` - Long UUID (128 bit); `1` - Short UUID (16 bit)
 - `uuid_s` - Integer type. Short UUID, 2 bytes (16 bit). When `uuid_type` is set to 0, the `uuid_s` is 0.
 - `uuid_l` - Bytearray type. Long UUID, 16 bytes (128 bit).  When `uuid_type` is set to 1, the `uuid_l` is bytearray ([0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00]).
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2170,13 +2170,13 @@ ble.discoverAllIncludes(connect_id, start_handle, end_handle)
 
 Discovers all includes. The `start_handle` and `end_handle` should be in the same service.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id` - Integer type. The connection ID obtained when the connection was established.
 - `start_handle`- Integer type. Start handle. Start discovering includes from this handle.
 - `end_handle`- Integer type. End handle. Stop discovering includes from this handle.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2188,13 +2188,13 @@ ble.discoverAllChara(connect_id, start_handle, end_handle)
 
 Discovers all characteristics. The `start_handle` and `end_handle` should be in the same service.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 - `start_handle`- Integer type. Start handle. Start discovering characteristics from this handle.
 - `end_handle`- Integer type. End handle. Stop discovering characteristics from this handle.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2206,13 +2206,13 @@ ble.discoverAllCharaDesc(connect_id, start_handle, end_handle)
 
 Discovers all characteristic descriptions. The `start_handle` and `end_handle` should be in the same service. 
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 - `start_handle`- Integer type. Start handle. Start discovering characteristic descriptions from this handle.
 - `end_handle`- Integer type. End handle. This Stop discovering characteristic descriptions from this handle.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2224,7 +2224,7 @@ ble.readCharaByUUID(connect_id, start_handle, end_handle, uuid_type, uuid_s, uui
 
 Reads the characteristic value of specified UUID. The `start_handle` and `end_handle` must contain a characteristic value handle. 
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. Connection ID. The connection ID obtained when the connection was established.
 - `start_handle`- Integer type. Start handle. The `start_handle` and `end_handle` should be in the same service.
@@ -2233,7 +2233,7 @@ Reads the characteristic value of specified UUID. The `start_handle` and `end_ha
 - `uuid_s`- Integer type. Short UUID, 2 bytes (16 bit). When  `uuid_type` is set to 0, the `uuid_s` is 0.
 - `uuid_l`- Bytearray type. Long UUID, 16 bytes (128 bit).  When `uuid_type` is set to 1, the `uuid_l` is bytearray ([0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00]).
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2245,14 +2245,14 @@ ble.readCharaByHandle(connect_id, handle, offset, is_long)
 
 Reads the characteristic value of specified handle.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 - `handle`- Integer type. Characteristic value handle.
 - `offset`- Integer type. Offset.
 - `is_long`- Integer type. Long characteristic value flag. `0` indicates short characteristic value which can be finished reading at one time; `1` indicates long characteristic value which needs to be read by multiple times.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2264,13 +2264,13 @@ ble.readCharaDesc(connect_id, handle, is_long)
 
 Reads the characteristic description.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 - `handle`- Integer type. Characteristic value handle.
 - `is_long`- Integer type. Long characteristic value flag. `0` indicates short characteristic value which can be finished reading at one time;`1` indicates long characteristic value which needs to be read by multiple times.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2282,7 +2282,7 @@ ble.writeChara(connect_id, handle, offset, is_long, data)
 
 Writes the characteristic value with peer response.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 - `handle`- Integer type. Characteristic value handle.
@@ -2290,7 +2290,7 @@ Writes the characteristic value with peer response.
 - `is_long`- Integer type. Long characteristic value flag. `0` indicates short characteristic value which can be finished reading at one time;  `1` indicates long characteristic value which needs to be read by multiple times.
 - `data`- Bytearray type. Characteristic value data.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2302,13 +2302,13 @@ ble.writeCharaNoRsp(connect_id, handle, data)
 
 Writes the characteristic value without peer response.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 - `handle`- Integer type. Characteristic value handle.
 - `data`- Bytearray type. Characteristic value data.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2320,13 +2320,13 @@ ble.writeCharaDesc(connect_id, handle, data)
 
 Writes the characteristic description.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 - `handle`- Integer type. Characteristic description handle.
 - `data`- Bytearray type. Characteristic description data.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -2341,7 +2341,7 @@ Send MTU exchange request. The MTU exchange request should be initiated by the c
 **Parameter:**
 
 - `connect_id`-Integer type. The connection ID obtained when the connection was established.
-- `mtu_size`-MTU size。
+- `mtu_size`-MTU size.
 
 **Return Value:**
 
@@ -2359,7 +2359,7 @@ ble.smpSetConfig(io_cap, auth_req, passkey, timeout)
 
 config the pairing capabilities.
 
-**Parameter：**
+**Parameter:**
 
 * `io_cap`-Integer type. Device input and output capabilities. Default value is 3.
 
@@ -2381,7 +2381,7 @@ config the pairing capabilities.
 - `passkey`-Integer type. The PIN code displayed during the pairing process. Default value: 123456.
 - `timeout`-Integer type. Pairing timeout time, the unit is 100ms. Default value: 160.
 
-**Return Value：**
+**Return Value:**
 
 * `0`- Successful execution; `-1`- Failed execution.
 
@@ -2417,7 +2417,7 @@ ble.smpGetConfig(io_cap, auth_req, passkey, timeout)
 
 query the pairing capabilities. 
 
-**Return Value：**
+**Return Value:**
 
 `-1`- Failed execution; returns the following value when successful execution.
 
@@ -2449,11 +2449,11 @@ ble.smpStartPair(connect_id)
 
 Start the BLE SMP pairing process. SMP pairing is initiated by the client, and the server can notify the client to initiate SMP pairing requests.
 
-**Parameter：**
+**Parameter:**
 
 - `connect_id`- Integer type. The connection ID obtained when the connection was established.
 
-**Return Value：**
+**Return Value:**
 
 `0`- Successful execution; `-1`- Failed execution.
 
@@ -2465,7 +2465,7 @@ ble.smpUserConfirm(connect_id, pair_operation, pin)
 
 Confirm pairing. Whether to accept the pairing request.
 
-**Parameter：**
+**Parameter:**
 
 * `connect_id`-Integer type. The connection ID obtained when the connection was established.
 
@@ -2479,7 +2479,7 @@ Confirm pairing. Whether to accept the pairing request.
 
 - `pin`- Integer type. PIN code.
 
-**Return Value：**
+**Return Value:**
 
 `0`- Successful execution; `-1`- Failed execution.
 
@@ -2491,7 +2491,7 @@ ble.smpGetPairedDevInfo()
 
 Get paired device information.
 
-**Return Value：**
+**Return Value:**
 
 `0`- Successful execution; `-1`- Failed execution.
 
@@ -2505,11 +2505,11 @@ ble.smpRemovePairedDev(addr)
 
 Delete the specified paired device information.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- bytearray type. BLE address of the device to be deleted. (size: 6 bytes)
 
-**Return Value：**
+**Return Value:**
 
 `0`- Successful execution; `-1`- Failed execution.
 
@@ -2521,7 +2521,7 @@ ble.smpCleanPairedDev()
 
 Delete all paired device information.
 
-**Return Value：**
+**Return Value:**
 
 `0`- Successful execution; `-1`- Failed execution.
 

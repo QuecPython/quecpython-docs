@@ -2,7 +2,7 @@
 
 ## Scenario Description
 
-It is available to build one LED classification via QuecPython, which is capable to switch on/off and toggle　LED. This design makes the modularized and extensible LED manipulation.
+It is available to build one LED classification via QuecPython, which is capable to switch on/off and toggle LED. This design makes the modularized and extensible LED manipulation.
 
 ## Design
 

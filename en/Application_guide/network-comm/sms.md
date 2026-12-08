@@ -36,7 +36,7 @@ The implementation of SMS functionality can be divided into three categories:
 
 * SMS Over SGs, also known as NAS SMS: It requires SIM card support for joint registration of 2G/3G/4G. In this type of SMS, the SMS messages from the UE to the base station are transmitted through the NAS messages of LTE. After reaching the core network, the core network connects to the MSC network element of the 2G/3G network through the SGs interface, and the MSC forwards the message to the target device.
 
-* SMS Over IMS， IMS (VOLTE) SMS，SMS messages are transmitted through the LTE network and require module support for VOLTE and successful IMS registration.
+* SMS Over IMS, IMS (VOLTE) SMS,SMS messages are transmitted through the LTE network and require module support for VOLTE and successful IMS registration.
 
 #### 2G/3G Network Architecture
 
@@ -813,19 +813,19 @@ class QuecSMS():
     
     def sms_get_message_info(self,index):
         """
-        ：param index    ：SMS index value
-        ：tyoe  index    ：integer
+        :param index    :SMS index value
+        :tyoe  index    :integer
         
-        ：return         ：tuple type
-        Tuple content：
-        （message_ref，message_total_num，message_seq，sub_message_data，pdu_tye，sub_message_len）
+        :return         :tuple type
+        Tuple content:
+        (message_ref,message_total_num,message_seq,sub_message_data,pdu_tye,sub_message_len)
         
-        ：message_ref        ：SMS reference identifier, the same identifier indicates the same SMS
-        ：message_total_num  ：The total number of long messages for this SMS
-        ：message_seq        ：The sequence number of this message in the long message
-        ：sub_message_data   ：The content of this message
-        ：pdu_tye            ：PDU type, bit 6 indicates whether the user message header is included, required for long messages
-        ：sub_message_len    ：The length of the content of this message
+        :message_ref        :SMS reference identifier, the same identifier indicates the same SMS
+        :message_total_num  :The total number of long messages for this SMS
+        :message_seq        :The sequence number of this message in the long message
+        :sub_message_data   :The content of this message
+        :pdu_tye            :PDU type, bit 6 indicates whether the user message header is included, required for long messages
+        :sub_message_len    :The length of the content of this message
         
         """
         message0=self.sms.searchPduMsg(index)

@@ -23,7 +23,7 @@ Accesses generic SIM features to send CSIM commands and interact with SIM cards.
 
 **Return Value**
 
-A tuple `(len，data)` - Successful execution
+A tuple `(len,data)` - Successful execution
 
 `len` - Integer type. Length of `data`.
 

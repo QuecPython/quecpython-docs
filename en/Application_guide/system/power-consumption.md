@@ -17,7 +17,7 @@ Cellular communication modules support multiple power modes, each with different
 
 |                      | ECX00U   | ECX00G  | ECX00N        | ECX00M        | ECX00E  | BG95                | EC21          |
 | :------------------- | -------- | ------- | ------------- | ------------- | ------- | ------------------- | ------------- |
-| IDLE（LTE FDD@64ms） | 12.34 mA | 10.1 mA | 17.36 mA      | 16.72 mA      | 4 mA    | 18.9 mA(catm@128ms) | 16.9 mA       |
+| IDLE(LTE FDD@64ms) | 12.34 mA | 10.1 mA | 17.36 mA      | 16.72 mA      | 4 mA    | 18.9 mA(catm@128ms) | 16.9 mA       |
 | SLEEP(LTE FDD@64ms)  | 2.05mA   | 1.99 mA | 1.64 mA       | 1.37 mA       | 0.64 mA | 1.89 mA(catm@128ms) | 2.74 mA       |
 | SLEEP(CFUN0)         | 1.29mA   | 1.03 mA | 0.96 mA       | 0.8 mA        | 60 μA   | 0.575mA             | 1.00 mA       |
 | PSM                  | 15 μA    | 15 μA   | Not supported | Not supported | 5 μA    | 5.10 μA             | Not supported |

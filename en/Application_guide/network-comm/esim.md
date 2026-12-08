@@ -407,7 +407,7 @@ To solve the above problems, the user application example is as follows:
 try:
     from sim import esim
 except Exception as e:
-    print("this version no this modles")
+    print("this version no this modules")
 import utime
 import checkNet
 import _thread
@@ -526,5 +526,5 @@ If you are unable to access the internet after successfully downloading and inst
 
 ### "eSIM card not inserted" error message
 
-Please refer to the QuecPython official website wiki for cellular wireless card [Handle Network Exceptions](nic/cellular/exception-handling.md#Handle-Network-Exceptions-at-Startup).
+Please refer to the QuecPython official website wiki for cellular wireless card [Handle Network Exceptions](nic/cellular/exception-handling.md#Handle-Network-Exceptions).
 

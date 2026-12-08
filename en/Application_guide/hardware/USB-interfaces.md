@@ -95,7 +95,7 @@ For detailed installation instructions, please refer to the [Quick Start Guide](
 
 The specific support for each platform is as follows:
 
-#### UNISOC8910 Platform（EC200U、EC600U、EG912U、EG915U）
+#### UNISOC8910 Platform(EC200U,EC600U,EG912U,EG915U)
 
 * Quectel Modem: this port is mainly used for ppp dialing and can also be used to send AT. However, it is generally not used to send AT, but a dedicated AT port is used instead. 
 * Quectel USB AP Log Port: this port is used to grab AP Log. 
@@ -105,7 +105,7 @@ The specific support for each platform is as follows:
 * Quectel USB MOS Port: this port is reserved. 
 * Quectel USB REPL Port: for QuecPython firmware, this port is the REPL port of python, through which users can execute some python code.
 
-#### UNISOC8850 Platform（EC600G、EC800G）
+#### UNISOC8850 Platform(EC600G,EC800G)
 
 * Quectel USB AT Port: this port is used to send AT instructions. 
 * Quectel USB CP Port: this port is used to grab CP Log. 
@@ -113,13 +113,13 @@ The specific support for each platform is as follows:
 * Quectel USB DIAG Port: this port is used to grab AP Log. 
 * Quectel USB REPL Port: for QuecPython firmware, this port is the REPL port of python, through which users can execute some python code.
 
-#### Qualcomm Platform（BG95_XX、BG600L）
+#### Qualcomm Platform(BG95_XX,BG600L)
 
 * Quectel USB DM Port: this port is the output port of AP and CP log. 
 * Quectel USB Modem: this port can be used to send AT instructions. 
 * Quectel USB REPL Port: for QuecPython firmware, this port is the REPL port of python, through which users can execute some python code.
 
-#### EIGEN Platform（EC600E、EC600E）
+#### EIGEN Platform(EC600E,EC600E)
 
 * Quectel USB AT Port: this port is used to send AT instructions and is a dedicated AT port. 
 * Quectel USB Diag Port: this port is used for crawling AP/CP log and exporting dump files. 

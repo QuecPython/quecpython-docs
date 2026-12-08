@@ -115,12 +115,12 @@ dataCall.getPDPContext(profileID)
 
 Gets the relevant information of the PDP context for the specified `profileID`.
 
-**Parameter：**
+**Parameter:**
 
 - `profileID` - Integer value. PDP context ID. Range: 1–3.
 
 
-**Return Value：**
+**Return Value:**
 
 Returns `-1` for failed execution and returns a tuple containing PDP context information for successful execution. The format of the tuple is as follows:
 
@@ -154,7 +154,7 @@ dataCall.setAutoActivate(profileID, enable)
 
 Sets whether the PDP context for the specified `profileID` is automatically activated during startup.
 
-**Parameter：**
+**Parameter:**
 
 - `profileID` - Integer value. PDP context ID. Range: 1–3.
 
@@ -190,7 +190,7 @@ dataCall.setAutoConnect(profileID, enable)
 
 Enables or disables the automatic reconnection feature for the specified `profileID`. Automatic reconnection feature refers to the behavior of the module to automatically reconnect when the module disconnects from the network due to abnormal network conditions, poor signal, or other exceptional scenarios, and the network conditions return to normal.
 
-**Parameter：**
+**Parameter:**
 
 - `profileID` - Integer value. PDP context ID. Range: 1–3.
 
@@ -226,7 +226,7 @@ dataCall.setDNSServer(profileID, simID, priDNS, secDNS)
 
 Sets the DNS server address. After establishing the cellular network channel successfully, the module will automatically obtain the DNS server address, and generally it is unnecessary to reconfigure it. If the DNS server address automatically obtained by the module is unavailable, you can reconfigure it with this method.
 
-**Parameter：**
+**Parameter:**
 
 - `profileID` - Integer value. PDP context ID. Range: 1–3.
 
@@ -236,7 +236,7 @@ Sets the DNS server address. After establishing the cellular network channel suc
 
 - `secDNS` - String type. Secondary DNS server address.
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution;  `-1` - Failed execution.
 
@@ -268,7 +268,7 @@ dataCall.setCallback(fun)
 
 Registers a callback function. When the network status changes, such as when the network is disconnected or the reconnection is successful, this callback function will be triggered to inform the user of the network status.
 
-**Parameter：**
+**Parameter:**
 
 * `fun` - The name of the callback function. The format and parameters of the callback function is described as follows:
 
@@ -282,7 +282,7 @@ def netCallback(args):
 | args[0]   | Integer | PDP context ID, indicating which PDP network state has changed |
 | args[1]   | Integer | Network status. 0 means the network is disconnected and 1 means the network is connected |
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution;  `-1` - Failed execution.
 
@@ -321,12 +321,12 @@ dataCall.activate(profileID)
 
 Activates the PDP context specified by `profileID`.
 
-**Parameter：**
+**Parameter:**
 
 - `profileID` - Integer value. PDP context ID. Range: 1–3.
 
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution;  `-1` - Failed execution.
 
@@ -360,11 +360,11 @@ dataCall.deactivate(profileID)
 
 Deactivates the PDP context specified by `profileID`.
 
-**Parameter：**
+**Parameter:**
 
 - `profileID` - Integer value. PDP context ID. Range: 1–3.
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution;  `-1` - Failed execution.
 
@@ -384,7 +384,7 @@ dataCall.getInfo(profileID, ipType)
 
 Gets cellular network channel establishment information, including establishment status, IP address, DNS server address, etc.
 
-**Parameter：**
+**Parameter:**
 
 - `profileID` - Integer value. PDP context ID. Range: 1–3.
 - `ipType` - Integer type. IP protocol type. The value range is as follows:
@@ -395,7 +395,7 @@ Gets cellular network channel establishment information, including establishment
 | 1     | IPv6          |
 | 2     | IPv4 and IPv6 |
 
-**Return Value：**
+**Return Value:**
 
 Returns `-1`  for failed execution and returns a tuple containing establishment information for successful execution. See the following description:
 

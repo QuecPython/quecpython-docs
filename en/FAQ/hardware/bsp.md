@@ -42,7 +42,7 @@ Before script control: Before executing script,  the level state of the GPIO pin
 
 Script control stage: Once the script starts to set the GPIO, the level status of the pin will be changed according to the relevant codes and instructions in the script. Moreover, according to the specific script logic and requirements, it is available to change the pin level via controlling the input and output direction of the GPIO and writing high or low level. 
 
-### **How to query the quantity of BSP peripheral resources in module？**
+### **How to query the quantity of BSP peripheral resources in module?**
 
 Check the Chapter [machine](../../api_reference/peripherals/machine/README.md) in wiki under the official website documentation center, including pins. This chapter includes an introduction to peripheral resources like interrupt serial ports.
 

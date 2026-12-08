@@ -1,5 +1,5 @@
-# ujson - JOSN Encoding and Decoding
-`ujson` module realizes the convertion between the Python data object and the JSON data format, and subsets of the corresponding CPython module. See CPython file [json](https://docs.python.org/3.5/library/json.html#module-json) for more detailed information.
+# ujson - JSON Encoding and Decoding
+`ujson` module realizes the conversion between the Python data object and the JSON data format, and subsets of the corresponding CPython module. See CPython file [json](https://docs.python.org/3.5/library/json.html#module-json) for more detailed information.
 
 
 ## Encoding JSON Data

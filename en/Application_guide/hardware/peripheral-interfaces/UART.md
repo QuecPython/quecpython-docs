@@ -199,21 +199,21 @@ Moreover, if the CPU owns certain cache and the DMA transmission speed is adequa
 
 Operating process 
 
-1. **Inquiry and Authorize**：
+1. **Inquiry and Authorize**:
    - When a peripheral such as hard disk controller shall exchange data with memory, it will deliver one DMA request (DRQ as well) to DMA controller. 
    - Once the request is received by DMA controller, it will execute data transmission when the system bus is in idle state. 
    - Once prepared, the DMA controller will send a DMA Grant (DACK) to CPU, which will make the CPU paused after the current command is executed and release bus control. 
-2. **Data transmission**：
+2. **Data transmission**:
    - The DMA controller will take charge bus and carry out data transmission. It can transmit in single byte or a patch of data in accordance with actual setting. 
    - The DMA controller will update source and target addresses and count the bytes that still need to be transmitted. 
    - In stage of data transmission, the CPU will be inactive or "isolated" since it does not take part in it. 
-3. **Accomplished transmission**：
+3. **Accomplished transmission**:
    - Once all data has been transmitted by DMA controller, it will delete DMA Grant signal. 
    - The DMA controller will transmit one interrupt signal (Under the circumstance that it has been set) to CPU to notify that the data transmission is accomplished. Therefore, the CPU can retrieve to process data or execute other tasks. 
-4. **Interrupt service**：
+4. **Interrupt service**:
    - If the interrupt that has been implemented in DMA is enabled, the CPU will receive one interrupt request after the data transmission is done. 
    - The CPU will call corresponding interrupt service routine (ISR) to process tasks after transmission such as post-data processing, error checking and so on. 
-5. **Reset and prepare next DMA**：
+5. **Reset and prepare next DMA**:
    - The DMA controller will reset its state and prepare responding next DMA request. 
 
 ## Characteristic and Application
@@ -226,7 +226,7 @@ Characteristics
 4. **Reliability**: Although it is not equipped with BF (Bug Fix) in UART, the Parity check is capable to detect error to some extent. 
 5. **Limitation**: To some extent, the UART communication speed is restricted. In addition, the faster communication speed, the more error will occur as well. Meanwhile, it is also demanded in distance. For long distance, the RS-422 and RS-485 will be used probably. 
 
-Application：
+Application:
 
 1. **Embedded system** : The UART will be widely used in micro-controllers or other lower HW devices such as sensor, SD card and GPS module. 
 
@@ -546,7 +546,7 @@ def main():
         try:
             read_size = gnss_obj.read_gnss_data()
         except Exception:
-            print('Data exception and decryption error！')
+            print('Data exception and decryption error!')
             data = gnss_obj.getOriginalData()
             print('===============================================')
             print(data)
@@ -607,7 +607,7 @@ For specific, please refer to [HLW8110 Datasheet](https://github.com/QuecPython/
 
 For raw codes, please refer to [hlw8110.py](https://github.com/QuecPython/QuecPython_lib_bundles/blob/master/libraries/power_meter_chips/HLW8110/hlw8110.py)
 
-HLW8110 Description：
+HLW8110 Description:
 
 - Targeted to single-phase application, the HLW8110 is a high precision power metering IC with CMOS. 
 - It can measure line voltage and current, and calculate active power. Additionally, it can measure apparent power and Power Factor. 
@@ -624,19 +624,19 @@ Typical Application
 
 Operating procedure 
 
-1. **Analog measurement**：
+1. **Analog measurement**:
    
    The HLW8110 will connect with external current sensor and voltage sampling circuit to acquire the analog signal of current and voltage. 
    
-2. **Analog to Digital channel**：
+2. **Analog to Digital channel**:
    The analog signal will be converted into digital signal via ADC. 
 
-3. **Digital process**：
+3. **Digital process**:
    
 
 The inner chip will process the digital signal converted by ADC and calculate the active power, reactive power and Power Factor. 
 
-4. **Output**：
+4. **Output**:
 
    The HLW8110 will provide pulse output related to measured parameter via specialized output pin. In addition, these pulses can be read by external micro-controller and processed further. 
 
@@ -649,7 +649,7 @@ The UART communication format of HLW8110 is as follows:
 - UART command register is the same as SPI, and it's also an 8 bit wide register. For the read-write operation, the command register bit7 is used to determine whether the type of data  transmission operation is read operation or write operation. For special command operations,  bit7-0 of the command register is fixed to 0xEA. 
 - UART data transmission of HLW8110: Read operation is sent by slave and  write operation is sent by host. If the register address corresponds to a multi-byte register, the highest valid byte is passed first. 
 - UART data verification mode of HLW8110: read operation is sent by slave and write operation is sent by host. 
-- Calculating methods of calibration data are as follows: Check data Cdata [7:0] = A5 + CMD [7:0] + DATAn [7:0] +... + DATA1 [7:0], which adds  CMD and data, discards carry, and the final result is reversed bit by bit.
+- Calculating methods of calibration data are as follows: Check data Cdata [7:0] = A5 + CMD [7:0] + DATAn [7:0] +.. + DATA1 [7:0], which adds  CMD and data, discards carry, and the final result is reversed bit by bit.
 
 | Command name               | Command Register             | Data  | Description                                                  |
 | -------------------------- | ---------------------------- | ----- | ------------------------------------------------------------ |
@@ -679,8 +679,8 @@ class Hlw8110_uart(Hlw8110):
         '''
         Read register 
         :param reg: Register to be read
-        :return: Success：Read data 
-                 Failure：Empty list 
+        :return: Success:Read data 
+                 Failure:Empty list 
         '''
         #Transmit bytes of reading commands 
         self.uart.write(bytearray([0xA5, reg]))
@@ -705,7 +705,7 @@ class Hlw8110_uart(Hlw8110):
         Write register 
         :param cmd: Command to be written 
         :param w_data: Data to be written, the list or tuple with a length of 2 
-        :return: 0：Success 
+        :return: 0:Success 
         '''
         cmd = reg | 0x80        #{1[bit7],REG_ADR[bit6:bit0]}
         #Enable write operation 0xA5 0xEA 0XE5  Verify 
@@ -727,7 +727,7 @@ class Hlw8110_uart(Hlw8110):
 
 
 
-Read current：
+Read current:
 
 Read register 0x70: Get current RMS  Conversion Coefficient
 
@@ -737,8 +737,8 @@ Read register 0x2A: Get Channel A current RMS
 def read_i(self):
 	'''
 	Read current RMS register and current RMS conversion coefficient. The specific current is relevant to the connected circuit, it is not necessary to calculate in this interface.
-	:return: measure normally：(current RMS register and current RMS conversion coefficient)
-			No valid data：(0,0)  
+	:return: measure normally:(current RMS register and current RMS conversion coefficient)
+			No valid data:(0,0)  
 	'''
 	#Alternating current or Direct current 
 	cur_type = self._child.read_reg(self.EMUCON_REG)
@@ -782,8 +782,8 @@ Read register 0x26: Get voltage RMS
 def read_u(self):
 	'''
 	Read voltage RMS register and voltage RMS conversion coefficient.It is not necessary to calculate in this interface
-	:return: measure normally：(voltage RMS register and voltage RMS conversion coefficient)
-			 No valid data：(0,0)
+	:return: measure normally:(voltage RMS register and voltage RMS conversion coefficient)
+			 No valid data:(0,0)
 	'''
 	# Alternating current or Direct current 
 	cur_type = self._child.read_reg(self.EMUCON_REG)
@@ -826,8 +826,8 @@ Read register 0x28: Get active power
 def read_power(self):
 	'''
 	Read active power and active power conversion coefficient 
-	:return: Measure normally：(active power and active power conversion coefficient)
-			 No valid data：(0,0)
+	:return: Measure normally:(active power and active power conversion coefficient)
+			 No valid data:(0,0)
 	'''
 	# Read active power coversion coefficient 
 	pc_read = self._child.read_reg(self.POWER_PAC_REG)  # 16-bit unsigned number 

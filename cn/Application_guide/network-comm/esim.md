@@ -426,7 +426,7 @@ esim.reportProfileDelNotification(profile_list[1][0][0])
 try:
     from sim import esim
 except Exception as e:
-    print("this version no this modles")
+    print("this version no this modules")
 import utime
 import checkNet
 import _thread

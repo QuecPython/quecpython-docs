@@ -139,7 +139,7 @@ EG800Z QuecDuino EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Que
 - 选择与模组型号匹配的驱动，该开发板搭载的模组为 EG800Z，以 EG800Z 为例，在下载页面搜索该型号的USB驱动[QuecPython_USB Driver Win10_U_G](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverU_V1.0.19.zip)点击下载，如果开发板搭载的是其他型号同样按照以上操作即可。![](media/readme/driver_eg912u.png)
 - 下载后解压驱动压缩包，找到**setup.exe** 或者是 **setup.bat**，双击运行即可，安装完之后打开设备管理器就可以看到设备管理器中端口的黄色感叹号消失了，说明安装成功，能够正常通信。
 
->  出现 <font color='red'>Mobile ECM Network Adapter </font>或 <font color='red'>CDC Ethernet Control Modle (ECM) </font>等设备未被识别属于正常现象，不影响固件烧录和后续开发，无需理会。
+>  出现 <font color='red'>Mobile ECM Network Adapter </font>或 <font color='red'>CDC Ethernet Control Model (ECM) </font>等设备未被识别属于正常现象，不影响固件烧录和后续开发，无需理会。
 
 - 右键打开【**我的电脑**】——选择【**管理**】——选择【**设备管理器**】,然后在设备管理器中选择 【**端口**】，按照步骤打开页面后如图所示能刷新出**Quectel USB** 名称开头的串口则USB驱动安装成功。
 

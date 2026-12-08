@@ -15,9 +15,9 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> ：<code>CPOL=0, CPHA=0</code><br/><code>1</code> ：<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> ：<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> ：<code>CPOL=1, CPHA=1</code></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> :<code>CPOL=0, CPHA=0</code><br/><code>1</code> :<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> :<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> :<code>CPOL=1, CPHA=1</code></p>
 </li>
-<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> ：<code>812.5kHz</code><br/><code>1</code> ：<code>1.625MHz</code></code><br/><code>2</code> ：<code>3.25MHz</code></code><br/><code>3</code> ：<code>6.5MHz</code><br/><code>4</code> ：<code>13MHz</code><br/><code>5</code> ：<code>26MHz</code><br/><code>6</code> ：<code>52MHz</code></p>
+<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> :<code>812.5kHz</code><br/><code>1</code> :<code>1.625MHz</code></code><br/><code>2</code> :<code>3.25MHz</code></code><br/><code>3</code> :<code>6.5MHz</code><br/><code>4</code> :<code>13MHz</code><br/><code>5</code> :<code>26MHz</code><br/><code>6</code> :<code>52MHz</code></p>
 </li>
 <p><code>The 52MHz clock frequency has high requirements for hardware.</code></p>
 </ul>
@@ -30,9 +30,9 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> ：<code>CPOL=0, CPHA=0</code><br/><code>1</code> ：<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> ：<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> ：<code>CPOL=1, CPHA=1</code></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> :<code>CPOL=0, CPHA=0</code><br/><code>1</code> :<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> :<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> :<code>CPOL=1, CPHA=1</code></p>
 </li>
-<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> ：<code>960kHz</code><br/><code>1</code> ：<code>4.8MHz</code></code><br/><code>2</code> ：<code>9.6MHz</code></code><br/><code>3</code> ：<code>16MHz</code><br/><code>4</code> ：<code>19.2MHz</code><br/><code>5</code> ：<code>25MHz</code><br/><code>6</code> ：<code>50MHz</code></p>
+<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> :<code>960kHz</code><br/><code>1</code> :<code>4.8MHz</code></code><br/><code>2</code> :<code>9.6MHz</code></code><br/><code>3</code> :<code>16MHz</code><br/><code>4</code> :<code>19.2MHz</code><br/><code>5</code> :<code>25MHz</code><br/><code>6</code> :<code>50MHz</code></p>
 </li>
 <p><code>The 50MHz clock frequency has high requirements for hardware.</code></p>
 </ul>
@@ -45,9 +45,9 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> ：<code>CPOL=0, CPHA=0</code><br/><code>1</code> ：<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> ：<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> ：<code>CPOL=1, CPHA=1</code></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> :<code>CPOL=0, CPHA=0</code><br/><code>1</code> :<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> :<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> :<code>CPOL=1, CPHA=1</code></p>
 </li>
-<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> ：<code>100KHz</code><br/><code>1</code> ：<code>200KHz</code></code><br/><code>2</code> ：<code>300KHz</code></code><br/><code>3</code> ：<code>400KHz</code><br/><code>4</code> ：<code>500KHz</code><br/><code>5</code> ：<code>600KHz</code><br/><code>6</code> ：<code>700KHz</code><code>7</code> ：<code>812.5KHz</code><br/><code>8</code> ：<code>1.625MHz</code></code><br/><code>9</code> ：<code>3.25MHz</code></code><br/><code>10</code> ：<code>6.5MHz</code><br/><code>11</code> ：<code>13MHz</code><br/><code>12</code> ：<code>26MHz</code><br/><code>13</code> ：<code>52MHz</code></p>
+<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> :<code>100KHz</code><br/><code>1</code> :<code>200KHz</code></code><br/><code>2</code> :<code>300KHz</code></code><br/><code>3</code> :<code>400KHz</code><br/><code>4</code> :<code>500KHz</code><br/><code>5</code> :<code>600KHz</code><br/><code>6</code> :<code>700KHz</code><code>7</code> :<code>812.5KHz</code><br/><code>8</code> :<code>1.625MHz</code></code><br/><code>9</code> :<code>3.25MHz</code></code><br/><code>10</code> :<code>6.5MHz</code><br/><code>11</code> :<code>13MHz</code><br/><code>12</code> :<code>26MHz</code><br/><code>13</code> :<code>52MHz</code></p>
 </li>
 <p><code>The 52MHz clock frequency has high requirements for hardware.</code></p>
 </ul>
@@ -60,10 +60,10 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> ：<code>CPOL=0, CPHA=0</code><br/><code>1</code> ：<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> ：<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> ：<code>CPOL=1, CPHA=1</code></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> :<code>CPOL=0, CPHA=0</code><br/><code>1</code> :<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> :<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> :<code>CPOL=1, CPHA=1</code></p>
 </li>
-<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> ：<code>812.5kHz</code><br/><code>1</code> ：<code>1.625MHz</code></code><br/><code>2</code> ：<code>3.25MHz</code></code><br/><code>3</code> ：<code>6.5MHz</code><br/><code>4</code> ：<code>13MHz</code><br/></p>
-<li><p><code>[group]</code> - Select to use SPI on different pins, with a default value of 0.<br/><code>1</code> ：<code>This group of pins does not support mounting nor flash.</code></p>
+<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> :<code>812.5kHz</code><br/><code>1</code> :<code>1.625MHz</code></code><br/><code>2</code> :<code>3.25MHz</code></code><br/><code>3</code> :<code>6.5MHz</code><br/><code>4</code> :<code>13MHz</code><br/></p>
+<li><p><code>[group]</code> - Select to use SPI on different pins, with a default value of 0.<br/><code>1</code> :<code>This group of pins does not support mounting nor flash.</code></p>
 </li>
 </ul>
 </div>
@@ -75,9 +75,9 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> ：<code>CPOL=0, CPHA=0</code><br/><code>1</code> ：<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> ：<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> ：<code>CPOL=1, CPHA=1</code></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> :<code>CPOL=0, CPHA=0</code><br/><code>1</code> :<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> :<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> :<code>CPOL=1, CPHA=1</code></p>
 </li>
-<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> ：<code>812.5kHz</code><br/><code>1</code> ：<code>1.625MHz</code></code><br/><code>2</code> ：<code>3.25MHz</code></code><br/><code>3</code> ：<code>6.5MHz</code><br/><code>4</code> ：<code>13MHz</code><br/></p>
+<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> :<code>812.5kHz</code><br/><code>1</code> :<code>1.625MHz</code></code><br/><code>2</code> :<code>3.25MHz</code></code><br/><code>3</code> :<code>6.5MHz</code><br/><code>4</code> :<code>13MHz</code><br/></p>
 </ul>
 </div>
 
@@ -88,9 +88,9 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> ：<code>CPOL=0, CPHA=0</code><br/><code>1</code> ：<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> ：<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> ：<code>CPOL=1, CPHA=1</code></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> :<code>CPOL=0, CPHA=0</code><br/><code>1</code> :<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> :<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> :<code>CPOL=1, CPHA=1</code></p>
 </li>
-<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> ：<code>781.25KHz</code><br/><code>1</code> ：<code>1.5625MHz</code></code><br/><code>2</code> ：<code>3.125MHz</code></code><br/><code>3</code> ：<code>5MHz</code><br/><code>4</code> ：<code>6.25MHz</code><br/><code>5</code> ：<code>10MHz</code><br/><code>6</code> ：<code>12.5MHz</code><br/><code>7</code> ：<code>20MHz</code><br/><code>8</code> ：<code>25MHz</code><br/><code>9</code> ：<code>33.33MHz</code><br/></p>
+<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> :<code>781.25KHz</code><br/><code>1</code> :<code>1.5625MHz</code></code><br/><code>2</code> :<code>3.125MHz</code></code><br/><code>3</code> :<code>5MHz</code><br/><code>4</code> :<code>6.25MHz</code><br/><code>5</code> :<code>10MHz</code><br/><code>6</code> :<code>12.5MHz</code><br/><code>7</code> :<code>20MHz</code><br/><code>8</code> :<code>25MHz</code><br/><code>9</code> :<code>33.33MHz</code><br/></p>
 </li>
 </ul>
 </div>
@@ -102,9 +102,9 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> ：<code>CPOL=0, CPHA=0</code><br/><code>3</code> ：<code>CPOL=1, CPHA=1</code></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> :<code>CPOL=0, CPHA=0</code><br/><code>3</code> :<code>CPOL=1, CPHA=1</code></p>
 </li>
-<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> ：<code>781.25KHz</code><br/><code>X</code> ：<code>XMHz (X in [1,39])</code></code><br/></p>
+<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> :<code>781.25KHz</code><br/><code>X</code> :<code>XMHz (X in [1,39])</code></code><br/></p>
 </ul>
 </div>
 
@@ -115,7 +115,7 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/><code>0</code> ：<code>97.656kHz</code><br/><code>1</code> ：<code>100kHz</code></code><br/><code>2</code> ：<code>812.5kHz</code></code><br/><code>3</code> ：<code>1.3MHz</code><br/><code>4</code> ：<code>1.625MHz</code><br/><code>5</code> ：<code>2MHz</code><br/><code>6</code> ：<code>3.25MHz</code><br/><code>7</code> ：<code>4.333MHz</code><br/><code>8</code> ：<code>6.6MHz</code><br/><code>9</code> ：<code>11.93MHz</code><br/><code>10</code> ：<code>13MHz</code><br/><code>11</code> ：<code>13.92MHz</code><br/><code>12</code> ：<code>16.7MHz</code><br/><code>13</code> ：<code>20.875MHz</code><br/><code>14</code> ：<code>27.83MHz</code><br/></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/><code>0</code> :<code>97.656kHz</code><br/><code>1</code> :<code>100kHz</code></code><br/><code>2</code> :<code>812.5kHz</code></code><br/><code>3</code> :<code>1.3MHz</code><br/><code>4</code> :<code>1.625MHz</code><br/><code>5</code> :<code>2MHz</code><br/><code>6</code> :<code>3.25MHz</code><br/><code>7</code> :<code>4.333MHz</code><br/><code>8</code> :<code>6.6MHz</code><br/><code>9</code> :<code>11.93MHz</code><br/><code>10</code> :<code>13MHz</code><br/><code>11</code> :<code>13.92MHz</code><br/><code>12</code> :<code>16.7MHz</code><br/><code>13</code> :<code>20.875MHz</code><br/><code>14</code> :<code>27.83MHz</code><br/></p>
 </ul>
 </div>
 
@@ -126,9 +126,9 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> ：<code>CPOL=0, CPHA=0</code><br/><code>1</code> ：<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> ：<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> ：<code>CPOL=1, CPHA=1</code></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> :<code>CPOL=0, CPHA=0</code><br/><code>1</code> :<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> :<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> :<code>CPOL=1, CPHA=1</code></p>
 </li>
-<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> ：<code>500kHz</code><br/><code>1</code> ：<code>1MHz</code></code><br/><code>2</code> ：<code>5MHz</code></code><br/><code>3</code> ：<code>10MHz</code><br/><code>4</code> ：<code>20MHz</code><br/></p>
+<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> :<code>500kHz</code><br/><code>1</code> :<code>1MHz</code></code><br/><code>2</code> :<code>5MHz</code></code><br/><code>3</code> :<code>10MHz</code><br/><code>4</code> :<code>20MHz</code><br/></p>
 </li>
 </ul>
 </div>
@@ -140,9 +140,9 @@ This class provides bus protocol of serial peripheral interface (SPI) .
 <ul>
 <li><p><code>port</code> - Integer type. Channel selection: [0,1].</p>
 </li>
-<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> ：<code>CPOL=0, CPHA=0</code><br/><code>1</code> ：<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> ：<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> ：<code>CPOL=1, CPHA=1</code></p>
+<li><p><code>mode</code> - SPI working mode.</code><br/>Clock polarity CPOL: The pin level of clock signal SCLK when SPI is idle (0: low level; 1: high level)<br/><code>0</code> :<code>CPOL=0, CPHA=0</code><br/><code>1</code> :<code>CPOL=0, CPHA=1</code></code><br/><code>2</code> :<code>CPOL=1, CPHA=0</code></code><br/><code>3</code> :<code>CPOL=1, CPHA=1</code></p>
 </li>
-<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> ：<code>500kHz</code><br/><code>1~30</code> ：<code>(1~30)*1MHz</code><br/></p>
+<li><p><code>clk</code> - Clock frequency.</code><br/><code>0</code> :<code>500kHz</code><br/><code>1~30</code> :<code>(1~30)*1MHz</code><br/></p>
 </li>
 </ul>
 </div>

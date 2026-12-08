@@ -310,7 +310,7 @@ class lis2dh12(object):
         :return: x,y,z-axis acceleration
         '''
         acc = self.read_acceleration
-        int_src = self._read_data(LIS2DH12_INT1_SRC,1)  # read INT1_SRC，clear interrupt request
+        int_src = self._read_data(LIS2DH12_INT1_SRC,1)  # read INT1_SRC,clear interrupt request
         return acc
 
     @property
@@ -389,13 +389,13 @@ class lis2dh12(object):
         """
         if mode == 0:
             self._write_data(LIS2DH12_CTRL_REG1, 0x77)  # ODR 400HZ ,enable XYZ.
-            self._write_data(LIS2DH12_CTRL_REG4, 0x08)  # ±2g， High resolution mode
+            self._write_data(LIS2DH12_CTRL_REG4, 0x08)  # ±2g, High resolution mode
         elif mode == 1:
             self._write_data(LIS2DH12_CTRL_REG1, 0x57)  # ODR 100HZ ,enable XYZ.
-            self._write_data(LIS2DH12_CTRL_REG4, 0x08)  # ±2g， Normal mode
+            self._write_data(LIS2DH12_CTRL_REG4, 0x08)  # ±2g, Normal mode
         elif mode == 2:
             self._write_data(LIS2DH12_CTRL_REG1, 0x8f)
-            self._write_data(LIS2DH12_CTRL_REG4, 0x08)  # ±2g， Low power mode
+            self._write_data(LIS2DH12_CTRL_REG4, 0x08)  # ±2g, Low power mode
         else:
             print("wrong mode.")
 

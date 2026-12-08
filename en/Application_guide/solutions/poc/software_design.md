@@ -9,7 +9,7 @@
 - Key module
   - KeyManger: Used to manage key functions.
 - Service module
-  - DevInfoService: Device Information Service, used to query device IMEI ICCID、 Firmware version information, etc;
+  - DevInfoService: Device Information Service, used to query device IMEI ICCID, Firmware version information, etc;
   - MediaService: a media service used to manage TTS broadcasts, microphones, and audio processing;
   - NetService: a network service used to manage network status and heartbeat detection;
   - PocService: a POC service used for POC login, group acquisition, member acquisition, and intercom management.
@@ -167,7 +167,7 @@
   2. Turn off intercom: When the KEY1 key is released, the intercom ends and relevant resources are released, updating the interface status.
   3. Network status check: If the network is abnormal (such as SIM card problems), prompt the user to replace the SIM card.
   4. Group status check: If the current group is invalid, prompt the user to select a valid group.
-  5. Interface prompt update: During the intercom process, 'Speaking...' is displayed` Prompt box and update the intercom icon in the status bar.
+  5. Interface prompt update: During the intercom process, 'Speaking..' is displayed` Prompt box and update the intercom icon in the status bar.
   6. Audio management: Enable or disable noise reduction function and play prompt sound when intercom is turned on and off.
   
   This functional module ensures the stability of the intercom function and the smoothness of the user experience.

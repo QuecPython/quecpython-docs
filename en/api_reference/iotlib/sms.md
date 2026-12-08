@@ -302,7 +302,7 @@ Gets a message content in text mode.
 
 **Return Value**
 
-A tuple`(phoneNumber， msg， msgLen)` - Successful execution 
+A tuple`(phoneNumber, msg, msgLen)` - Successful execution 
 
 | Parameter     | Type    | Description                                |
 | ------------- | ------- | ------------------------------------------ |
@@ -371,7 +371,7 @@ Encodes the SMS message in PDU mode read in `sms.searchPduMsg()`.
 
 **Return Value**
 
-A tuple `(phoneNumber， msg， time， msgLen)` - Successful execution
+A tuple `(phoneNumber, msg, time, msgLen)` - Successful execution
 
 | Parameter     | Type    | Description                        |
 | ------------- | ------- | ---------------------------------- |

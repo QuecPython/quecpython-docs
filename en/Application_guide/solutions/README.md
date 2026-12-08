@@ -19,4 +19,4 @@ To facilitate your application development and accelerate your project implement
 - [DTU based on EG912U](./DTU-EG912U/README.md)
 - [Poc](./poc/README.md)
 - [Coze platform websocket quecpython access](./CozeWebsocket/README.md)
-- [QuecDuion Development Kit](./QuecDuion.md)
+- [QuecDuino Development Kit](./QuecDuion.md)

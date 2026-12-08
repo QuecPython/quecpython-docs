@@ -102,7 +102,7 @@ class Application(object):
                 while True:
                     data = self.audio_manager.opus_read()
                     if self.__voice_activity_event.is_set():
-                        # 有人声
+                        # Human voice detected
                         if not is_listen_flag:
                             self.__protocol.listen("start")
                             is_listen_flag = True
@@ -131,14 +131,14 @@ Uniformly manage the audio input and output, encoding and decoding, and voice re
 class AudioManager(object):
 
     def __init__(self, channel=0, volume=11, pa_number=29):
-        self.aud = audio.Audio(channel)  # 初始化音频播放通道
+        self.aud = audio.Audio(channel)  # Initialize the audio playback channel
         self.aud.set_pa(pa_number)
-        self.aud.setVolume(volume)  # 设置音量
+        self.aud.setVolume(volume)  # Set volume
         self.aud.setCallback(self.audio_cb)
         self.rec = audio.Record(channel)
         self.__skip = 0
 
-    # ========== 音频文件 ====================
+    # ========== Audio file ====================
 
     def audio_cb(self, event):
         if event == 0:
@@ -217,7 +217,7 @@ The message construction and sending function based on the MCP protocol covers s
 class WebSocketClient(object):
     def send_mcp(self, payload, session_id=""):
         """
-        发送标准MCP消息,payload为JSON-RPC 2.0格式字典
+        Send a standard MCP message; payload is a JSON-RPC 2.0 dictionary
         """
         with self.__resp_helper:
             self.send(
@@ -231,7 +231,7 @@ class WebSocketClient(object):
             )	
     def mcp_initialize(self, capabilities=None, session_id="", req_id=1):
         """
-        发送MCP initialize响应
+        Send the MCP initialize response
         """
         payload = {
             "jsonrpc": "2.0",
@@ -251,7 +251,7 @@ class WebSocketClient(object):
         self.send_mcp(payload, session_id)
     def mcp_tools_list(self, cursor="", session_id="", req_id=2):
         """
-        发送MCP tools/list响应请求
+        Send the MCP tools/list response request
         """
         payload = {
             "jsonrpc": "2.0",
@@ -260,17 +260,17 @@ class WebSocketClient(object):
                 "tools": [
                 {
                     "name": "self.setvolume_down()",
-                    "description": "只通过调用setvolume_down方法来控制音量变小,接收到回应后会播报当前音量大小",
+                    "description": "Only the setvolume_down method is called to lower the volume; after the response is received, the current volume is announced.",
                     "inputSchema": {}
                 },
                 {
                     "name": "self.setvolume_up()",
-                    "description": "只通过调用setvolume_up方法来控制音量变大,接收到回应后会播报当前音量大小",
+                    "description": "Only the setvolume_up method is called to raise the volume; after the response is received, the current volume is announced.",
                     "inputSchema": {}
                 },
                 {
                     "name": "self.setvolume_close()",
-                    "description": "只通过调用setvolume_close方法来静音,接收到回应后会播报当前音量大小",
+                    "description": "Only the setvolume_close method is called to mute; after the response is received, the current volume is announced.",
                     "inputSchema": {}
                 },
                 ],
@@ -281,8 +281,8 @@ class WebSocketClient(object):
         
     def mcp_tools_call(self, session_id="", req_id="", error=None, tool_name=""):
         """
-        发送MCP tools/call响应
-        :param error: 如果为None则返回成功响应,否则返回错误响应(字典,包含code和message)
+        Send the MCP tools/call response
+        :param error: If None, a success response is returned; otherwise an error response is returned (a dictionary containing code and message).
         """
         if error is None:
             if tool_name == "self.setvolume_down()":
@@ -291,7 +291,7 @@ class WebSocketClient(object):
                     "id": req_id,
                     "result": {
                         "content": [
-                            { "type": "text", "text": "音量已调小 "}
+                            { "type": "text", "text": "Volume decreased"}
                         ],
                         "isError": False
                     }
@@ -302,7 +302,7 @@ class WebSocketClient(object):
                     "id": req_id,
                     "result": {
                         "content": [
-                            { "type": "text", "text": "音量已调大" }
+                            { "type": "text", "text": "Volume increased" }
                         ],
                         "isError": False
                     }
@@ -313,7 +313,7 @@ class WebSocketClient(object):
                     "id": req_id,
                     "result": {
                         "content": [
-                            { "type": "text", "text": "已静音" }
+                            { "type": "text", "text": "Muted" }
                         ],
                         "isError": False
                     }
@@ -330,7 +330,7 @@ class WebSocketClient(object):
                 
     def mcp_notify(self, method, params, session_id=""):
         """
-        设备主动发送MCP通知  
+        The device actively sends an MCP notification  
         """
         payload = {
             "jsonrpc": "2.0",

@@ -2048,7 +2048,7 @@ class machine.Pin(GPIOn, direction, pullMode, level)
 </tr>
 <tr>
   <td>GPIO11</td>
-  <td>Pin55(I&PU)(EC800ECN_LE&LQ&CG Unavailable，It cannot be used together with Pin64)</td>
+  <td>Pin55(I&PU)(EC800ECN_LE&LQ&CG Unavailable,It cannot be used together with Pin64)</td>
 </tr>
 <tr>
   <td>GPIO12</td>
@@ -2064,11 +2064,11 @@ class machine.Pin(GPIOn, direction, pullMode, level)
 </tr>
 <tr>
   <td>GPIO15</td>
-  <td>Pin80(I&PU)(EC800ECN_LE&LQ&CG Unavailable，It cannot be used together with Pin63)</td>
+  <td>Pin80(I&PU)(EC800ECN_LE&LQ&CG Unavailable,It cannot be used together with Pin63)</td>
 </tr>
 <tr>
   <td>GPIO16</td>
-  <td>Pin81(I&PU)(EC800ECN_LE&LQ&CG Unavailable，It cannot be used together with Pin62)</td>
+  <td>Pin81(I&PU)(EC800ECN_LE&LQ&CG Unavailable,It cannot be used together with Pin62)</td>
 </tr>
 <tr>
   <td>GPIO17</td>
@@ -2978,7 +2978,7 @@ class machine.Pin(GPIOn, direction, pullMode, level)
 </tr>
 <tr>
   <td>GPIO27</td>
-  <td>Pin55（boot pin, internal pull-up）</td>
+  <td>Pin55(boot pin, internal pull-up)</td>
 </tr>
 <tr>
   <td>GPIO28</td>

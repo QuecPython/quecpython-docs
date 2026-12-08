@@ -1,6 +1,6 @@
 # FAQ on Voice Call and SMS
 
-### **What should be done if it fails to make a call? ？**
+### **What should be done if it fails to make a call? ?**
 - For CAT1 modules that only support 4G, you need to use firmware that supports the VOLTE function. Moreover, only under the circumstance that the SIM card is equipped with VOLTE function can the Voice call be executed.
 
 - Confirm whether it can register to network normally and  it is on debt. 

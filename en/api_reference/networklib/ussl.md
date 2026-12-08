@@ -101,7 +101,7 @@ SSL version description:
 ussl supports SSL 3.0 up to TLS 1.2 and DTLS communication.
 import ussl
 ussl.wrap_socket(sock,sslversion=4)
-#sslversion设置为0:SSL3.0,1:TLS1.0,2:TLS1.1,3:TLS1.2,4:ALL
+# sslversion: 0: SSL3.0, 1: TLS1.0, 2: TLS1.1, 3: TLS1.2, 4: ALL
 ```
 
 The cipher suites to be used can be configured via the ciphersuites parameter of ussl.wrap_socket.

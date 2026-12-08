@@ -1212,7 +1212,7 @@ ScriptTable
 
 `Constructor`
 
-**ScriptTable：**
+**ScriptTable:**
 
 ```python
 ScriptTable(logical_name: str, access: dict = None)
@@ -1233,7 +1233,7 @@ script_table = dlms.ScriptTable(
 ```
 
 
-**ScriptAction：**
+**ScriptAction:**
 
 ```python
 ScriptAction(type: int, target: object, method: int = None,
@@ -1296,7 +1296,7 @@ action_d = dlms.ScriptAction(
 script_table.add_script(id=3, actions=[action_a,action_c]) #Association group: ID 3 corresponds to action_a, action_c
 script_table.add_script(id=2, actions=action_b)          #Association group: ID 2 corresponds to action_b
 script_table.add_script(id=4, actions=action_d)          #Association group: ID 2 corresponds to action_b
-print(script_table.get_scripts())                        # [3，2,4]
+print(script_table.get_scripts())                        # [3,2,4]
 script_table.remove_script(3)                            #Remove association group: 3
 print(script_table.get_scripts())                        # [2,4]
 
@@ -1611,7 +1611,7 @@ sas.executed_script = (st, 1)
 print(sas.executed_script)  # ("0.0.10.0.0.255", 1)
 
 # ── Attribute 3: execution_type ──
-print(sas.execution_type)  # 1（TYPE1）
+print(sas.execution_type)  # 1(TYPE1)
 sas.execution_type = 1     # writable
 
 # ── Attribute 4: execution_times ──
@@ -1984,7 +1984,7 @@ The client invokes COSEM method 1 (push)
         ▼
 on_before_action(self, event)  ← your handler
         │
-        ├── self.generate_pdu() →  bytes（DATA-NOTIFICATION PDU）
+        ├── self.generate_pdu() →  bytes(DATA-NOTIFICATION PDU)
         │
         └── mobile_conn.send(pdu) → sent out through relay UDP
 ```
@@ -2564,7 +2564,7 @@ port = dlms.LocalPortSetup(
 print(port.logical_name)  # b'\x00\x00\x80\x00\x00\xff'
 
 # ── Attribute 2: default_mode ──
-print(port.default_mode)  # 0（DEFAULT / Mode E）
+print(port.default_mode)  # 0(DEFAULT / Mode E)
 port.default_mode = 1     # Switch to NET (HDLC) mode
 
 # ── Attributes 3/4: baud rates ──
@@ -2573,7 +2573,7 @@ print(port.default_baud, port.proposed_baud)  # 0, 5
 port.proposed_baud = 6   # 19200 bps
 
 # ── Attribute 5: response_time ──
-print(port.response_time)  # 0（20ms）
+print(port.response_time)  # 0(20ms)
 port.response_time = 1     # 200ms
 
 # ── Attribute 6: device_address ──
@@ -3378,7 +3378,7 @@ MbusPortSetup(logical_name: str, access: dict = None)
 ```
 `Enumeration constants`
 
-`port_communication_status`（`DLMS_MBUS_PORT_COMMUNICATION_STATE`）：
+`port_communication_status`(`DLMS_MBUS_PORT_COMMUNICATION_STATE`):
 
 | Value | Description |
 |:--:|------|
@@ -3388,7 +3388,7 @@ MbusPortSetup(logical_name: str, access: dict = None)
 | `3` | UNLIMITED_ACCESS — Full access |
 | `4` | WMBUS — Wireless M-Bus |
 
-`data_header_type`（`DLMS_MBUS_DATA_HEADER_TYPE`）：
+`data_header_type`(`DLMS_MBUS_DATA_HEADER_TYPE`):
 
 | Value | Description |
 |:--:|------|
@@ -3396,7 +3396,7 @@ MbusPortSetup(logical_name: str, access: dict = None)
 | `1` | SHORT — Short data header |
 | `2` | LONG — Long data header |
 
-`device_type`（`DLMS_MBUS_METER_TYPE`）：
+`device_type`(`DLMS_MBUS_METER_TYPE`):
 
 | Value | Meter type | Value | Meter type |
 |:--:|------|:--:|------|
@@ -5869,7 +5869,7 @@ At startup, after deserializing, set `sec.min_invocation_counter` to the restore
 - Never print `secret` or key values in logs or debug output
 - Keys for each device should be derived from a root key and the device serial number rather than being identical across all devices
 
-**KEK（Key Encryption Key）**
+**KEK(Key Encryption Key)**
 
 When the managing client may use the Global-Key-Transfer service, a 16-byte KEK must be set through `dlms.set_kek()`. The KEK must be kept in secure storage.
 
@@ -9409,7 +9409,7 @@ import dlms
 
 # ============================ Configuration area ============================
 # IPv4/IPv6 switch (same as the server)
-USE_IPV6    = True        # False = IPv4；True = IPv6
+USE_IPV6    = True        # False = IPv4;True = IPv6
 SERVER_IP   = "240E:452:DDAB:928D::1"   # Current IPv6 of module A
 TCP_PORT    = 4020             # Must match the server
 
@@ -9797,7 +9797,7 @@ import dlms
 
 # ============================ Configuration area ============================
 # IPv4/IPv6 switch (same as the server)
-USE_IPV6    = True        # False = IPv4；True = IPv6
+USE_IPV6    = True        # False = IPv4;True = IPv6
 SERVER_IP   = "240E:452:DEBE:566B::1"   # Current IPv6 of module A
 TCP_PORT    = 4020             # Must match the server
 
@@ -11203,7 +11203,7 @@ objects/security_objects.py
     SecuritySetup, AssociationLogicalName, AssociationShortName, access dictionaries.
 
 objects/connection_objects.py
-    IecHdlcSetup、TcpUdpSetup、GprsSetup、MobileConnection、SerialConnection。
+    IecHdlcSetup,TcpUdpSetup,GprsSetup,MobileConnection,SerialConnection.
 
 main.py
     Imports all of the above modules, calls server.add_object() and server.add_connection(),

@@ -275,8 +275,8 @@ def main():
         # Get the IP addresses of NIC1 and NIC2
         ret1 = dataCall.getInfo(usrCfg1['profileID'], 0)
         ret2 = dataCall.getInfo(usrCfg2['profileID'], 0)
-        print('NIC{}：{}'.format(usrCfg1['profileID'], ret1))
-        print('NIC{}：{}'.format(usrCfg2['profileID'], ret2))
+        print('NIC{}:{}'.format(usrCfg1['profileID'], ret1))
+        print('NIC{}:{}'.format(usrCfg2['profileID'], ret2))
         ip_nic1 = None
         ip_nic2 = None
         if ret1 == -1 or ret1[2][2] == '0.0.0.0':
@@ -289,8 +289,8 @@ def main():
             return
         else:
             ip_nic2 = ret2[2][2]
-        print('NIC{} IP：{}'.format(usrCfg1['profileID'], ip_nic1))
-        print('NIC{} ip：{}'.format(usrCfg2['profileID'], ip_nic2))
+        print('NIC{} IP:{}'.format(usrCfg1['profileID'], ip_nic1))
+        print('NIC{} ip:{}'.format(usrCfg2['profileID'], ip_nic2))
 
         print('---------------sock1 test-----------------')
         # Create a socket object
@@ -442,7 +442,7 @@ def main():
         print('Network connected successfully.')
         # Get the IP address and other information of the first NIC
         ret = dataCall.getInfo(usrCfg1['profileID'], 0)
-        print('NIC{}：{}'.format(usrCfg1['profileID'], ret))
+        print('NIC{}:{}'.format(usrCfg1['profileID'], ret))
 
         print('---------------sock test-----------------')
         # Create a socket object
@@ -594,8 +594,8 @@ def main():
         # Get the IP address of NIC2 and NIC2
         ret1 = dataCall.getInfo(usrCfg1['profileID'], 0)
         ret2 = dataCall.getInfo(usrCfg2['profileID'], 0)
-        print('NIC{}：{}'.format(usrCfg1['profileID'], ret1))
-        print('NIC{}：{}'.format(usrCfg2['profileID'], ret2))
+        print('NIC{}:{}'.format(usrCfg1['profileID'], ret1))
+        print('NIC{}:{}'.format(usrCfg2['profileID'], ret2))
         ip_nic1 = None
         ip_nic2 = None
         if ret1 == -1 or ret1[2][2] == '0.0.0.0':
@@ -608,8 +608,8 @@ def main():
             return
         else:
             ip_nic2 = ret2[2][2]
-        print('NIC{} IP：{}'.format(usrCfg1['profileID'], ip_nic1))
-        print('NIC{} ip：{}'.format(usrCfg2['profileID'], ip_nic2))
+        print('NIC{} IP:{}'.format(usrCfg1['profileID'], ip_nic1))
+        print('NIC{} ip:{}'.format(usrCfg2['profileID'], ip_nic2))
 
         print('---------------sock1 test-----------------')
         # Create a socket object

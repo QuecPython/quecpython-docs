@@ -114,14 +114,14 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
 
 - [Coze 平台 websocket quecpython 接入](solutions/CozeWebsocket/README.md)
 
-- [QuecDuion开发套件](solutions/QuecDuion.md)
+- [QuecDuino开发套件](solutions/QuecDuion.md)
 
   </details>
 
 <details>
     <summary>HeliosSDK</summary>
 
-- [Helios SDK开发指南__入门](helios-sdk/quick-start.md)
-- [Helios SDK开发指南__进阶](helios-sdk/junior.md)
-- [Helios SDK开发指南__高级](helios-sdk/advanced.md)
+- [Helios SDK开发指南 - 入门](helios-sdk/quick-start.md)
+- [Helios SDK开发指南 - 进阶](helios-sdk/junior.md)
+- [Helios SDK开发指南 - 高级](helios-sdk/advanced.md)
 </details>

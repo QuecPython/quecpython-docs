@@ -21,7 +21,7 @@
 
 ##  Source code
 
-- The steps to obtain the source code from the Github repository are as follows：
+- The steps to obtain the source code from the Github repository are as follows:
 
 ```shell
 git clone https://github.com/QuecPython/tracker-box

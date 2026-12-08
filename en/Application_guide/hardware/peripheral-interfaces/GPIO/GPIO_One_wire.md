@@ -143,7 +143,7 @@ The read operation is used to read data from a slave device. In the 1-Wire proto
 
 This chapter will introduce `machine.OneWire` by using temperature sensor DS18B20 with QuecPython EC600U module.
 
-Scenario：
+Scenario:
 
 Design a class that can read the temperature sensor DS18B20. DS18B20,  a widely used temperature sensor, is suited for multiple embedded applications. In this case,  a `DS18B20Sensor` class will be created to implement initialization, temperature reading and other functions.
 

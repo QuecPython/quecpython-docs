@@ -2,7 +2,7 @@
 
 The `app_fota` module is used for user file upgrades.
 
-**Example**：
+**Example**:
 
 ```python
 import app_fota
@@ -29,7 +29,7 @@ Creates an app_fota object.
 
 - app_fota object.
 
-**Example**：
+**Example**:
 
 ```python
 import app_fota
@@ -51,7 +51,7 @@ Downloads a single file.
 - `url`-String type. The URL of the file to be downloaded. 
 - `file_name`-String type. The absolute path of the local file to be upgraded. 
 
-**Return Value**：
+**Return Value**:
 
 - `0`-Successful execution;  `-1`-Failed execution.
 
@@ -67,12 +67,12 @@ Downloads bulk files.
 
 - `info`-List type. The bulk download lists. Each elements of the list is a dictionary containing `url` and `file_name`. 
 
-**Return Value**：
+**Return Value**:
 
 - Returns the list of failed downloads in list type when the download fails.  
 - Returns NULL when the download succeeds.
 
-**Example**：
+**Example**:
 
 ```python
 download_list = [{'url': 'http://www.example.com/app.py', 'file_name': '/usr/app.py'}, {'url': 'http://www.example.com/test.txt', 'file_name': '/usr/text.txt'}]

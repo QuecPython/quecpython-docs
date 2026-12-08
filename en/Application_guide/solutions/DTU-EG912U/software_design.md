@@ -6,7 +6,7 @@ Generally, when one wants to understand a program code, one usually starts from 
 
 ![](../../media/solutions/DTU-EG912U/flow.png)
 
-The overall business can be summarized as the following process：
+The overall business can be summarized as the following process:
 
 1. After the DTU object is initialized, the system configuration is read
 2. Example Initialize serial port peripherals
@@ -43,7 +43,7 @@ In this scheme, multiple object models are defined, among which the main ones ar
 
 The DTU class is defined in the `dtu.py`module, which is mainly used to initialize serial port, cloud, and upstream and downstream data services.
 
-Implement the cloud communication function of MQTT protocol, providing connection, subscription, publication and monitoring functions. Mqtt cloud object init as below：
+Implement the cloud communication function of MQTT protocol, providing connection, subscription, publication and monitoring functions. Mqtt cloud object init as below:
 
 ```python
 self.cloud = MqttIot(
@@ -62,7 +62,7 @@ self.cloud = MqttIot(
 )
 ```
 
-Implements the cloud communication function of TCP/UDP protocol, providing connection, sending, receiving and listening functions. Socket object  init  as below：
+Implements the cloud communication function of TCP/UDP protocol, providing connection, sending, receiving and listening functions. Socket object  init  as below:
 
 ```python
 self.cloud = SocketIot(
@@ -100,12 +100,12 @@ def up_transaction_handler(self):
 
 - In the `serial.py` module, the serial port model class `Serial` is defined. This class is mainly used to implement the read and write operations of the serial port. The main interfaces include:`Serial`
   - `__init__`: Serial port initialization.
-  - `open`：Open the serial port.
-  - `close`：Shut down the serial port.
-  - `write`：Serial port write.
-  - `read`：Serial port read.
+  - `open`:Open the serial port.
+  - `close`:Shut down the serial port.
+  - `write`:Serial port write.
+  - `read`:Serial port read.
 
-Example of serial port:：
+Example of serial port::
 
 ```python
 from usr.serial import Serial

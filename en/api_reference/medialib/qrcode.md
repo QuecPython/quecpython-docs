@@ -12,7 +12,7 @@ qrcode.show(qrcode_str,magnification,start_x,start_y,Background_color,Foreground
 
 Displays QR codes to LCD.
 
-**Parameter：**
+**Parameter:**
 
 - `qrcode_str` - String type. QR code content. 
 - `magnification` - Integer type. Magnification. Range: 1–6. 
@@ -42,7 +42,7 @@ qrcode.getQRData(qrcode_str,magnification,Background_color,Foreground_color)
 
 Generation QR code and retrieve data.
 
-**Parameter：**
+**Parameter:**
 
 - `qrcode_str` - String type. QR code content. 
 - `magnification` - Integer type. Magnification. Range: 1–6. 

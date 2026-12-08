@@ -1,7 +1,7 @@
 # QuecPython Standard Libraries
 
 > - QuecPython provides built-in modules that reflect the Python standard libraries (e.g.  `os` , `time`) as well as QuecPython specific modules (e.g. `bluetooth` , `machine`).  <br><br>
-> - Most standard library modules realize equivalent Python modules, and in a few cases provide some QuecPython-specific extension modules (e.g. `array`，`os`). <br><br>
+> - Most standard library modules realize equivalent Python modules, and in a few cases provide some QuecPython-specific extension modules (e.g. `array`,`os`). <br><br>
 > - To allow for extension, built-in modules can be extended from Python codes loaded into the device.
 
 This article introduces QuecPython build-in modules (functions and libraries).

@@ -49,7 +49,7 @@ Even if some partition data has changed, because a full upgrade is an overwrite 
 
 For a differential upgrade, it is achieved by generating a patch on the data of the current version and applying the patch to the device. Therefore, differential upgrades can only be applied to partitions where data will not change. For program images, factory parameters, etc., which cannot be modified without special tools after leaving the factory, these partitions can be differentially upgraded.
 
-For details on the QuecPython partition table, refer to [Storage Device Application Note](../system/memory-device.md)。
+For details on the QuecPython partition table, refer to [Storage Device Application Note](../system/memory-device.md).
 
 ### Solution Design
 

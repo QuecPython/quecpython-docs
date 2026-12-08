@@ -14,7 +14,7 @@
 
 ## Software documentation
 
-  - The USB driver of the QuecPython module：[QuecPython_USB_Driver_Win10_ASR](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverA_Customer_V1.1.13.zip)
+  - The USB driver of the QuecPython module:[QuecPython_USB_Driver_Win10_ASR](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverA_Customer_V1.1.13.zip)
   - [QuecPython Firmware](../../media/solutions/xiaozhi_AI/EC800MCNLER06A01M08_AI_WS_OCPU_QPY_BETA0927.zip)
 
 ##  Development tools
@@ -27,7 +27,7 @@
 
 ##  Source code
 
-- The steps to obtain the source code from the Github repository are as follows：
+- The steps to obtain the source code from the Github repository are as follows:
   ```bash
   git clone https://github.com/QuecPython/solution-xiaozhiAI.git
   ```

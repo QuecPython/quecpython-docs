@@ -53,7 +53,7 @@ class camera.camScandecode(model,decode_level,cam_w,cam_h,perview_level,lcd_w,lc
 
 Creates a camScandecode object.
 
-**Parameter：**
+**Parameter:**
 
 - `model` - Integer type. Camera model. It can be set to 0 or 1. <a href="#label_cam_map2">Click here</a> for corresponding camera model.
 - `decode_level` - Integer type. Decoding level. Fill with 1 or 2 on EC600N series, EC800N series, EC600M series and EC800M series modules. The higher the level, the smoother the image, and the more resources consumed. Fill with 1 on other modules.
@@ -80,11 +80,11 @@ camScandecode.open()
 
 This method enables the camera code scanning feature.
 
-**Parameter：**
+**Parameter:**
 
 None
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 
@@ -96,11 +96,11 @@ camScandecode.close()
 
 This method disables the camera code scanning feature.
 
-**Parameter：**
+**Parameter:**
 
 None
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 
@@ -112,11 +112,11 @@ camScandecode.start()
 
 This method starts the camera code scanning. 
 
-**Parameter：**
+**Parameter:**
 
 None
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 
@@ -128,11 +128,11 @@ camScandecode.stop()
 
 This method stops the camera code scanning.
 
-**Parameter：**
+**Parameter:**
 
 None
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 
@@ -144,11 +144,11 @@ camScandecode.pause()
 
 This method pauses the camera code scanning.
 
-**Parameter：**
+**Parameter:**
 
 None
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 
@@ -160,11 +160,11 @@ camScandecode.resume()
 
 This method resumes the camera code scanning.
 
-**Parameter：**
+**Parameter:**
 
 None
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 
@@ -176,7 +176,7 @@ camScandecode.callback(cb)
 
 This method sets the scanning callback function.
 
-**Parameter：**
+**Parameter:**
 
 - `cb` - Scanning callback function. The prototype is as follows:
 
@@ -184,12 +184,12 @@ This method sets the scanning callback function.
   cb(result_list)
   ```
 
-  **Parameter of the Callback Function：**
+  **Parameter of the Callback Function:**
 
   - `result_list[0]` - Integer type. The scanning result. `0` indicates successful execution and other values indicate failed execution.
 
   - `result_list[1]` - String type. The scanning content.
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.

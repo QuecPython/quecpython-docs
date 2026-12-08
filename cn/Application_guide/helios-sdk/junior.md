@@ -1,4 +1,4 @@
-# Helios SDK开发指南__进阶
+# Helios SDK开发指南 - 进阶
 
 ## 1. menuconfig
 
@@ -125,7 +125,7 @@ helios make services\microPython @EC600SCN_LB EC600SCNLBR01A01M08
 
 > 
 - 应用入口地址`services\microPython`的路径分隔符，遵照主机系统的要求，Win32平台为`\`，linux平台为`/`。
-- 编译命令的用法参考 [Helios SDK指南__入门](./quick-start.md)。
+- 编译命令的用法参考 [Helios SDK指南 - 入门](./quick-start.md)。
 -  固件烧录请参考 QFlash 工具根目录下的《Quectel_QFlash_用户指导》。
 
 ## 3. QuecPython交互体验

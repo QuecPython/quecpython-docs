@@ -19,7 +19,7 @@ class misc.PWM(PWM.PWMn,PWM.ABOVE_xx, highTime, cycleTime)
 - `PWM.ABOVE_xx` - Integer type. Time range. 
 
   For EC200U, EC600U , EG915U and EG912U series modules:<br />PWM.ABOVE_MS				          ms-level time range: (0,10]<br/>PWM.ABOVE_1US				        us-level time range: (0,10000]<br/>PWM.ABOVE_10US				      us-level time range: (1,10000]<br/>PWM.ABOVE_BELOW_US			ns-level time range: [100,65535]
-    <br>FCM360W:<br />PWM.ABOVE_MS				          ms-level time range：[0,1]<br/>PWM.ABOVE_1US				        us-level time range：[0,1638]<br/>PWM.ABOVE_10US				      us-level time range：[0,1638]<br/>PWM.ABOVE_BELOW_US			ns-level time range: [2500,65535]
+    <br>FCM360W:<br />PWM.ABOVE_MS				          ms-level time range:[0,1]<br/>PWM.ABOVE_1US				        us-level time range:[0,1638]<br/>PWM.ABOVE_10US				      us-level time range:[0,1638]<br/>PWM.ABOVE_BELOW_US			ns-level time range: [2500,65535]
 
 - `highTime` - Integer type. High level time. 
 

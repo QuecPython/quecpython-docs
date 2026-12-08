@@ -62,7 +62,7 @@ Converts a time in seconds to a time in date format and returns it, or returns t
 
 **Return Value**
 
-- `(year, month, mday, hour, minute, second, weekday, yearday)` - Tuple type. Contains year,  month, day, hour, minute, second, week, the day of the year. Returns the converted time when `secs` is provided. Returns the local RTC time when `secs` is not provided. The meaning of return values is below：
+- `(year, month, mday, hour, minute, second, weekday, yearday)` - Tuple type. Contains year,  month, day, hour, minute, second, week, the day of the year. Returns the converted time when `secs` is provided. Returns the local RTC time when `secs` is not provided. The meaning of return values is below:
 
 | Tuple Members | Range              | Meaning                    |
 | ------------- | ------------------ | -------------------------- |

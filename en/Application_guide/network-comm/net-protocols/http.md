@@ -86,7 +86,7 @@ The first line of a server's response message is the status line, which includes
 >
 >     - HTTP is based on the TCP protocol.
 >
->     - TCP is a byte stream protocol, and it is difficult for users to determine the boundaries of business data. While HTTP has a specific message format, and message length can be specified by `Content-Length: ${Length}` header, or the data encoding format can be specified by `Transfer-Encoding：chunked` header. Both can identify message boundaries. QuecPython modules support parsing both `Content-Length: ${Length}` and `Transfer-Encoding: chunked`.
+>     - TCP is a byte stream protocol, and it is difficult for users to determine the boundaries of business data. While HTTP has a specific message format, and message length can be specified by `Content-Length: ${Length}` header, or the data encoding format can be specified by `Transfer-Encoding:chunked` header. Both can identify message boundaries. QuecPython modules support parsing both `Content-Length: ${Length}` and `Transfer-Encoding: chunked`.
 
 ## HTTP Application
 

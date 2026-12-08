@@ -15,7 +15,7 @@ Note that the name of the interface is different on different platforms.
 | EC600N/M<br>EC200A                               | **Quectel USB REPL Port** | QuecPython_USB_Driver_Win10_ASR |
 | EC200U<br>EC600U/G<br>EG800G<br>EG912U<br>EG915U | **Quectel USB REPL Port** | QuecPython_USB_Driver_Win10_U_G |
 | BG95/BG600L                                      | **Quectel USB REPL Port** | QuecPython_USB_Driver_Win10_BG  |
-| EC600E,EC800E                                    | **Quectel USB 串行设备**      | QuecPython_USB_Driver_Win10_E   |
+| EC600E,EC800E                                    | **Quectel USB Serial Device**      | QuecPython_USB_Driver_Win10_E   |
 
 Note that the **Quectel USB REPL Port** is displayed only when using the latest firmware version and the new driver version
 

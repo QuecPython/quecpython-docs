@@ -68,7 +68,7 @@ Install the included adhesive rod antenna and insert the Nano SIM card into the 
 
 > It is normal for devices such as <font color='red'>Mobile ECM Network Adapter</font> or <font color='red'>CDC Ethernet Control Model (ECM) </font>not to be recognized. This does not affect firmware burning or subsequent development, and can be ignored. 
 
-- Right-click to open 【**My Computer**】 - select 【**Manage**】 - select 【**Device Manager**】, then in the Device Manager, choose 【**Ports**】. After following the steps to open the page, if the Quectel USB name starting serial port is refreshed as shown in the figure, the USB driver installation is successful.
+- Right-click to open [**My Computer**] - select [**Manage**] - select [**Device Manager**], then in the Device Manager, choose [**Ports**]. After following the steps to open the page, if the Quectel USB name starting serial port is refreshed as shown in the figure, the USB driver installation is successful.
 
 ### Tool Installation
 - QPYcom Acquisition

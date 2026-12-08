@@ -10,7 +10,7 @@ QuecPython 开发板是由移远通信（Quectel）推出的嵌入式物联网�
 
 - 丰富硬件接口：提供 GPIO、UART、I2C、SPI、ADC 等常用外设接口。
 
-- 多样化板载传感器: ：开发板默认搭载多种传感器（光敏、温湿度、三轴等）
+- 多样化板载传感器：开发板默认搭载多种传感器（光敏、温湿度、三轴等）
 
 - 云端对接便捷：内置协议栈支持主流物联网云平台（如阿里云、腾讯云、AWS IoT）。
 
@@ -19,12 +19,12 @@ QuecPython 开发板是由移远通信（Quectel）推出的嵌入式物联网�
 
 ## 目录结构
 - [EC600X 开发板介绍](./ec600x-evb.md)
-- [EC800X-DP-DTU-Q600R 开发板介绍](./ec800x-dp-dtu-q600r.md)
+- [EC800X_DP-DTU-Q600R 系列开发板介绍](./ec800x-dp-dtu-q600r.md)
 - [EC600X/EC800X 核心板介绍](./ec600x-ec800x-core-evb.md)
-- [EC800X_pico 开发板介绍](./ec800x-pico-evb.md)
+- [EC800X_pico 系列开发板介绍](./ec800x-pico-evb.md)
 - [BG95 开发板介绍](./bg95-evb.md)
 - [BG95/EG915U/EG912U 核心板介绍](./bg-eg-core-evb.md)
-- [EC800G 华 DTU 开发板介绍](./ec800g_hua_dtu.md)
-- [EC800X Duino 开发板介绍](./ec800x-duino-evb.md)
-- [EG800Z Duino 开发板介绍](./eg800z-duino-evb.md)
-- [EG800X Yttrium 开发板介绍](./eg800z-yttrium.md)
+- [EC800GCN 华系列 DTU 开发板介绍](./ec800g_hua_dtu.md)
+- [EC800X QuecDuino开发板介绍](./ec800x-duino-evb.md)
+- [EG800Z QuecDuino开发板介绍](./eg800z-duino-evb.md)
+- [QuecPython_Yttrium 开发板介绍](./eg800z-yttrium.md)
