@@ -48,10 +48,40 @@ The main components and interface layout of the development board are shown belo
 
 **Pin Definitions**
 
-<!-- TODO: Fill pin definitions according to EG800Z datasheet; note new codec-related pins; NOT compatible with previous generation — do NOT copy from old table -->
-| Pin Header | Pin | Description | Function |
-| ---- | ---- | ---- | --------------------- |
-| | | | |
+| Pin Header | Pin No. | Description | Function |
+| ---- | ---- | ---- | ---- |
+| BOOT | - | Module USB_BOOT pin (pull high to enter emergency download mode) | - |
+| NC | - | Floating | - |
+| RST | - | Module RESET_N pin (pull low to reset) | - |
+| 3.3V | - | Power output | 3.3 V/200 mA |
+| 5V | - | Power input/output | 5 V/2 A input to supply the EVB; 5 V output supported when powered by USB |
+| GND | - | Ground | - |
+| GND | - | Ground | - |
+| VIN | - | Power input/output | 5~16 V input to supply the EVB; outputs DC voltage when powered by DC |
+| A0 | - | Module ADC0 input pin | 0~1.6 V |
+| A1 | - | Module ADC1 input pin | 0~1.6 V |
+| D0 | 19 | I/O | 1.8/3.3 V |
+| D1 | 20 | I/O | 1.8/3.3 V |
+| D2 | 21 | I/O | 1.8/3.3 V |
+| D3 | 22 | I/O | 1.8/3.3 V |
+| 0 | - | Main UART receive | 1.8/3.3 V |
+| 1 | - | Main UART transmit | 1.8/3.3 V |
+| 2 | - | Debug UART receive | 1.8/3.3 V |
+| 3 | - | Debug UART transmit | 1.8/3.3 V |
+| 4 | 23 | I/O | 1.8/3.3 V |
+| 5 | 25 | I/O | 1.8/3.3 V |
+| 6 | 28 | I/O | 1.8/3.3 V |
+| 7 | 29 | I/O | 1.8/3.3 V |
+| 8 | 66 | I/O | 1.8/3.3 V |
+| 9 | 67 | I/O | 1.8/3.3 V |
+| 10 | 64 | Slave chip select signal | 1.8/3.3 V |
+| 11 | 63 | Master data output, slave data input | 1.8/3.3 V |
+| 12 | 62 | Master data input, slave data output | 1.8/3.3 V |
+| 13 | 49 | Main SPI serial clock | 1.8/3.3 V |
+| 14 | - | Ground | - |
+| 15 | - | NC | - |
+| 16 | 58 | I2C serial data | 1.8/3.3 V |
+| 17 | 57 | I2C serial clock | 1.8/3.3 V |
 
 The main pin layout of the development board is shown below:
 
@@ -65,10 +95,17 @@ The main pin layout of the development board is shown below:
 
 The EVB is equipped with various sensors and other peripherals. The pin assignments of peripherals are shown in the table below:
 
-<!-- TODO: Fill peripheral/sensor configuration according to datasheet; must add a row for "external codec"; verify whether old board features like microphone are still present -->
 | No. | Name | Model | Supported | Interface Type | Pin |
-| ---- | ---------------------------- | ------------- | -------- | -------- | ----- |
-| | | | | | |
+| ---- | ---- | ---- | -------- | -------- | ---- |
+| 1 | USB Interface | - | Yes | Type-C | - |
+| 2 | LED | - | Yes | GPIO | D1 power indicator, D2 network indicator; D3/D4 controlled by module pins 55 and 56 |
+| 3 | Button | - | Yes | GPIO | S1 power key, S2 RESET key, S3 custom key |
+| 4 | Microphone (MIC) | - | Optional | - | - |
+| 5 | 3W Class-D Stereo Amplifier | - | Optional | SPK | - |
+| 6 | LTE Antenna Interface | - | Yes | - | - |
+| 7 | GNSS Antenna Interface | - | Yes | - | - |
+| 8 | Nano-SIM Card Slot | - | Yes | - | - |
+| 9 | PA Enable Interface | - | Yes | GPIO | Module pin 54 |
 
 ## Quick Start Guide
 
