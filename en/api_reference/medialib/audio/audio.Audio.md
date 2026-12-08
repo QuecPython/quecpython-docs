@@ -2,7 +2,7 @@
 
 Class feature: Audio playback.
 
-> Currently supported modules：EC600N Series, EC800N Series, EC600M-CN(LA/LE), EC800M-CN(LA/LE/GA), EC600U Series, EC200U Series, EG912U, EG915U and EG915N-EUAG.
+> Currently supported modules:EC600N Series, EC800N Series, EC600M-CN(LA/LE), EC800M-CN(LA/LE/GA), EC600U Series, EC200U Series, EG912U, EG915U and EG915N-EUAG.
 
 **Example:**
 
@@ -143,7 +143,7 @@ This method sets the PA event notification callback.
   cb(event)
   ```
 
-  **Parameter of the Callback Function**：
+  **Parameter of the Callback Function**:
 
   - `event` - Integer type. Event. `0` - PA turned off; `1` - PA turned on.
 
@@ -251,7 +251,7 @@ This method registers the user's callback function to notify the user of the pla
   cb(event)
   ```
 
-  **Parameter of the Callback Function**：
+  **Parameter of the Callback Function**:
 
   -  `event` - Integer type. Playback status. <a href="#label_Audio_map2">click here</a> for the description of this parameter.
 
@@ -375,7 +375,7 @@ This method plays audio stream. It supports audio stream in MP3, AMR, and WAV fo
 
 **Parameter:**
 
-- `format` - Integer type. The audio stream format. `2` - `WAVPCM`，`3` - `MP3`，`4` - `AMRNB`.
+- `format` - Integer type. The audio stream format. `2` - `WAVPCM`,`3` - `MP3`,`4` - `AMRNB`.
 - `buf` - Binary file. The content of the audio stream.
 
 **Return value:**
@@ -410,7 +410,7 @@ This method plays tone, and automatically stops playing after playing for a peri
 
 **Parameter:**
 
-- `tone` - Integer type. The type of tone. Range: `0–15`. Key tone (0~9, A, B, C, D, #, *)，`16`: dialing tone.
+- `tone` - Integer type. The type of tone. Range: `0–15`. Key tone (0~9, A, B, C, D, #, *),`16`: dialing tone.
 - `time` - Integer type. Playback time. Unit: ms. `0` indicates always playing without stopping.
 
 **Return Value:**

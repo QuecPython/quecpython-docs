@@ -90,11 +90,11 @@ camCapture.close()
 
 This method disables the camera capturing feature.
 
-**Parameter：**
+**Parameter:**
 
 None
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 
@@ -106,13 +106,13 @@ camCaputre.start(width,  height, pic_name)
 
 This method starts capturing and saving the image.
 
-**Parameter：**
+**Parameter:**
 
 - `width` - Integer type. The horizontal resolution of the saved image.
 - `height` - Integer type. The vertical resolution of the saved image.
 - `pic_name` - String type. The name of the image. You don't have to add `.jpeg` suffix to the image name as it will be added automatically.
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 
@@ -126,7 +126,7 @@ camCapture.callback(cb)
 
 This method sets the callback function of camera capturing.
 
-**Parameter：**
+**Parameter:**
 
 - `cb` - The callback function of camera capture. The prototype is as follows:
 
@@ -134,13 +134,13 @@ This method sets the callback function of camera capturing.
   cb(result_list)
   ```
 
-  **Parameter of the Callback Function：**
+  **Parameter of the Callback Function:**
 
   - `result_list[0]` - Integer type. The save result. `0` indicates successful execution and other values indicate failed execution.
 
   - `result_list[1]` - String type. The name of the saved image.
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 

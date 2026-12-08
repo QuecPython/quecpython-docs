@@ -132,7 +132,7 @@ class aht10class():
 
     def aht10_transformation_temperature(self, data):
         r_data = data
-        #　Convert the temperature according to descriptions in the data manual 
+        # Convert the temperature according to descriptions in the data manual 
         humidity = (r_data[0] << 12) | (
             r_data[1] << 4) | ((r_data[2] & 0xF0) >> 4)
         humidity = (humidity/(1 << 20)) * 100.0

@@ -1,4 +1,4 @@
-# Helios SDK Development Guide__Advanced
+# Helios SDK Development Guide - Advanced
 
 ## 1. Executing Script Files from QuecPython File System
 
@@ -40,7 +40,7 @@ Double-click `QPYcom.exe` in the tool's root directory to open the tool.
 
 **Step 2: Open USB Serial Port**
 
-Follow ***Step 3*** in ***Section 3*** of *Helios SDK Development Guide__Intermediate* to select the corresponding port from the drop-down menu of `Ports` in QPYcom. In this example, it is COM5.
+Follow ***Step 3*** in ***Section 3*** of *Helios SDK Development Guide - Intermediate* to select the corresponding port from the drop-down menu of `Ports` in QPYcom. In this example, it is COM5.
 
 Click **`Open port`** to enter the command interaction interface by default. The interface is shown in the following figure:
 
@@ -147,7 +147,7 @@ In the Makefile, when splitting one command into multiple lines, a backslash `\`
 
 Because the script files under *services\microPython\ports\quectel\core* are compiled into the firmware package in binary form and exist as built-in libraries, the compilation command needs to be executed to compile a new firmware package.
 
-Refer to ***Section 2*** of *Helios SDK Development Guide__Intermediate* for the compilation command.
+Refer to ***Section 2*** of *Helios SDK Development Guide - Intermediate* for the compilation command.
 
 **Step 5: Download Firmware and Verify Functionality**
 
@@ -316,7 +316,7 @@ $(NAME)_SRCS = \
 
 **Step 4: Compile the Firmware**
 
-Refer to ***Section 2*** of *Helios SDK Development Guide__Intermediate* for compiling the new QuecPython firmware.
+Refer to ***Section 2*** of *Helios SDK Development Guide - Intermediate* for compiling the new QuecPython firmware.
 
 **Step 5: Download the Firmware and Verify Functionality**
 

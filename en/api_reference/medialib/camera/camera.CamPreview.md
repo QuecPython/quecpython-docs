@@ -62,11 +62,11 @@ camPreview.open()
 
 This method enables the camera preview feature.
 
-**Parameter：**
+**Parameter:**
 
 None
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.
 
@@ -78,10 +78,10 @@ camPreview.close()
 
 This method disables the camera preview feature.
 
-**Parameter：**
+**Parameter:**
 
 None
 
-**Return Value：**
+**Return Value:**
 
 `0` - Successful execution; Other values - Failed execution.

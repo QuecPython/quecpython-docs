@@ -2,7 +2,7 @@
 
 ### **What are the conditions for a module to enter low power consumption?**
 
-The following conditions must be met：
+The following conditions must be met:
 
 *    Unplugged USB, USB\_VBUS has no external voltage.
 
@@ -50,7 +50,7 @@ The working modes of BC25 can be divided into following three types:
 
     The network is in eDRX state or PSM state and cannot receive downlink data. After entering sleep, in order to minimize the power consumption of the module, the relevant peripherals will be turned off, the serial port will no longer respond to AT commands and the CPU will stop running. In this situation, the module status will be close to the shutdown state and only RTC works inside the module.
 
-Power consumption in each mode：
+Power consumption in each mode:
 
 *   Active mode: The network is active and the power consumption is high, which is necessary. There are three low-power consumption network application modes: DRX, eDRX and PSM. Among them, DRX is oriented to Idle state; eDRX can either be Idle state or sleep state; while the PSM is oriented to sleep state.
 

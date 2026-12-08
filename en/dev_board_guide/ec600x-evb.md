@@ -144,7 +144,7 @@ The following are the hardware preparation steps after you receive the developme
 
 >  Devices such as <font color='red'>Mobile ECM Network Adapter </font> or <font color='red'>CDC Ethernet Control Model (ECM) </font> being unrecognized is normal. It does not affect firmware flashing or subsequent development, and can be ignored.
 
-- Right-click 【**My Computer**】 — select 【**Manage**】 — select 【**Device Manager**】, then select 【**Ports**】 in Device Manager. After opening the page as shown, if a serial port starting with **Quectel USB** is refreshed, the USB driver has been installed successfully.
+- Right-click [**My Computer**] — select [**Manage**] — select [**Device Manager**], then select [**Ports**] in Device Manager. After opening the page as shown, if a serial port starting with **Quectel USB** is refreshed, the USB driver has been installed successfully.
 
 
 ### Tool Installation

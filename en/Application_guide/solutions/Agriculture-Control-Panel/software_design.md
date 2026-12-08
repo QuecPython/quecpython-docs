@@ -1,4 +1,4 @@
-# Software designt
+# Software design
 
 
 
@@ -72,13 +72,13 @@ def publish(event, msg=None):
 
 def publish_async(event, msg=None):
     """
-    异步发送
+    Async send
     """
     return event_store.fire_async(event, msg)
 
 def publish_sync(event, msg=None):
     """
-    同步发送
+    Sync send
     """
     return event_store.fire_sync(event, msg)
 ```
@@ -271,11 +271,11 @@ Create a smart agriculture project and choose a suitable layout template and bac
 
 This section will start drawing the various modules in the homepage.
 
-1.**Left navigation bar**：
+1.**Left navigation bar**:
 
 ![](../../media/solutions/Agriculture-Control-Panel/UI_Shortcut_Bar.png)
 
-- **component**: imgbtn。
+- **component**: imgbtn.
 - **icon**: Use easily recognizable icons as shortcuts to access homepage, display data, settings, controls, and other functions.
 - **layout**: The icon is vertically aligned and placed on the left side of the interface for easy use.
 - **interactivity**: Add a selection effect to the icon to enhance the interactive experience.
@@ -295,11 +295,11 @@ When using the `imgbtn` component in GUI Guider software to create the left shor
   - Each `imgbtn` should be configured with the correct event handler to ensure that the user can trigger the correct action or navigate to the corresponding interface when clicking.
   - If the function represented by `imgbtn` is currently activated or located on the current page, it should be displayed in different visual styles to indicate its activity status.
 
-2.**Top Information Display Bar**：
+2.**Top Information Display Bar**:
 
 ![](../../media/solutions/Agriculture-Control-Panel/UI_Information_Display_Bar.png)
 
-- **component**: label、image.
+- **component**: label,image.
 - **Operator information**: Display the mobile operator or network status on the top left side of the interface.
 - **Time display**: Display the current time in the middle position at the top of the interface.
 - **Signal strength and battery level indication**: Display icons for Wi Fi or network signal strength and current battery level on the top right side of the interface.
@@ -323,7 +323,7 @@ When using GUI Guider software to design the top information display bar of the 
 
 ![](../../media/solutions/Agriculture-Control-Panel/UI_Weather_Column.png)
 
-- **component**: label、container、image。
+- **component**: label,container,image.
 - **Current Weather**: Display the current weather conditions and temperature.
 - **Future weather forecast**: Provide horizontal scrolling or small grids next to or below the current weather to display the weather forecast for the next few days.
 
@@ -358,7 +358,7 @@ When using GUI Guider software to design the top information display bar of the 
 
 ![](../../media/solutions/Agriculture-Control-Panel/UI_History_Curve_Bar.png)
 
-- **component**: container，chart ，label。
+- **component**: container,chart ,label.
 - **Chart Style**: Use a line graph to display historical data trends of temperature and humidity.
 - **Timing**: Provide options to view data from different time periods, such as day, week, and month.
 - **Interactivity**: Allow users to hover or click on points on the chart to view specific data points.
@@ -383,7 +383,7 @@ When using GUI Guider to design the temperature history curve on the lower left 
 
 ![](../../media/solutions/Agriculture-Control-Panel/UI_Parameter_Display_Bar.png)
 
-- **component**: container，label。
+- **component**: container,label.
 - **Data display block**: Display key parameters in the form of independent "blocks" or "cards", such as current readings of soil pH, soil temperature, oxygen and carbon dioxide concentrations, etc.
 
 When designing the environmental parameter display on the upper right side of the smart agriculture graphical interface in GUI Guider software, the 'label' and 'container' components can be used to clearly display key information such as soil pH value, oxygen concentration, soil moisture, and carbon dioxide concentration. The following are detailed design steps:
@@ -400,7 +400,7 @@ When designing the environmental parameter display on the upper right side of th
 
 ![](../../media/solutions/Agriculture-Control-Panel/UI_Alarm_Information_Bar.png)
 
-- **component**: container，label，table。
+- **component**: container,label,table.
 - **list view**: Display recent alerts and warnings in the form of a list or log.
 - **priority indication**: Use color coding or icons to indicate the priority or severity of alarms.
 - **interactivity**: Allow users to click on the alarm to obtain more details or confirm and clear notifications.

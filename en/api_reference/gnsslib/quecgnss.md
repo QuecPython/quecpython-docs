@@ -83,7 +83,7 @@ $GNGSA,A,3,31,3
 ##  Overview of GNSS Positioning Data
 
 ```python
-NMEA Port Data Classification:：
+NMEA Port Data Classification::
                 $GPGGA Global Positioning System Fix Data
                 $GPGSA GNSS DOP and Active Satellites 
                 $GPGSV GNSS Satellites in View
@@ -91,7 +91,7 @@ NMEA Port Data Classification:：
                 $GPVTG Course Over Ground and Ground Speed 
                 $GPDTM Datum Reference
                 $GPGNS GNSS Fix Data
-NMEA Sentence Parsing：
+NMEA Sentence Parsing:
 The basic format of the GSV sentence is as follows:
 
                 $GPGSV,(1),(2),(3),(4),(5),(6),(7),...,(4),(5),(6),(7)*hh(CR)(LF)
@@ -359,7 +359,7 @@ On some modules, GNSS and LTE share RF resources. This interface is used to cont
 
 **Parameter**
 
-`Priority`， integer type, sets the priority value between GNSS and LTE.
+`Priority`, integer type, sets the priority value between GNSS and LTE.
 
 Correspondence of priority levels for GNSS/LTE on different platforms:
 
@@ -412,7 +412,7 @@ Sets GNSS parameters, including satellite system, NMEA sentence types, whether t
 
 **Parameter Description**
 
-* `config_type`，int，The types of GNSS configuration options to be set are as follows:
+* `config_type`,int,The types of GNSS configuration options to be set are as follows:
 
 | Value | Description        |
 | ---- | ---------------------- |
@@ -422,9 +422,9 @@ Sets GNSS parameters, including satellite system, NMEA sentence types, whether t
 | 3    | Configure whether to enable APFLASH |
 | 4    | Configure whether to enable GNSS backup power |
 
-* `config_value`，int，The values of GNSS configuration options and their meanings are as follows:
+* `config_value`,int,The values of GNSS configuration options and their meanings are as follows:
 
-Satellite System（config_type = 0）：
+Satellite System(config_type = 0):
 
 | Value | Description             |
 | ----- | ----------------------- |
@@ -436,7 +436,7 @@ Satellite System（config_type = 0）：
 | 6     | GPS + Galileo           |
 | 7     | BeiDou                  |
 
-EG800AKXX_11LG/LN EG800ZCN_LG Series Satellite System(EG800AKCN_11LG only supports BeiDou, and does not support other constellations.)（config_type = 0）：
+EG800AKXX_11LG/LN EG800ZCN_LG Series Satellite System(EG800AKCN_11LG only supports BeiDou, and does not support other constellations.)(config_type = 0):
 
 NOTICE:The selection of the satellite system is related to the GNSS hardware.
 The GNSS hardware within different modules comes from different manufacturers,
@@ -508,7 +508,7 @@ Reads GNSS parameters, including satellite system, NMEA sentence types, whether 
 
 **Parameter Description**
 
-* `config_type`，int，The types of GNSS configuration options to be read are as follows：
+* `config_type`,int,The types of GNSS configuration options to be read are as follows:
 
 | Value | Description        |
 | ---- | ---------------------- |
@@ -520,9 +520,9 @@ Reads GNSS parameters, including satellite system, NMEA sentence types, whether 
 
 **Return Value**
 
-int，Meanings are as follows (–1 indicates failure).
+int,Meanings are as follows (–1 indicates failure).
 
-Satellite System（config_type = 0）：
+Satellite System(config_type = 0):
 
 | Value | Description             |
 | ----- | ----------------------- |
@@ -535,7 +535,7 @@ Satellite System（config_type = 0）：
 | 7     | BeiDou                  |
 
 
-EG800AKXX_11LG/LN EG800ZCN_LG Series Satellite System(EG800AKCN_11LG only supports BeiDou, and does not support other constellations.)（config_type = 0）：
+EG800AKXX_11LG/LN EG800ZCN_LG Series Satellite System(EG800AKCN_11LG only supports BeiDou, and does not support other constellations.)(config_type = 0):
 
 NOTICE:The selection of the satellite system is related to the GNSS hardware.
 The GNSS hardware within different modules comes from different manufacturers,

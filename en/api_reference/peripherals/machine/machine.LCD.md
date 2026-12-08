@@ -152,7 +152,7 @@ This method initializes MIPI and passes parameters according to key-value pairs.
 
 Error codes - Failed execution
 
-**Pin Description of MIPI Screen：**
+**Pin Description of MIPI Screen:**
 
 | Pin Name | EC600U Series Module | EC200U Series Module |
 | -------- | -------------------- | -------------------- |

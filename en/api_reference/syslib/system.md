@@ -8,7 +8,7 @@ Applicable modules: EC100Y(V0009) and above; EC600S(V0002) and above.
 ### `system.replSetEnable`
 
 ```python
-system.replSetEnable(flag，**kw_args)
+system.replSetEnable(flag,**kw_args)
 ```
 
 Enables or disables interaction protection.

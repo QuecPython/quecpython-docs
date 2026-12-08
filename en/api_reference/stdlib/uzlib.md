@@ -27,5 +27,5 @@ Returns the compressed bytes object. `wbits` is the window size of DEFLATE dicti
 class uzlib.DecompIO(stream, wbits=0)
 ```
 
-Creates a `stream` decorator that allows data to be transparently compressed in another stream. This indicates the data can be greater than the compressive stream of available heap size. In addition to the values described above, wbits can have values 24.. 31 (16 + 8.. 15), which indicates that the input stream has the gzip header.
+Creates a `stream` decorator that allows data to be transparently compressed in another stream. This indicates the data can be greater than the compressive stream of available heap size. In addition to the values described above, wbits can have values 24. 31 (16 + 8. 15), which indicates that the input stream has the gzip header.
 

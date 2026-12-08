@@ -222,7 +222,7 @@ Send instructions to the device end for device control and data exchange through
 #### Firmware Upgrade
 
 1. Create firmware upgrade differential package (contact firmware developers);
-2. Create an OTA module and name it after the device platform, such as: ` EC200U-EUAA`。
+2. Create an OTA module and name it after the device platform, such as: ` EC200U-EUAA`.
 
 ![aliyun_ota_fota_module](../../media/solutions/tracker/aliyun_ota_fota_module.png)
 
@@ -250,13 +250,13 @@ Send instructions to the device end for device control and data exchange through
 
 #### Project Upgrade
 
-1. Create an OTA module named `PROJECT-NAME` in `settings.py`, for example: ` QuecPython-Tracker`。
+1. Create an OTA module named `PROJECT-NAME` in `settings.py`, for example: ` QuecPython-Tracker`.
 
 ![aliyun_ota_sota_module](../../media/solutions/tracker/aliyun_ota_sota_module.png)
 
 2. Change the file extension of the project that needs to be upgraded to `.bin`
 3. Create OTA upgrade package
-    + Here, it is necessary to write the device full path file name corresponding to the upgrade file name in the custom information pushed to the device, such as：`{"files":{"common.bin":"/usr/modules/common.py","settings.bin":"/usr/settings.py","test_tracker.bin":"/usr/test_tracker.py"}}`
+    + Here, it is necessary to write the device full path file name corresponding to the upgrade file name in the custom information pushed to the device, such as:`{"files":{"common.bin":"/usr/modules/common.py","settings.bin":"/usr/settings.py","test_tracker.bin":"/usr/test_tracker.py"}}`
 
 ![aliyun_ota_sota_upgrade_package](../../media/solutions/tracker/aliyun_ota_sota_upgrade_package.png)
 

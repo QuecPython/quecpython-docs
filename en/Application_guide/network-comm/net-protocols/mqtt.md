@@ -19,7 +19,7 @@ MQTT plays a significant role in various fields, including the Internet of Thing
 
 1. Internet of Things (IoT): MQTT is one of the most commonly used communication protocols in IoT applications. It is suitable for scenarios involving a large number of connected devices, offering reliable message delivery and real-time communication. MQTT's lightweight nature allows it to operate in resource-constrained devices and network environments, while supporting the publish-subscribe pattern and asynchronous communication, enabling devices to exchange information, monitor, and control in real time.
 2. Sensor Networks: MQTT can be employed for data collection and real-time monitoring in sensor networks. Sensors can publish data to specific topics, and subscribers can subscribe to topics of interest to receive sensor data. MQTT's low bandwidth consumption and efficient message delivery mechanism make it a reliable choice for data transmission in sensor networks.
-3. Remote Monitoring and Control: MQTT makes remote monitoring and control straightforward and reliable.  Real-time monitoring of device status, sensor data, and remote control can be performed through MQTT. This is highly beneficial in applications such as smart homes, smart cities, and industrial automation etc..
+3. Remote Monitoring and Control: MQTT makes remote monitoring and control straightforward and reliable.  Real-time monitoring of device status, sensor data, and remote control can be performed through MQTT. This is highly beneficial in applications such as smart homes, smart cities, and industrial automation etc.
 4. Real-time Data Transmission: MQTT's asynchronous communication mechanism makes it well-suited for real-time data transmission scenarios. It can transmit data with minimal latency, enabling real-time monitoring and communication. For instance, in financial trading systems, MQTT can be used to transmit real-time market data to trading systems and investors.
 5. Message Push and Notifications: MQTT's publish-subscribe pattern makes it an ideal choice for message push and notifications. The server can publish messages to specific topics, and subscribers will receive these messages in real time. This is valuable for push notifications in applications, chat applications, and real-time data updates.
 6. Connected Vehicles (Connected Car): MQTT can be employed for communication between vehicles and between vehicles and cloud platforms. It can support functionalities such as vehicle status monitoring, vehicle diagnostics, and remote control, enhancing vehicle safety and efficiency.
@@ -41,7 +41,7 @@ Through these mechanisms, MQTT achieves reliable message delivery, decoupling, a
 
 ![image-20230701163911290](../../media/network-comm/net-protocols/mqtt/mqtt_1.png)
 
-- MQTT Client: An MQTT client refers to a device or application that connects to an MQTT server. Each client is identified by a unique client identifier, which is used by the server to distinguish and differentiate between different clients. In QuecPython, we use `umqtt` to implement MQTT clients. A connection object is created by passing initialization parameters, and for more details, [click here](../../../api_reference/networklib/umqtt.md#umqtt.MQTTClient).
+- MQTT Client: An MQTT client refers to a device or application that connects to an MQTT server. Each client is identified by a unique client identifier, which is used by the server to distinguish and differentiate between different clients. In QuecPython, we use `umqtt` to implement MQTT clients. A connection object is created by passing initialization parameters, and for more details, [click here](../../../api_reference/networklib/umqtt.md#MQTTClient).
 
   ```python
   from umqtt import MQTTClient
@@ -52,14 +52,14 @@ Through these mechanisms, MQTT achieves reliable message delivery, decoupling, a
 
   - `client_id` - String type. A unique client ID.
   - `server` - String type. Server address.  It can be an IP address or a domain name.
-  - `port` -Integer type.  Server port (optional). Default port: 1883. Please note that  the default port of MQTT over SSL/TLS is 8883。
+  - `port` -Integer type.  Server port (optional). Default port: 1883. Please note that  the default port of MQTT over SSL/TLS is 8883.
   - `user` - String type. The user name registered on the server (optional).
   - `password` - String type. Password registered on the server (optional).
   - `keepalive` - Integer type. Keep alive  timeout of the client (optional). Default value: 0.
   - `ssl` - Boolean value type. Enable or disable SSL/TLS support (optional).
   - `ssl_params` - String type. SSL/TLS  parameter (optional).
   - `reconn` -  Boolean value type. Control whether to use the internal re-connected flag. True means to enable (default).
-  - `version` - Integer type. The MQTT version selected (optional). 3 represents MQTTv3.1; 4 represents MQTTv3.1.1 (default)。
+  - `version` - Integer type. The MQTT version selected (optional). 3 represents MQTTv3.1; 4 represents MQTTv3.1.1 (default).
 
 - MQTT Server: The MQTT server, also known as a broker, is responsible for receiving and forwarding messages, managing subscription relationships, and maintaining connection with the clients. It listens on a specified port, awaiting client connection requests, and processes them accordingly. The server actively distributes topic messages to clients that have subscribed to those topics and the clients will receive the meddages.
 
@@ -292,7 +292,7 @@ The steps of client subscribing a topic and receiving the topic message pushed f
 mqtt_cli_obj.publish("/public/TEST/QuecPython2023_A", "Hello, PC", qos=0)
 ```
 
-Running Result：
+Running Result:
 
 ![image-20230711113002143](../../media/network-comm/net-protocols/mqtt/image-20230711113002143.png)
 

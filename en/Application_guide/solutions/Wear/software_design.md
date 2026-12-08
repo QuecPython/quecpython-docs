@@ -330,16 +330,16 @@ This section mainly draws the dial homepage, explains the page layout, and how t
 
 ![](../../media/solutions/Wear/image-20231124113553528.png)	
 
-- **component：** obj， img， label。
+- **component:** obj, img, label.
 - **Operator and Signal (Box 1):** is an obj with another img display signal inside, The label displays the operator, which is aligned to the left in the layout, with a 4px gap between the weapon img and the label.
   - The size of obj is the specific length multiplied by 20px.
   - The img size is 20px * 20px.
 - **Navigation and battery level (Box 2):** is an obj with another navigation img and battery level img inside, with an 8px interval in between, with a size of.
-  - obj size is 48px * 20px。
-  - img size is 20px * 20px。
+  - obj size is 48px * 20px.
+  - img size is 20px * 20px.
 - **top layout:**
-  - flex layout， Default spindle horizontal direction.
-  - size is 240px * 34px。
+  - flex layout, Default spindle horizontal direction.
+  - size is 240px * 34px.
   - Layout the container with the main axis aligned left and right in the space between.
   - All sub attributes use flex end alignment, representing bottom alignment along the vertical axis.
   - The layout padding is 0px above, 12px to the right, 4px to the bottom, and 12px to the left.

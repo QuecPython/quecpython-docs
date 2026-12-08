@@ -14,7 +14,7 @@ class misc.PowerKey()
 
 Returns the created object. 
 
-**Example：**
+**Example:**
 
 ```python
 from misc import PowerKey
@@ -71,7 +71,7 @@ def pwk_callback(status):
 pk.powerKeyEventRegister(pwk_callback)
 ```
 
-For ECX00U/EG91XU series modules：
+For ECX00U/EG91XU series modules:
 
 ```python
 from misc import PowerKey

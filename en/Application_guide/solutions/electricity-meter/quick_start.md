@@ -16,7 +16,7 @@
 
 ## Environment construction
 
-- Download and install drivers：[Quectel_Windows_USB_DriverU](https://codeload.github.com/QuecPython/solution-wearable/zip/refs/tags/v1.0.1)
+- Download and install drivers:[Quectel_Windows_USB_DriverU](https://codeload.github.com/QuecPython/solution-wearable/zip/refs/tags/v1.0.1)
 - Download and install [VSCode](https://code.visualstudio.com/)
 - Download and install [QPYCom](https://developer.quectel.com/wp-content/uploads/2024/09/QPYcom_V4.1.0.zip) 
 - Download [EG912U firmware](https://developer.quectel.com/wp-content/uploads/2024/09/QPY_OCPU_BETA0002_EG912U_GLAA_FW.zip)

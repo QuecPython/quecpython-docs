@@ -1,4 +1,4 @@
-# Helios SDK Development Guide__Getting Started
+# Helios SDK Development Guide - Getting Started
 
 ## 1. SDK Overview
 

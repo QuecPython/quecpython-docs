@@ -9,7 +9,7 @@ This class provides read and write interfaces for PCM audio data, the PCM data c
 ### `audio.Audio.PCM`
 
 ```python
-class audio.Audio.PCM(mic_dev, channel, samplerate, flag，mode， periodcnt)
+class audio.Audio.PCM(mic_dev, channel, samplerate, flag,mode, periodcnt)
 ```
 
 Create an Audio object.

@@ -14,7 +14,7 @@ This class transmits data through the UART.
 <ul>
 <li><p><code>UARTn</code> - UART number, int type, UARTn description is as follows:<br/><code>UART0</code> - DEBUG PORT <br/><code>UART1</code> - BT PORT <br/><code>UART2</code> - MAIN PORT <br/><code>UART3</code> - USB CDC PORT <br/><code>UART4</code> - STDOUT PORT <br/></p>
 </li>
-<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>、<code>9600</code>、<code>19200</code>、<code>38400</code>、<code>57600</code>、<code>115200</code>、<code>230400</code>.<br/></p></li>
+<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>,<code>9600</code>,<code>19200</code>,<code>38400</code>,<code>57600</code>,<code>115200</code>,<code>230400</code>.<br/></p></li>
 <li><p><code>databits</code> - The data bit only supports 8 bits, int type.<br/></p></li>
 <li><p><code>parity</code> - Parity (0-None, 1-even, 2-odd), int type.<br/></p></li>
 <li><p><code>stopbits</code> - Stop bit [1 ~ 2], int type.<br/></p></li>
@@ -30,7 +30,7 @@ This class transmits data through the UART.
 <ul>
 <li><p><code>UARTn</code> - UART number, int type, UARTn description is as follows:<br/><code>UART0</code> - DEBUG PORT <br/><code>UART1</code> - BT PORT <br/><code>UART2</code> - MAIN PORT <br/><code>UART3</code> - USB CDC PORT <br/></p>
 </li>
-<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>、<code>9600</code>、<code>19200</code>、<code>38400</code>、<code>57600</code>、<code>115200</code>、<code>230400</code>.<br/></p></li>
+<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>,<code>9600</code>,<code>19200</code>,<code>38400</code>,<code>57600</code>,<code>115200</code>,<code>230400</code>.<br/></p></li>
 <li><p><code>databits</code> - Data bits [5-8], int type.<br/></p></li>
 <li><p><code>parity</code> - Parity (0-None, 1-even, 2-odd), int type.<br/></p></li>
 <li><p><code>stopbits</code> - Stop bit [1 ~ 2], int type.<br/></p></li>
@@ -46,7 +46,7 @@ This class transmits data through the UART.
 <ul>
 <li><p><code>UARTn</code> - UART number, int type, UARTn description is as follows:<br/><code>UART0</code> - DEBUG PORT <br/><code>UART1</code> - BT PORT <br/><code>UART2</code> - MAIN PORT <br/><code>UART3</code> - USB CDC PORT <br/></p>
 </li>
-<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>、<code>9600</code>、<code>19200</code>、<code>38400</code>、<code>57600</code>、<code>115200</code>、<code>230400</code>.<br/></p></li>
+<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>,<code>9600</code>,<code>19200</code>,<code>38400</code>,<code>57600</code>,<code>115200</code>,<code>230400</code>.<br/></p></li>
 <li><p><code>databits</code> - Data bits [8], int type.<br/></p></li>
 <li><p><code>parity</code> - Parity (0-None, 1-even, 2-odd), int type.<br/></p></li>
 <li><p><code>stopbits</code> - Stop bit [1 ~ 2], int type.<br/></p></li>
@@ -64,7 +64,7 @@ This class transmits data through the UART.
 <ul>
 <li><p><code>UARTn</code> - UART number, int type, UARTn description is as follows:<br/><code>UART0</code> - DEBUG PORT <br/><code>UART1</code> - BT PORT <br/><code>UART2</code> - MAIN PORT <br/><code>UART3</code> - USB CDC PORT <br/></p>
 </li>
-<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>、<code>9600</code>、<code>19200</code>、<code>38400</code>、<code>57600</code>、<code>115200</code>、<code>230400</code>.<br/></p></li>
+<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>,<code>9600</code>,<code>19200</code>,<code>38400</code>,<code>57600</code>,<code>115200</code>,<code>230400</code>.<br/></p></li>
 <li><p><code>databits</code> - Data bits [5-8], int type.<br/></p></li>
 <li><p><code>parity</code> - Parity (0-None, 1-even, 2-odd), int type.<br/></p></li>
 <li><p><code>stopbits</code> - Stop bit [1 ~ 2], int type.<br/></p></li>
@@ -81,7 +81,7 @@ This class transmits data through the UART.
 <ul>
 <li><p><code>UARTn</code> - UART number, int type, UARTn description is as follows:<br/><code>UART0</code> - DEBUG PORT <br/><code>UART1</code> - BT PORT <br/><code>UART2</code> - MAIN PORT <br/><code>UART3</code> - USB CDC PORT (BG95M3 is not supported.) <br/></p>
 </li>
-<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>、<code>9600</code>、<code>19200</code>、<code>38400</code>、<code>57600</code>、<code>115200</code>、<code>230400</code>.<br/></p></li>
+<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>,<code>9600</code>,<code>19200</code>,<code>38400</code>,<code>57600</code>,<code>115200</code>,<code>230400</code>.<br/></p></li>
 <li><p><code>databits</code> - Data bits [5-8], int type.<br/></p></li>
 <li><p><code>parity</code> - Parity (0-None, 1-even, 2-odd), int type.<br/></p></li>
 <li><p><code>stopbits</code> - Stop bit [1 ~ 2], int type.<br/></p></li>
@@ -97,7 +97,7 @@ This class transmits data through the UART.
 <ul>
 <li><p><code>UARTn</code> - UART number, int type, UARTn description is as follows:<br/><code>UART0</code> - DEBUG PORT <br/><code>UART1</code> - BT PORT <br/><code>UART2</code> - MAIN PORT <br/><code>UART3</code> - USB CDC PORT <br/></p>
 </li>
-<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>、<code>9600</code>、<code>19200</code>、<code>38400</code>、<code>57600</code>、<code>115200</code>、<code>230400</code>.<br/></p></li>
+<li><p><code>baudratec</code> - Baud rate, int type, supports common baud rates such as<code>4800</code>,<code>9600</code>,<code>19200</code>,<code>38400</code>,<code>57600</code>,<code>115200</code>,<code>230400</code>.<br/></p></li>
 <li><p><code>databits</code> - Data bits [5-8], int type.<br/></p></li>
 <li><p><code>parity</code> - Parity (0-None, 1-even, 2-odd), int type.<br/></p></li>
 <li><p><code>stopbits</code> - Stop bit [1 ~ 2], int type.<br/></p></li>
@@ -1240,7 +1240,7 @@ This class transmits data through the UART.
 <div class="content-QuecPython">
 <div class="EC200A">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>Uart0 is not recommended</p>
         <p>EC200ACN_LA,EC200AEU_V1HA,EC200AAU_V1HA,EC200ACN_V1DA module uart1 pin number is different from other models:</p>
         <p>EC200A already occupies UART1 and has an internal GNSS integrated.</p>
@@ -1251,7 +1251,7 @@ This class transmits data through the UART.
 
 <div class="EC200A-V1">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>Uart0 is not recommended
         <p>EC200AXX_V1 comes with a built-in GNSS series serial port 1 that is not functional.</p>
 </blockquote>
@@ -1259,70 +1259,70 @@ This class transmits data through the UART.
 
 <div class="UC200A">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>Uart0 is not recommended</p>
 </blockquote>
 </div>
 
 <div class="EC800M">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>Uart1 for EC800MCNGA, CNGB, and CNGD modules is not available</p>
 </blockquote>
 </div>
 
 <div class="EG800AK">
 <blockquote>
-<p>注意：</p>
-        <p>Uart1 for EG800AKXX_11LG series、EG800AKXX_11LN series modules is not available</p>
+<p>Attention:</p>
+        <p>Uart1 for EG800AKXX_11LG series,EG800AKXX_11LN series modules is not available</p>
 </blockquote>
 </div>
 
 <div class="EG800Z">
 <blockquote>
-<p>注意：</p>
+<p>Attention:</p>
         <p>Uart1 for EG800ZCN_LG modules is not available</p>
 </blockquote>
 </div>
 
 <div class="EG810M">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>Uart1 for EG810MCNGA, CNGB modules is not available</p>
 </blockquote>
 </div>
 
 <div class="EG800K">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>The uart1 of the EG800KCN module is not available</p>
 </blockquote>
 </div>
 
 <div class="EG915N">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>The uart4 of the EG915NEU_AG module is not available</p>
 </blockquote>
 </div>
 
 <div class="EC200U">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>EC200UXXAA module uart4 is not available</p>
 </blockquote>
 </div>
 
 <div class="EC600E">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>EC600ECN_LE&LQ module uart1 is not available</p>
 </blockquote>
 </div>
 
 <div class="EG912U">
 <blockquote>
-<p>Attention：</p>
+<p>Attention:</p>
         <p>EG912UGL_AA module uart4 is not available</p>
 </blockquote>
 </div>
@@ -1495,15 +1495,15 @@ This method sets the callback function of the UART. This callback function will 
 
   Parameter of the callback function:
 
-  - `result_list[0]`：Whether the data is received successfully. 
+  - `result_list[0]`:Whether the data is received successfully. 
 
     0 - Received successfully
 
     Others - Receiving failed
   
-  - `result_list[1]`：Port for receiving data.
+  - `result_list[1]`:Port for receiving data.
   
-  - `result_list[2]`：How much data is returned. 
+  - `result_list[2]`:How much data is returned. 
 
 **Return Value:**
 
@@ -1547,11 +1547,11 @@ PROJECT_VERSION = "1.0.1"
         UART1 – BT PORT
         UART2 – MAIN PORT
         UART3 – USB CDC PORT
- * Parameter2：Baud rate
- * Parameter3：Data bits  (5—8)
- * Parameter4：Parity  （0：NONE  1：EVEN  2：ODD）
- * Parameter5：Stop bits (1–2)
- * Parameter6：Flow control (0: FC_NONE  1: FC_HW)
+ * Parameter2:Baud rate
+ * Parameter3:Data bits  (5—8)
+ * Parameter4:Parity  (0:NONE  1:EVEN  2:ODD)
+ * Parameter5:Stop bits (1–2)
+ * Parameter6:Flow control (0: FC_NONE  1: FC_HW)
 '''
 
 

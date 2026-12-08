@@ -8,7 +8,7 @@ It will benefit us a lot by learning about basic knowledge on GPIO.
 
 The GPIO (Abbreviation of General-purpose input/out), a kind of input/output interface for general data, communicates with external electrical components or devices, which can be deployed in micro-processor, micro-controller and other embedded systems.
 
-See basic diagram as below：
+See basic diagram as below:
 
 ![GPIO_gpio_basic_structure](../../../media/hardware/peripheral-interfaces/GPIO/GPIO_gpio_basic_structure.png)
 
@@ -235,8 +235,8 @@ Disadvantage:
 Component
 
 - **RS trigger**: Normally, the basic bistable circuit is made by two NAND gates or NOR gates.
-- Two Inputs: **R** (Reset) & **S** (Set)。
-- Two outputs: **Q** & **~Q** (Inversion of Q)。
+- Two Inputs: **R** (Reset) & **S** (Set).
+- Two outputs: **Q** & **~Q** (Inversion of Q).
 
 Characteristic
 
@@ -381,10 +381,10 @@ For details, please refer to the [GPIO multiplexing table](https://developer.que
 | BG95_XX | √              | √             | √               | ×                 | √                | 21                 |
 | BG600L  | √              | √             | √               | ×                 | √                | 25                 |
 
-> Annotation：
+> Annotation:
 >
-> - √：Support
-> - ×：Do not support
+> - √:Support
+> - ×:Do not support
 
 
 
@@ -432,7 +432,7 @@ For specific method, please refer to [Pin.read](../../../../api_reference/periph
 
 When the GPIO is configured as input, its inner structure allows itself to detect and reflect the voltage imposed. It is available for you to read this status via querying internal register in micro-controller or `Pin.read`.
 
-HIGH: The voltage in GPIO is adjacent or equal to that in power supply such as 1.8 V or 3.3 V。
+HIGH: The voltage in GPIO is adjacent or equal to that in power supply such as 1.8 V or 3.3 V.
 
 LOW: The voltage in GPIO is adjacent or equal to that in GND.
 
@@ -456,14 +456,14 @@ For specific method, please refer to [Pin.write](../../../../api_reference/perip
 
 When the GPIO is configured as output mode, it is capable to output high or low level.
 
-- **HIGH**: The voltage in GPIO is adjacent or equal to that in power supply such as 3.3 V or 5 V。
+- **HIGH**: The voltage in GPIO is adjacent or equal to that in power supply such as 3.3 V or 5 V.
 - **LOW**: The voltage in GPIO is adjacent or equal to that in GND.
 
 Driver capability
 
 When configured as output, the GPIO is endowed with certain limited driver capability, which means it can provide or sink certain amount of current. If it is demanded to drive relatively huge load, the external circuit such as transistor or relay shall be applied.
 
-Applicable scenario：
+Applicable scenario:
 
 - **LED Indicator**: It is available to switch on/off LED via setting GPIO as high or low.
 - **Drive relay**: It is capable to control motor, light and other housekeeping appliances.
@@ -552,7 +552,7 @@ Enable
 - **Usage**: When the system is ready to process interrupt from specialized GPIO pin, please enable it. I.e. It shall be conducted after the system is initialized or former interrupt is accomplished.
 - **Operation**: There exists dedicated register or command in module to enable specific GPIO interrupt.
 
-Disable：
+Disable:
 
 - **Definition**: Stop GPIO pin from responding specialized event, that means the interrupt will not generate even if this event occurs.
 - **Usage**: When executing vital codes such as FW upgrade, system calibration or other operation that needs to be immune from interrupt, please disable interrupt. Moreover, it is also used in the preliminary stage of ISR to avoid triggering same interrupt again when processing it.
@@ -607,7 +607,7 @@ It mainly introduces applications related to GPIO.
 
 - When reading mechanical switch or button via GPIO, it may occur bounce. In this situation, the HW or SW debounce can be applied to solve.
 
-For specific, please refer to [Debounce](../README.md#Debounce).
+For specific, please refer to [Debounce](#Debounce).
 
 ### **Interrupt**:
 

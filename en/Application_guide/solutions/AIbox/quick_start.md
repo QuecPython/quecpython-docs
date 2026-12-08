@@ -14,9 +14,9 @@
 
 - Download and install EC800M series module driver: [QuecPython_USB_Driver_Win10_ASR](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/Quectel_Windows_USB_DriverA_Customer_V1.1.13.zip).
 - Download and install [VSCode](https://gitee.com/link?target=https%3A%2F%2Fcode.visualstudio.com%2F).
-- Download and unzip [QPYCom](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/QPYcom_V4.1.0.zip)。
+- Download and unzip [QPYCom](https://developer.quectel.com/en/wp-content/uploads/sites/2/2024/11/QPYcom_V4.1.0.zip).
 - [Download Firmware](../../media/solutions/AIbox/EC800MCNLE8.10.zip)
-- Download [Source code](https://codeload.github.com/QuecPython/AIBox/zip/refs/heads/main)。
+- Download [Source code](https://codeload.github.com/QuecPython/AIBox/zip/refs/heads/main).
 
 ##  Hardware connection
 

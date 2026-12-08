@@ -72,7 +72,7 @@ PWM_V2.open([frequency], [duty])
 
 This interface shall be called if it is needed to enable PWM output. The frequency and duty are optional parameters. If there is no need to upload parameter, it will output according to the parameter set in stage of creating object. It it is needed to upload both parameters, it will output in accordance with uploaded parameters. 
 
-Example：
+Example:
 
 ```python
 from misc import PWM_V2
@@ -95,7 +95,7 @@ This interface will be called if it is needed to stop PWM output.
 
 Necessary materials: EC600U module, Motor and Panel 
 
-How it works：
+How it works:
 
 Take 24V DC motor as an example, connect 24V DC power supply at both ends of the motor, the motor will rotate at full speed, if the 24V voltage is reduced to 2/3, that is, 16V, then the motor will run at 2/3 of the full speed. It is obvious that if it is needed to adjust the speed of the motor, you only need to control the voltage at both ends of the motor, the higher the voltage, the faster the motor speed.
 
@@ -155,7 +155,7 @@ while True:
 
 ## FAQ
 
-### 1. How to adjust duty dynamically？
+### 1. How to adjust duty dynamically?
 
 After creating PWM object, it is available to adjust duty ratio via `PWM.open()` instead of creating object each time. E.g. It is valid to set the duty ratio as 50% via `PWM.open (100.0,50)` and 25% via `PWM.open(100.0,25)`.
 
@@ -165,4 +165,4 @@ EC200A/EC600N/EC800N/EG912N: 1Hz~1MHz
 
 EC200U/EC600U/EG915U: 100Hz~1MHz
 
-BG95：293Hz-600kHz.
+BG95:293Hz-600kHz.

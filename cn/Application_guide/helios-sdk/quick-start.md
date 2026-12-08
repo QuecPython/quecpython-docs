@@ -1,4 +1,4 @@
-# Helios SDK开发指南__入门
+# Helios SDK开发指南 - 入门
 
 ## 1. SDK概述
 

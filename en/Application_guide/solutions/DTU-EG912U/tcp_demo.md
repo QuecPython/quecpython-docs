@@ -2,11 +2,11 @@
 
 ## Modifying a configuration file
 
-Path of the project configuration file：`code/dtu_config.json`。 
+Path of the project configuration file:`code/dtu_config.json`. 
 
-Perform the following configuration based on transparent transmission of TCP private server data：
+Perform the following configuration based on transparent transmission of TCP private server data:
 
-open TCP Server website ：http://tt.ai-thinker.com:8000/ttcloud
+open TCP Server website :http://tt.ai-thinker.com:8000/ttcloud
 
 - By default, the configuration item `system_config.cloud` is defined as `"tcp"` which means TCP transparent mode. The system will automatically read the configuration item `socket_private_cloud_config`.
 
@@ -46,7 +46,7 @@ open TCP Server website ：http://tt.ai-thinker.com:8000/ttcloud
 }
 ```
 
-The complete profile template is as follows：
+The complete profile template is as follows:
 
 ```json
 {
@@ -87,7 +87,7 @@ Parameter description:
 - `system_config.config`: Specifies the type of private cloud currently in use. tcp and mqtt are currently supported.
 - `mqtt_private_cloud_config`: MQTT private cloud configuration.
 - `socket_private_cloud_config`: tcp private cloud configuration.
-- `uart_config`：Set serial port parameters.
+- `uart_config`:Set serial port parameters.
 
 ## script is imported and run
 
@@ -95,7 +95,7 @@ After downloading and installing the **QPYCom** tool, use it to download the scr
 
 > 💡 **Tips**
 >
-> QPYCom Installation and use tutorials：https://developer.quectel.com/doc/quecpython/Application_guide/en/dev-tools/QPYcom/index.html
+> QPYCom Installation and use tutorials:https://developer.quectel.com/doc/quecpython/Application_guide/en/dev-tools/QPYcom/index.html
 
 ## Service debugging
 

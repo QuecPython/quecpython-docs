@@ -86,7 +86,7 @@ Click **Update** next to the red indicator light to enter the following interfac
 
 * Select **TEXT** at position ①.
 
-* Click **...** at position ②, and in the file selection window, navigate to the path where the module firmware package is located, and then go to the *DBG* directory in the firmware package to select the corresponding DB file.
+* Click **..** at position ②, and in the file selection window, navigate to the path where the module firmware package is located, and then go to the *DBG* directory in the firmware package to select the corresponding DB file.
 
 * Click **Update** at position ③. If the selected DB file matches the firmware in the module, you will see the indicator light on the right side of the CP section turn green.
 * After successfully matching the DB file, click **Close** at position ④ to return to the log output interface. At this point, the indicator light for Device 0 should also turn green.
@@ -223,7 +223,7 @@ Open *CATStudio*, and the following window will pop up by default. Select **Gene
 
 **Step 3: Load Log Files**
 
-After entering the *CATStudio* main interface, click **Open ZIP/ICL...** in the upper right corner. In the pop-up window, select the log file zip you exported earlier and wait for the zip to be decompressed and loaded.
+After entering the *CATStudio* main interface, click **Open ZIP/ICL..** in the upper right corner. In the pop-up window, select the log file zip you exported earlier and wait for the zip to be decompressed and loaded.
 
 ![](../../media/dev-tools/LogTool/CatStudio-load-zip-log.png)
 

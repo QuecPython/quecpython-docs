@@ -19,17 +19,17 @@ Overall, the business can be summarized as follows:
 ## directory structure
 
 - `usr`: 
-  - `_main.py`：main script
-  - `dtu_config.json`：configure file
-  - `dtu.py`：DTU module
-  - `logging.py`：logging module
-  - `cloud_abc.py`：cloud asb module
-  - `mqttIot.py`：Mqtt cloud module
-  - `network.py`：net
-  - `serial.py`：serial module
-  - `socketIot.py`：Socket module
-  - `threading.py`：thread, mutex, queue, etc.
-  - `utils.py`：tools
+  - `_main.py`:main script
+  - `dtu_config.json`:configure file
+  - `dtu.py`:DTU module
+  - `logging.py`:logging module
+  - `cloud_abc.py`:cloud asb module
+  - `mqttIot.py`:Mqtt cloud module
+  - `network.py`:net
+  - `serial.py`:serial module
+  - `socketIot.py`:Socket module
+  - `threading.py`:thread, mutex, queue, etc.
+  - `utils.py`:tools
 
 ## API Reference
 
@@ -101,7 +101,7 @@ Multiple object models are defined in this scheme, including the DTU object mode
 
 Define the DTU class in the `dtu.py` module, which is mainly used to manage the upstream and downstream business of serial ports, cloud, and data.
 
-`config`  property：
+`config`  property:
 
 There is a property `config` in the DTU object, which is a class `Configure` object used to manage application configuration. As follows:
 
@@ -150,7 +150,7 @@ def cloud(self):
     return cloud
 ```
 
-`__create_cloud` method：
+`__create_cloud` method:
 
 This method is used to actually create cloud objects. If the user customizes cloud objects, they need to add custom object initialization in this function.
 

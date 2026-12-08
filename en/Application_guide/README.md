@@ -131,14 +131,14 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 
 - [Coze Platform Websocket Quecpython Access](solutions/CozeWebsocket/README.md)
 
-- [QuecDuion Development Kit](solutions/QuecDuion.md)
+- [QuecDuino Development Kit](solutions/QuecDuion.md)
 
   </details>
 
 <details>
     <summary>Helios SDK</summary>
 
-- [Helios SDK Development Guide__Getting Started](helios-sdk/quick-start.md)
-- [Helios SDK Development Guide__Intermediate](helios-sdk/junior.md)
-- [Helios SDK Development Guide__Advanced](helios-sdk/advanced.md)
+- [Helios SDK Development Guide - Getting Started](helios-sdk/quick-start.md)
+- [Helios SDK Development Guide - Intermediate](helios-sdk/junior.md)
+- [Helios SDK Development Guide - Advanced](helios-sdk/advanced.md)
   </details>

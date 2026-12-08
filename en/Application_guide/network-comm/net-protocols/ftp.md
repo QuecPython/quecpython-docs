@@ -230,7 +230,7 @@ else:
     return False
 ```
 
-Running Result：
+Running Result:
 
 ![image-20230711145324194](../../media/network-comm/net-protocols/ftp/image-20230711145324194.png)
 

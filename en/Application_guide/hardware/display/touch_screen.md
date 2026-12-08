@@ -18,7 +18,7 @@ Here are some common types of touchscreens, along with their working principles,
 3. **Infrared Touchscreen**:
    - **Working Principle**: Infrared touchscreens detect touch positions by measuring the interruption of infrared light caused by the touch. The screen edges are equipped with infrared emitters and receivers, and when a touch event occurs, it blocks some of the infrared light.
    - **Characteristics**: Supports multi-touch and can be touched with any object. The downside is lower accuracy compared to capacitive and resistive touchscreens and susceptibility
-- **Applications**: Infrared touchscreens are typically used in large display devices, such as interactive TVs, electronic whiteboards, and more..
+- **Applications**: Infrared touchscreens are typically used in large display devices, such as interactive TVs, electronic whiteboards, and more.
 
 4. **Surface Acoustic Wave (SAW) Touchscreen**:
 

@@ -5,7 +5,7 @@
 IIC (Inter-Integrated Circuit) bus is a two-wire serial bus developed by PHILIPS. It's used to connect micro-controller and its peripherals. IIC and I2C are the same thing, it's just the name difference.
 The serial bus, composed by Serial Data (SDA) wire and Serial Clock (SCL) wire, is able to send and receive data. An IIC device can either be a master or a slave. Normally, a master would be paired with one or more slaves and responsible for starting and ending a communication session. At the time being, QuecPython cellular modules can be a master only.
 
-IIC Topology：
+IIC Topology:
 
 <img src="../../media/hardware/peripheral-interfaces/IIC/IIC_topology.png" style="border-style: solid; border-radius: 10px; color:  #f1f1f1;" border=3 alt="">
 
@@ -110,9 +110,9 @@ I2C.read(slaveaddress, addr, addr_len, r_data, datalen, delay)
 When receiving data over IIC, a couple of points should be noted:
 
 
-**1. Buffer management：** It is vital to manage buffer correctly. If data is not read before being overwritten by new data, there might be a data loss. Therefore, ensure data are read and processed in time before it's overwritten.
+**1. Buffer management:** It is vital to manage buffer correctly. If data is not read before being overwritten by new data, there might be a data loss. Therefore, ensure data are read and processed in time before it's overwritten.
 
-**2. The `delay` parameter：** After receiving commands from the slave, some IIC peripherals may need some delay before returning data correctly. So as a master, a delay is needed between sending command and reading data. See next figure.
+**2. The `delay` parameter:** After receiving commands from the slave, some IIC peripherals may need some delay before returning data correctly. So as a master, a delay is needed between sending command and reading data. See next figure.
 
 <img src="../../media/hardware/peripheral-interfaces/IIC/IIC_read_delay.png" style="border-style: solid; border-radius: 10px; color:  #f1f1f1;" border=3 alt="">
 
@@ -175,7 +175,7 @@ Below is a table regarding the return value of the sensor.
 
 <img src="../../media/hardware/peripheral-interfaces/IIC/AHT10_state.png" style="border-style: solid; border-radius: 10px; color:  #f1f1f1;" border=3 alt="">
 
-- Issue the collect data command (0xAC) to trigger AHT10 to collect temp & humidity data. Sleep for at least 75ms to wait for the sensor and read collected data from AHT10 afterwards.。
+- Issue the collect data command (0xAC) to trigger AHT10 to collect temp & humidity data. Sleep for at least 75ms to wait for the sensor and read collected data from AHT10 afterwards.
 
 ```python
 def Trigger_measurement(self):
@@ -203,7 +203,7 @@ def Trigger_measurement(self):
 ```python
 def aht10_transformation_temperature(self, data):
     r_data = data
-    #　Convert raw data into temperature and humidity
+    # Convert raw data into temperature and humidity
     humidity = (r_data[0] << 12) | (
         r_data[1] << 4) | ((r_data[2] & 0xF0) >> 4)
     humidity = (humidity/(1 << 20)) * 100.0

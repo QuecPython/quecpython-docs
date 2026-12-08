@@ -77,7 +77,7 @@ Returns the number of bytes for storing `fmt`.
 ustruct.pack(fmt, v1, v2, ...)
 ```
 
-Compresses parameters v1, v2, ... according to the format string `fmt`.
+Compresses parameters v1, v2, .. according to the format string `fmt`.
 
 **Parameter**
 

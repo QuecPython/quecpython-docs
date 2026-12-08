@@ -15,7 +15,7 @@
 - Download and install EC600U series module driver: [QuecPython_USB_DriverU_V1.0.19](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverU_V1.0.19.zip)
 - Download and install [VSCode](https://code.visualstudio.com/)
 - Download and install [QPYCom](https://developer.quectel.com/wp-content/uploads/2024/09/QPYcom_V4.1.0.zip) 
-- Download [Firmware](https://github.com/QuecPython/solution-Agriculture-Control-Panel/tree/master/8915DM_cat1_open_EC600UEUAB_R03A01M8_OCPU_QPY_BETA1107)，Obtain the firmware from the experimental source code directory EC600UEUAB_R03A01M8_OCPU_QPY_BETA1107
+- Download [Firmware](https://github.com/QuecPython/solution-Agriculture-Control-Panel/tree/master/8915DM_cat1_open_EC600UEUAB_R03A01M8_OCPU_QPY_BETA1107),Obtain the firmware from the experimental source code directory EC600UEUAB_R03A01M8_OCPU_QPY_BETA1107
 - Download [Source Code](https://codeload.github.com/QuecPython/solution-Agriculture-Control-Panel/zip/refs/tags/v1.0.1)
 
 

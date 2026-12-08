@@ -268,11 +268,11 @@ After sending the AT command in "Step 1", you can reproduce the dump issue. When
 
 **Step 3: Export Dump Files**
 
-Click **Tools** → **Blue Screen Dump**, as shown in the following figure。
+Click **Tools** → **Blue Screen Dump**, as shown in the following figure.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-dump-export-1.png)
 
-After clicking, the "Blue Screen Dump" window will pop up, as shown in the following figure。
+After clicking, the "Blue Screen Dump" window will pop up, as shown in the following figure.
 
 ![](../../media/dev-tools/LogTool/UNISOC8910-cooltools-dump-export-2.png)
 

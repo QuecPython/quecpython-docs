@@ -12,7 +12,7 @@
 
 ## Environment construction
 
-- Download and install the EG912U series module driver：[QuecPython_USB_Driver_Win10_U_G](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverU_V1.0.19.zip)
+- Download and install the EG912U series module driver:[QuecPython_USB_Driver_Win10_U_G](https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverU_V1.0.19.zip)
 
 
 - Download and install [VSCode](https://gitee.com/link?target=https%3A%2F%2Fcode.visualstudio.com%2F)
@@ -81,7 +81,7 @@ After starting to run, startup information will be printed.
 
 ### View device location
 
-1. [Click to visit the cloud platform](https://core.acceleronix.io/)，Click **Details** in the device list to open the device details page. 
+1. [Click to visit the cloud platform](https://core.acceleronix.io/),Click **Details** in the device list to open the device details page. 
 
 2. Go to the **Location** tab to view LBS location data.
 

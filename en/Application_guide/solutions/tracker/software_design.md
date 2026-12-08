@@ -598,8 +598,8 @@ The introduction and description of the software system framework are as follows
 
    The currently supported sleep modes are:
 
-   - autosleep；
-   - psm。
+   - autosleep;
+   - psm.
 
 2. Implementation principle
 

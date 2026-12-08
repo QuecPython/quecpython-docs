@@ -21,7 +21,7 @@
 - EC800X_DUINO_EVB
 - EC800X_PICO_EVB
 
-**Official website module query entry：**[click to enter](https://www.quectel.com.cn/shop)
+**Official website module query entry:**[click to enter](https://www.quectel.com.cn/shop)
 
 
 **Software:**

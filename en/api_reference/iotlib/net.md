@@ -50,7 +50,7 @@ This method gets the information of neighbour cells.
 
 **Return Value:**
 
- List of the information of three network modes `（GSM, UMTS, LTE）` - Successful execution.
+ List of the information of three network modes `(GSM, UMTS, LTE)` - Successful execution.
 
 `-1` - Failed execution.
 
@@ -452,7 +452,7 @@ A tuple `([voice_state, voice_lac, voice_cid, voice_rat, voice_reject_cause, voi
 
 `data_state, data_lac, data_cid, data_rat, data_reject_cause, data_psc` - Information of the current network registration
 
-* Parameter：
+* Parameter:
 
 | Parameter      | Description                                                  |
 | -------------- | ------------------------------------------------------------ |

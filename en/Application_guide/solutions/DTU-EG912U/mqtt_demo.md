@@ -2,7 +2,7 @@
 
 ## Modify the configuration file
 
-Path of the engineering configuration file：`code/dtu_config.json`。 
+Path of the engineering configuration file:`code/dtu_config.json`. 
 
 Based on the data transmission of TCP private server, the following configuration is made:
 
@@ -16,7 +16,7 @@ Based on the data transmission of TCP private server, the following configuratio
   }
   ```
 
-- This experiment adopts MQTT transparent transmission mode，Set the MQTT server domain name (*server*), port (*port*), client id (*client_id*), and subscription and publication topics in the mqtt_private_cloud_config configuration item as follows:
+- This experiment adopts MQTT transparent transmission mode,Set the MQTT server domain name (*server*), port (*port*), client id (*client_id*), and subscription and publication topics in the mqtt_private_cloud_config configuration item as follows:
 
   ```python
   {
@@ -92,12 +92,12 @@ The complete profile template is as follows:
 }
 ```
 
-参数说明：
+Parameters:
 
 - `system_config.config`: Specifies the type of private cloud currently in use. tcp and mqtt are currently supported.
 - `mqtt_private_cloud_config`:MQTT private cloud configuration.
 - `socket_private_cloud_config`:tcp private cloud configuration.
-- `uart_config`：Set serial port parameters.
+- `uart_config`:Set serial port parameters.
 
 ## script is imported and run
 
@@ -130,7 +130,7 @@ DTU receives serial data and transparently transmits it directly to the mqtt clo
 
  The cloud receives uplink data logs
 
-ps：The communication cat cloud platform is only used for testing, and the cloud platform can be replaced according to actual requirements
+ps:The communication cat cloud platform is only used for testing, and the cloud platform can be replaced according to actual requirements
 
 ![1](../../media/solutions/DTU-EG912U/cloud_up.png)
 

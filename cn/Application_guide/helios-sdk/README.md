@@ -11,6 +11,6 @@ Helios SDK 开发指南包含以下内容：
 
 ## 目录
 
-- [Helios SDK开发指南__入门](./quick-start.md)
-- [Helios SDK开发指南__进阶](./junior.md)
-- [Helios SDK开发指南__高级](./advanced.md)
+- [Helios SDK开发指南 - 入门](./quick-start.md)
+- [Helios SDK开发指南 - 进阶](./junior.md)
+- [Helios SDK开发指南 - 高级](./advanced.md)

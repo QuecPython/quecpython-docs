@@ -8,7 +8,7 @@ This class controls `ESP8266`.
 ### `ESP8266`
 
 ```python
-class ESP8266(uart=UART.UART1, mod=ESP8266.STA， callback=None)
+class ESP8266(uart=UART.UART1, mod=ESP8266.STA, callback=None)
 ```
 
 Load ESP8266 driver, initialize the virtual Wi-Fi module and return the ESP8266 object.
@@ -127,7 +127,7 @@ A Tuple (ip, subnet, gateway, mtu, primary_dns, secondary_dns).
 ### `ESP8266.station`
 
 ```python
-ESP8266.station(username，password)
+ESP8266.station(username,password)
 ```
 
 Enables the Wi-Fi module to work in `station` mode to connect to a specified Wi-Fi router.
@@ -148,7 +148,7 @@ Other values - Failed execution
 ### `ESP8266.ap`
 
 ```python
-ESP8266.ap(username，password)
+ESP8266.ap(username,password)
 ```
 
 Enables the Wi-Fi module to work in `ap` mode as an AP.
@@ -169,7 +169,7 @@ Other values - Failed execution
 ### `ESP8266.web_config`
 
 ```python
-ESP8266.web_config(username，password)
+ESP8266.web_config(username,password)
 ```
 
 Enables the Wi-Fi module to work in `web` mode. You can configure the network on the web page.

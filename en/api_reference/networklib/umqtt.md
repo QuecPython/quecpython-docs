@@ -361,7 +361,7 @@ if __name__ == '__main__':
 
 **Example of MQTT Reconnection After Ungraceful Disconnection**
 
-Note：
+Note:
 
 1. The parameter *reconn* in the following example enables or disables the internal reconnection mechanism. Default value: True (enable).
 
@@ -578,7 +578,7 @@ if __name__ == '__main__':
     checknet.poweron_print_once()
     '''
     If the user program contains network-related codes, it must execute wait_network_connected() to wait for the network to be ready (successful data call); If it is a network-independent code, you can mask wait_network_connected().
-    【This routine must retain the following line.】
+    [This routine must retain the following line.]
     '''
     checknet.wait_network_connected()
 

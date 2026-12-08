@@ -1,4 +1,4 @@
-# Helios SDK Development Guide__Intermediate
+# Helios SDK Development Guide - Intermediate
 
 ## 1. menuconfig
 
@@ -125,7 +125,7 @@ helios make services\microPython @EC200UEU_AB EC200UEUABR03A01M08
 
 > 
 - The path separator of the application entry address `services\microPython` follows the requirements of the host system, `\` for win32 platform, and `/` for Linux platform.
-- The usage of the compilation command refers to [Helios SDK Development Guide__Getting Started](./quick-start.md).
+- The usage of the compilation command refers to [Helios SDK Development Guide - Getting Started](./quick-start.md).
 - Please refer to Quectel_QFlash_User_Guide in the Qflash tool directory for firmware flashing.
 
 ## 3. QuecPython Interactive Experience

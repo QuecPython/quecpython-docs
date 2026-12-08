@@ -88,7 +88,7 @@ QuecPython_EC600X/EC800X 核心板是专门针对 QuecPython 制造的、最小�
 
 - 下载后解压驱动压缩包，找到**setup.exe** 或者是 **setup.bat**，双击运行即可，安装完之后打开设备管理器就可以看到设备管理器中端口的黄色感叹号消失了，说明安装成功，能够正常通信。
 
->  出现 <font color='red'>Mobile ECM Network Adapter </font>或 <font color='red'>CDC Ethernet Control Modle (ECM) </font>等设备未被识别属于正常现象，不影响固件烧录和后续开发，无需理会。
+>  出现 <font color='red'>Mobile ECM Network Adapter </font>或 <font color='red'>CDC Ethernet Control Model (ECM) </font>等设备未被识别属于正常现象，不影响固件烧录和后续开发，无需理会。
 
 - 右键打开【**我的电脑**】——选择【**管理**】——选择【**设备管理器**】,然后在设备管理器中选择 【**端口**】，按照步骤打开页面后如图所示能刷新出**Quectel USB** 名称开头的串口则USB驱动安装成功。
 

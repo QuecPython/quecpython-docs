@@ -276,21 +276,21 @@ This method sets the callback function for the end of the recording.
   cb(audio_msg)
   ```
 
-  **Parameter of the Callback Function**：
+  **Parameter of the Callback Function**:
 
   -  `audio_msg` - List type. The recording information. The elements are as follows:
      
-     ​    `audio_msg[0]`：`file_path` . String type. The file path.
+     ​    `audio_msg[0]`:`file_path` . String type. The file path.
      
-     ​    `audio_msg[1]`：`audio_len` .  Integer type. The recording length. 
+     ​    `audio_msg[1]`:`audio_len` .  Integer type. The recording length. 
      
-     ​    `audio_msg[2]`：`audio_state` . Integer type. The recording status. <a href="#label_record_map1">Click here</a> for the description of `audio_state` of the callback function.
+     ​    `audio_msg[2]`:`audio_state` . Integer type. The recording status. <a href="#label_record_map1">Click here</a> for the description of `audio_state` of the callback function.
 
 **Return Value:**
 
 `0` - Successful execution; `-1` -Failed execution.
 
-<span id="label_record_map1">**Description of `audio_state`：**</span>
+<span id="label_record_map1">**Description of `audio_state`:**</span>
 
 | event | Description                                                   |
 | ----- | ------------------------------------------------------------- |

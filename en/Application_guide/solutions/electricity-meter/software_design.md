@@ -131,7 +131,7 @@ def create_app(name='DTU', config_path='/usr/dev.json'):
 app = create_app()
 ```
 
-`Application` class：
+`Application` class:
 
 ```python
 class Application(object):
@@ -308,7 +308,7 @@ from code.business import rfc1662resolver
 # decorate with protocol 0x2100
 @rfc1662resolver.register(0x2100)
 def handle2100(msg):
-  """when get a 0x2100 message，this function will be called"""
+  """when get a 0x2100 message,this function will be called"""
   pass
 ```
 

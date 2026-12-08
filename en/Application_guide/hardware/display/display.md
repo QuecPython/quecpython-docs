@@ -353,7 +353,7 @@ Please refer to [LCM Interface](../../../api_reference/peripherals/machine/machi
 
 Pass the parameters from the earlier preparation to *lcd.lcd_init* following the order provided in the interface documentation.
 
-Take ST7789V as an example：
+Take ST7789V as an example:
 
 ```python
 XSTART_H = 0xf0

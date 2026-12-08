@@ -125,7 +125,7 @@ List type.
 
 The format is as follows:
 
- [(mac, hostname), (iptype, ip, subnet, gateway, primary_dns，secondary_dns)].  
+ [(mac, hostname), (iptype, ip, subnet, gateway, primary_dns,secondary_dns)].  
 
 |  Parameter  | Type | Description |
 | ---- | ---- |---------- |

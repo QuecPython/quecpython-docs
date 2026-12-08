@@ -2,7 +2,7 @@
 
 The `bt` module provides Classic Bluetooth related features, including HFP, A2DP, AVRCP and SPP.
 
-**Example**：
+**Example**:
 
 ```python
 #HFP demo program
@@ -804,7 +804,7 @@ if __name__ == '__main__':
     main()
 ```
 
-**Note**：
+**Note**:
 
 Currently, only EC200U/EC600U/EG915U/EG912U series module supports `bt` feature.
 
@@ -845,11 +845,11 @@ Initializes the Bluetooth and registers a callback function.
 |    61    |        4         | args[0]: event_id. BT SPP connect event.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: spp_connect_status. SPP connection status.<br/>               0 - Disconnected<br/>               1 - Connecting<br/>               2 - Connected<br/>               3 - Disconnecting<br/> args[3]: addr. The MAC address of the peer device in bytearray type. |
 |    62    |        4         | args[0]: event_id. BT SPP disconnect event.<br/>args[1]: status. The operation status. 0 - successful operation; other values - failed operation.<br/>args[2]: spp_connect_status. SPP connection status.<br/>               0 - Disconnected<br/>               1 - Connecting<br/>               2 - Connected<br/>               3 - Disconnecting<br/> args[3]: addr. The MAC address of the peer device in bytearray type. |
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 def bt_callback(args):
@@ -866,7 +866,7 @@ bt.release()
 
 Releases Bluetooth resources.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -878,7 +878,7 @@ bt.start()
 
 Enables Bluetooth feature.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -890,7 +890,7 @@ bt.stop()
 
 Disables Bluetooth feature.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -902,7 +902,7 @@ bt.getStatus()
 
 Gets the Bluetooth status.
 
-**Return Value：**
+**Return Value:**
 
 - Returns Bluetooth status in integer type. `0`-Stopped, `1`- Working normally, `-1`- Failed execution.
 
@@ -914,11 +914,11 @@ bt.getLocalAddr()
 
 Gets the Bluetooth address.
 
-**Return Value：**
+**Return Value:**
 
 - Returns a  Bluetooth address (6 bytes) in bytearray type for successful execution or `-1` for failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 >>> addr = bt.getLocalAddr()
@@ -929,7 +929,7 @@ b'\xc7\xa13\xf8\xbf\x1a'
 mac = [1a:bf:f8:33:a1:c7]
 ```
 
-**Note**：
+**Note**:
 
 This interface needs to be called after Bluetooth has been initialized and successfully started, such as after receiving an event with `event_id` set to 0 in the callback, that is, after the start is successful.
 
@@ -941,16 +941,16 @@ bt.setLocalName(code, name)
 
 Sets the Bluetooth name.
 
-**Parameter：**
+**Parameter:**
 
-- `code`- Integer type. Encoding scheme. 0 - UTF8，1 - GBK.
+- `code`- Integer type. Encoding scheme. 0 - UTF8,1 - GBK.
 - `name`- String type. The Bluetooth name. Maximum length: 22 bytes.
 
-**Return Value：**
+**Return Value:**
 
 - Returns a Bluetooth address (6 bytes) in  bytearray type for successful execution or `-1` for failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 >>> bt.setLocalName(0, 'QuecPython-BT')
@@ -965,11 +965,11 @@ bt.getLocalName()
 
 Gets the Bluetooth name.
 
-**Return Value：**
+**Return Value:**
 
 - Returns a tuple `(code, name)` containing the name encoding scheme and the Bluetooth name for successful execution, or `-1` for failed execution. 
 
-**Example**：
+**Example**:
 
 ```python
 >>> bt.getLocalName()
@@ -984,7 +984,7 @@ bt.setVisibleMode(mode)
 
 Sets the Bluetooth visible mode, which means that it configures whether the module can be discovered or connected as a slave when scanning. 
 
-**Parameter：**
+**Parameter:**
 
 - `mode`- Integer type. Visible mode. The specific meanings of the values are shown in the following table: 
 
@@ -995,11 +995,11 @@ Sets the Bluetooth visible mode, which means that it configures whether the modu
 | 2     | Undiscoverable, connectable   |
 | 3     | Discoverable, connectable     |
 
-**Return Value：**
+**Return Value:**
 
 - Returns Bluetooth address (6 bytes) in bytearray type for successful execution, or `-1` for failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 >>> bt.setVisibleMode(3)
@@ -1014,11 +1014,11 @@ bt.getVisibleMode()
 
 Gets the Bluetooth visible mode.
 
-**Return Value：**
+**Return Value:**
 
 - Returns the current visible mode value of the Bluetooth for successful execution, or `-1` for failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 >>> bt.getVisibleMode()
@@ -1033,15 +1033,15 @@ bt.startInquiry(mode)
 
 Starts searching for nearby Bluetooth devices.
 
-**Parameter：**
+**Parameter:**
 
 - `mode`-Search mode. Indicates which type of device to query, currently set to 15 to search for all.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 bt.startInquiry(15)
@@ -1055,7 +1055,7 @@ bt.cancelInquiry()
 
 Cancels the searching.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1067,11 +1067,11 @@ bt.setChannel(channel)
 
 Sets the audio output channel used for answering phone calls or playing audio over Bluetooth.
 
-**Parameter：**
+**Parameter:**
 
-- `channel`- Integer type. Audio channel. 0 - Earpiece，1 - Headphone，2 - Speaker.
+- `channel`- Integer type. Audio channel. 0 - Earpiece,1 - Headphone,2 - Speaker.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1083,16 +1083,16 @@ bt.reconnect_set(max_count, period)
 
 Sets the maximum number of reconnection attempts and the time interval between two consecutive reconnection attempts when the module and Bluetooth device are disconnected due to distance.
 
-**Parameter：**
+**Parameter:**
 
 - `max_count`- Integer type. The maximum number of reconnection attempts. `0` indicates disabling automatic reconnection.
 - `period`- Integer type. The time interval between two consecutive reconnection attempts. Unit: second.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 ```python
 bt.reconnect_set(25, 2)#Sets the maximum number of reconnection attempts to 25, with a time interval of 2 seconds between each attempt.
@@ -1106,11 +1106,11 @@ bt.reconnect()
 
 Actively reconnects to the last paired device, such as a mobile phone. This function should be called when the module reboots and reinitializes the Bluetooth connection, or when the Bluetooth is turned off and then turned back on again without rebooting the module.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
-**Example**：
+**Example**:
 
 Refer to the A2DP demo program.
 
@@ -1126,7 +1126,7 @@ bt.hfpInit()
 
 Initializes HFP feature.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1138,7 +1138,7 @@ bt.hfpRelease()
 
 Releases HFP resources.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1150,11 +1150,11 @@ bt.hfpConnect(addr)
 
 Connects to AG and establishes an HFP connection.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6-bytes‘ AG Bluetooth address. 
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1166,11 +1166,11 @@ bt.hfpDisonnect(addr)
 
 Disconnects the HFP connection.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6-bytes’ AG Bluetooth address. 
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1182,12 +1182,12 @@ bt.hfpSetVolume(addr, vol)
 
 Sets the volume during Bluetooth calls.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6-bytes‘ AG Bluetooth address. 
 - `vol`- Integer type. Call volume. Range: 1–15. 
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1199,11 +1199,11 @@ bt.hfpRejectAfterAnswer(addr)
 
 Hangs up the answered call.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6-bytes’ AG Bluetooth address.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1215,11 +1215,11 @@ bt.hfpRejectCall(addr)
 
 Rejects a call.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6-bytes’ AG Bluetooth address.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1231,11 +1231,11 @@ bt.hfpAnswerCall(addr)
 
 Answers a call.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6-bytes’ AG Bluetooth address. 
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1247,11 +1247,11 @@ bt.hfpEnableVR(addr)
 
 Enables voice assistant.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6-bytes’ AG Bluetooth address. 
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1263,11 +1263,11 @@ bt.hfpDisableVR(addr)
 
 Disables voice assistant.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`-Bytearray type. 6-bytes’ AG Bluetooth address.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1279,12 +1279,12 @@ bt.hfpDisableVR(addr, cmd)
 
 Controls three-way calling.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6-bytes’ AG Bluetooth address.
 - `cmd`- Integer type. Control command.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1300,7 +1300,7 @@ bt.a2dpavrcpInit()
 
 Initializes the A2DP and AVRCP features.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1312,7 +1312,7 @@ bt.a2dpavrcpRelease()
 
 Releases the A2DP and AVRCP resources.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1324,11 +1324,11 @@ bt.a2dpDisconnect(addr)
 
 Disconnects the A2DP connection.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6 bytes' Bluetooth address of the A2DP host.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1340,7 +1340,7 @@ bt.a2dpGetAddr()
 
 Gets the Bluetooth address of the A2DP host.
 
-**Return Value：**
+**Return Value:**
 
 - Returns a Bluetooth address of the A2DP host (6 bytes) in bytearray type for successful execution or `-1` for failed execution.
 
@@ -1352,7 +1352,7 @@ bt.a2dpGetConnStatus()
 
 Gets the A2DP connection status.
 
-**Return Value：**
+**Return Value:**
 
 - Returns the A2DP connection status. The specific meanings of the values are shown in the following table:
 
@@ -1372,7 +1372,7 @@ bt.avrcpStart()
 
 Controls the host to start playing.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1384,7 +1384,7 @@ bt.avrcpPause()
 
 Controls the host to stop playing.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1396,7 +1396,7 @@ bt.avrcpPrev()
 
 Controls the host to play the previous one.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1408,7 +1408,7 @@ bt.avrcpNext()
 
 Controls the host to play the next one.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1420,11 +1420,11 @@ bt.avrcpSetVolume(vol)
 
 Sets the host's playback volume.
 
-**Parameter：**
+**Parameter:**
 
 - `vol`- Integer type. Playback volume. Range: 0–11. 
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1436,7 +1436,7 @@ bt.avrcpGetVolume()
 
 Gets the host's playback volume.
 
-**Return Value：**
+**Return Value:**
 
 - Returns the volume value in integer type for successful execution or `-1` for failed execution.
 
@@ -1448,7 +1448,7 @@ bt.avrcpGetPlayStatus()
 
 Gets the host's playback status.
 
-**Return Value：**
+**Return Value:**
 
 - Returns the playback status. The specific meanings of the values are shown in the following table:
 
@@ -1469,7 +1469,7 @@ bt.avrcpGetConnStatus()
 
 Gets the host connection status through the AVRCP protocol.
 
-**Return Value：**
+**Return Value:**
 
 - Returns the connection status. The specific meanings of the values are shown in the following table:
 
@@ -1493,7 +1493,7 @@ bt.sppInit()
 
 Initializes SPP feature.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1505,7 +1505,7 @@ bt.sppRelease()
 
 Releases SPP resources.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1517,11 +1517,11 @@ bt.sppConnect(addr)
 
 Establishes an SPP connection.
 
-**Parameter：**
+**Parameter:**
 
 - `addr`- Bytearray type. 6 bytes' Bluetooth address.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1533,7 +1533,7 @@ bt.sppDisconnect()
 
 Disconnects the SPP connection.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 
@@ -1545,11 +1545,11 @@ bt.sppSend(data)
 
 Sends data through SPP.
 
-**Parameter：**
+**Parameter:**
 
 - `data`- Bytearray type. The data to be sent.
 
-**Return Value：**
+**Return Value:**
 
 - `0`- Successful execution; `-1`- Failed execution.
 

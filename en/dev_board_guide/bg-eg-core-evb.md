@@ -32,7 +32,7 @@ The QuecPython BG&EG series core board (PH-7 (C4-P02)) is a core development boa
 - GNSS: The GNSS function depends on the module model. Taking BG95 as an example, the core board defaults to using active antennas and has already enabled power supply to the active antennas by default.
 - SD & SIM Card Slot.
 - 38 Pin.
-- Antenna Interface。
+- Antenna Interface.
 
 ## **Documents Download**
 

@@ -14,7 +14,7 @@ This class is designed for the two-wire serial protocol for communication betwee
 <ul>
 <li><p><code>I2Cn</code> - Integer type. I2C channel index number.<br/><code>I2C0</code> : <code>0</code> - Channel 0 <br/><code>I2C1</code> : <code>1</code> - Channel 1 <br/><code>I2C2</code> : <code>2</code> - Channel 2<br/></p>
 </li>
-<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> ：<code>1</code> - Fast mode</p>
+<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> :<code>1</code> - Fast mode</p>
 </li>
 </li>
 </ul>
@@ -28,7 +28,7 @@ This class is designed for the two-wire serial protocol for communication betwee
 <ul>
 <li><p><code>I2Cn</code> - Integer type. I2C channel index number.<br/><code>I2C0</code> : <code>0</code> - Channel 0 <br/><code>I2C1</code> : <code>1</code> - Channel 1 <br/><code>I2C2</code> : <code>2</code> - Channel 2<br/><code>I2C3</code> : <code>3</code> - Channel 3<br/></p>
 </li>
-<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> ：<code>1</code> - Fast mode</p>
+<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> :<code>1</code> - Fast mode</p>
 </li>
 </li>
 </ul>
@@ -41,7 +41,7 @@ This class is designed for the two-wire serial protocol for communication betwee
 <ul>
 <li><p><code>I2Cn</code> - Integer type. I2C channel index number.<br/><code>I2C0</code> : <code>0</code> - Channel 0 <br/><code>I2C1</code> : <code>1</code> - Channel 1 <br/><code>I2C2</code> : <code>2</code> - Channel 2<br/></p>
 </li>
-<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> ：<code>1</code> - Fast mode</p>
+<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> :<code>1</code> - Fast mode</p>
 </li>
 <li><code>Note: </code>
 <br/><code>1.Inside the module, Pin57 is the same as Pin11, and Pin56 is the same as Pin12.</code>
@@ -56,7 +56,7 @@ This class is designed for the two-wire serial protocol for communication betwee
 <ul>
 <li><p><code>I2Cn</code> - Integer type. I2C channel index number.<br/><code>I2C0</code> : <code>0</code> - Channel 0 <br/><code>I2C1</code> : <code>1</code> - Channel 1 <br/><code>I2C2</code> : <code>2</code> - Channel 2<br/></p>
 </li>
-<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> ：<code>1</code> - Fast mode</p>
+<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> :<code>1</code> - Fast mode</p>
 </li>
 <li><code>Note: </code>
 <br/><code>1.Inside the module, Pin67 is the same as Pin57, and Pin66 is the same as Pin58.</code>
@@ -72,7 +72,7 @@ This class is designed for the two-wire serial protocol for communication betwee
 <ul>
 <li><p><code>I2Cn</code> - Integer type. I2C channel index number.<br/><code>I2C0</code> : <code>0</code> - Channel 0 <br/><code>I2C1</code> : <code>1</code> - Channel 1 <br/><code>I2C2</code> : <code>2</code> - Channel 2<br/></p>
 </li>
-<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> ：<code>1</code> - Fast mode<br/><code>ENHANCED_FAST_MODE</code> ：<code>2</code> - Enhanced Fast mode</p>
+<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> :<code>1</code> - Fast mode<br/><code>ENHANCED_FAST_MODE</code> :<code>2</code> - Enhanced Fast mode</p>
 </li>
 </ul>
 </div>
@@ -84,7 +84,7 @@ This class is designed for the two-wire serial protocol for communication betwee
 <ul>
 <li><p><code>I2Cn</code> - Integer type. I2C channel index number.<br/><code>I2C0</code> : <code>0</code> - Channel 0 <br/><code>I2C1</code> : <code>1</code> - Channel 1 <br/><code>I2C2</code> : <code>2</code> - Channel 2<br/></p>
 </li>
-<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> ：<code>1</code> - Fast mode</p>
+<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> :<code>1</code> - Fast mode</p>
 </li>
 <li><p><code>[group]</code> - Select to use I2C in different pins. Currently, only FCM362K supports Iics. The default value is 0<br/></p>
 </li>
@@ -97,7 +97,7 @@ This class is designed for the two-wire serial protocol for communication betwee
 <ul>
 <li><p><code>I2Cn</code> - Integer type. I2C channel index number.<br/><code>I2C0</code> : <code>0</code> - Channel 0 <br/><code>I2C1</code> : <code>1</code> - Channel 1 <br/></p>
 </li>
-<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> ：<code>1</code> - Fast mode</p>
+<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> :<code>1</code> - Fast mode</p>
 </li>
 <li><p><code>[group]</code> - Select to use I2C in different pins. Currently, only FCM362K supports Iics. The default value is 0<br/></p>
 </li>
@@ -112,7 +112,7 @@ This class is designed for the two-wire serial protocol for communication betwee
 <ul>
 <li><p><code>I2Cn</code> - Integer type. I2C channel index number.<br/><code>I2C0</code> : <code>0</code> - Channel 0 <br/><code>I2C1</code> : <code>1</code> - Channel 1 <br/><code>I2C2</code> : <code>2</code> - Channel 2<br/></p>
 </li>
-<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> ：<code>1</code> - Fast mode</p>
+<li><p><code>MODE</code> - Integer type. I2C working mode.<br/><code>STANDARD_MODE</code> : <code>0</code> - Standard mode<br/><code>FAST_MODE</code> :<code>1</code> - Fast mode</p>
 </li>
 </ul>
 </div>
@@ -182,7 +182,7 @@ This class is designed for the two-wire serial protocol for communication betwee
 <tr>
   <td>I2C1</td>
   <td>pin141</td>
-  <td>引142</td>
+  <td>pin142</td>
 </tr>
 </tbody>
 </table>

@@ -11,6 +11,6 @@ The Helios SDK development guide includes the following contents:
 
 ## Contents
 
-- [Helios SDK Development Guide__Getting Started](./quick-start.md)
-- [Helios SDK Development Guide__Intermediate](./junior.md)
-- [Helios SDK Development Guide__Advanced](./advanced.md)
+- [Helios SDK Development Guide - Getting Started](./quick-start.md)
+- [Helios SDK Development Guide - Intermediate](./junior.md)
+- [Helios SDK Development Guide - Advanced](./advanced.md)

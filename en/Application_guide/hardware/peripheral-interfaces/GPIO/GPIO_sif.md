@@ -35,7 +35,7 @@ Bit(0):
 
 Bit(1):
 
-![Clock of Bit 1](????????Insert bit one image link here.????????)
+![Clock of Bit 1](../../../media/hardware/peripheral-interfaces/GPIO/bit1.png)
 
 A couple of points should be noted regarding signal definition:
 
@@ -167,10 +167,10 @@ $$
 P = \left ( C \times R \right ) +  F
 $$
 
-In the formula：
-P: Actual physical data；
+In the formula:
+P: Actual physical data;
 C: Data range transmitted by the bus;
-R: Precision；
+R: Precision;
 F: Offset.
 
 Public message content
