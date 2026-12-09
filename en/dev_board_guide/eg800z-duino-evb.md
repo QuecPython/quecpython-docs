@@ -1,46 +1,28 @@
-# EG800Z QuecDuino EVB Introduction
-
-<!--
-TODO（To be completed after datasheet / images are provided）:
-  1. Module variant: EG800Z specific variant (e.g. EG800Z-CN) — confirm against datasheet
-  2. Board images: Replace with EG800Z teal/cyan board images (place in ./media/eg800z-duino-evb/)
-  3. Datasheet download link (provided by 吕总)
-  4. Pin definition table: Fill according to datasheet; must reflect new external codec pins; NOT compatible with previous EC800X board — do NOT copy from old table
-  5. Peripheral/sensor configuration table: Fill according to datasheet; must add a row for "external codec" (model/interface/pins)
-  6. Codec details: Model, occupied pins, external audio capabilities (input/output channels) — pending confirmation from 坤明 / 李雪康
-  7. Quick Start hardware details: Jumper caps (VUBS EN / VDD_EXT EN / VBAT EN), buttons (S1), silkscreen (D1), etc. — verify against EG800Z datasheet
-
-Note: "Driver Installation / Tool Installation / Firmware Burning / REPL Debugging / First Script Development" are generic QuecPython onboarding steps, reused from the EC800X QuecDuino page.
--->
+# EG800Z QuecPython EVB Introduction
 
 ## Supported Modules
 
-<!-- TODO: Specific module variant (EG800Z / EG800Z-CN, etc.) — confirm against datasheet -->
 - EG800Z
 
 **Official website module query entry**: [click to enter](https://www.quectel.com.cn/shop)
-
 
 ## Features
 
 ### Overview
 
-The EG800Z QuecDuino EVB is equipped with the Quectel EG800Z LTE wireless communication module. It is the upgraded revision of the EC800X QuecDuino development board, designed specifically for QuecDuino entry-level sensor experiment scenarios.
+The EG800Z QuecPython EVB is equipped with the Quectel EG800Z LTE wireless communication module. It is the upgraded revision of the EC800X QuecPython development board, designed specifically for QuecPython entry-level sensor experiment scenarios.
 
 > **Key Changes (not compatible with previous generation)**: An **external codec** (audio codec) has been added. Audio-related functionality is incompatible with the previous generation board.
-<!-- TODO: Codec model, occupied pins, external audio capabilities (input/output channels) — pending confirmation from 坤明 / 李雪康 -->
 
 ### Board Layout
 
 The main components and interface layout of the development board are shown below:
 
-<!-- TODO: Replace with EG800Z QuecDuino images (teal/cyan board), place images in ./media/eg800z-duino-evb/ -->
 <img src="./media/eg800z-duino-evb/layout.png" width="60%" />
 
 ## Downloads
 
-<!-- TODO: Replace with EG800Z QuecDuino datasheet download link (provided by 吕总) -->
-- [EG800Z-QuecDuino-EVB-Datasheet](https://developer.quectel.com/en/wp-content/uploads/sites/2/2026/08/Quectel_EG800Z_Series_QuecDuino_EVB_Specification_V1.0.pdf)
+- [EG800Z-QuecPython-EVB-Datasheet](https://developer.quectel.com/en/wp-content/uploads/sites/2/2026/08/Quectel_EG800Z_Series_QuecDuino_EVB_Specification_V1.0.pdf)
 
 ## EVB Resources
 
@@ -85,7 +67,6 @@ The main components and interface layout of the development board are shown belo
 
 The main pin layout of the development board is shown below:
 
-<!-- TODO: Replace with EG800Z QuecDuino pin diagram (teal/cyan board), place images in ./media/eg800z-duino-evb/ -->
 <img src="./media/eg800z-duino-evb/pin.png" width="60%" />
 
 > **Tip**
@@ -111,7 +92,6 @@ The EVB is equipped with various sensors and other peripherals. The pin assignme
 
 ### Hardware Preparation
 
-<!-- TODO: The following hardware details (jumper caps, button silkscreen labels) — verify against EG800Z datasheet -->
 Follow the steps below to prepare the hardware before getting started:
 
 - <font color='red'>**Step 1: Required Items**</font>
@@ -126,7 +106,7 @@ Follow the steps below to prepare the hardware before getting started:
   Attach the provided antenna to the LTE antenna port and insert the SIM card into the SIM card slot on the board.
 
 - <font color='red'>**Step 3: Connect the Board**</font>
-  Use a USB Type-C cable to connect the board's Type-C port to a USB port on your computer for power supply. Before powering on, ensure the VUBS EN, VDD_EXT EN, and VBAT EN jumper pins are shorted with jumper caps.
+  Use a USB Type-C cable to connect the board's Type-C port to a USB port on your computer for power supply. Before powering on, ensure the VUSB EN, VDD_EXT EN, and VBAT EN jumper pins are shorted with jumper caps.
 
 - <font color='red'>**Step 4: Power On**</font>
   Press and hold S1 until the power indicator light on the main board illuminates (the LED labeled D1 on the board). If PWK_ON has been shorted in the previous step, there is no need to long-press PWRKEY — the board will power on automatically.

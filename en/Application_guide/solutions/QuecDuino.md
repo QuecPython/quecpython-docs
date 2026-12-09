@@ -1,8 +1,8 @@
-# QuecDuino Development Kit Introduction
+# EG800Z QuecPython Development Kit Introduction
 
 ## Product Overview
 
-**If you find embedded development too complex, the QuecDuino kit will completely change your mind.**
+**If you find embedded development too complex, the QuecPython kit will completely change your mind.**
 
 In the age of the Internet of Everything in 2026, we are no longer satisfied with simple light control. This kit is designed for the new generation of IoT developers. Whether it's 5G/4G module pairing, industrial-grade sensor selection, or tutorial writing, we strive to align with real-world industrial application scenarios.
 
@@ -21,7 +21,7 @@ What you get is not just a box of learning tools — it's a **software-hardware 
 
 | No.  | Name                                         | Qty  |
 | ---- | -------------------------------------------- | ---- |
-| 00   | EG800ZCNLA QuecDuino Development Board       | x1   |
+| 00   | EG800ZCNLA QuecPython Development Board       | x1   |
 | 01   | LED Module                                   | x1   |
 | 02   | Single Button Module                         | x1   |
 | 03   | RGB LED Module                               | x1   |
@@ -50,7 +50,7 @@ What you get is not just a box of learning tools — it's a **software-hardware 
 
 ## Related Resources
 
-- Sensor Driver Example Repository
-- [EG800Z QuecDuino Development Board Introduction](../../../cn/dev_board_guide/ec800x-duino-evb.md)
-- [EG800Z Pin Query](../../../cn/api_reference/peripherals/machine/machine.Pin.md)
-- [QuecPython Development Guide](../../../cn/Getting_started/README.md)
+- [Sensor Driver Example Repository](https://github.com/QuecPython/QuecPython-Sensor-Kit-Demo)
+- [EG800Z QuecPython Development Board Introduction](../../dev_board_guide/eg800z-duino-evb.md)
+- [EG800Z Pin query](../../api_reference/peripherals/machine/machine.Pin.md)
+- [QuecPython Development Guide](../../Getting_started/README.md)

@@ -1,4 +1,4 @@
-# EC800X QuecDuino开发板介绍
+# EC800X QuecPython开发板介绍
 
 ## 支持的模组列表
 
@@ -14,7 +14,7 @@
 
 ### 基本概述
 
-EC800X QuecDuino EVB 搭载移远 EC800 系列模组。支持模组型号为：
+EC800X QuecPython EVB 搭载移远 EC800 系列模组。支持模组型号为：
 EC800M 系列、EC800K 系列、EG800K 系列、EC800E 系列等。
 
 ### 渲染图
@@ -25,7 +25,7 @@ EC800M 系列、EC800K 系列、EG800K 系列、EC800E 系列等。
 
 ## 资料下载
 
-- [EC800X-QuecDuino-EVB-规格书](https://developer.quectel.com/wp-content/uploads/2025/02/EC800X-QuecDuino-EVB-规格书V1.1.pdf)
+- [EC800X-QuecPython-EVB-规格书](https://developer.quectel.com/wp-content/uploads/2025/02/EC800X-QuecDuino-EVB-规格书V1.1.pdf)
 
 ## 开发板资源
 
@@ -108,7 +108,7 @@ EC800M 系列、EC800K 系列、EG800K 系列、EC800E 系列等。
 
 - <font color='red'>**Step3：开发板连接**</font>
 
-使用USB Type-C数据线连接开发板的Type-C接口和电脑USB口即可完成供电, 上电前需要跳帽短接 VUBS EN、VDD_EXT EN、VBAT EN 排针
+使用USB Type-C数据线连接开发板的Type-C接口和电脑USB口即可完成供电, 上电前需要跳帽短接 VUSB EN、VDD_EXT EN、VBAT EN 排针
 
 - <font color='red'>**Step4: 开发板开机**</font>
 

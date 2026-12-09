@@ -1,8 +1,8 @@
-# QuecDuino 开发套件介绍
+# EG800Z QuecPython 开发套件介绍
 
 ## 产品简介
 
-**如果你觉得嵌入式开发门槛太高，QuecDuino 套件将完全颠覆你的印象。**
+**如果你觉得嵌入式开发门槛太高，QuecPython 套件将完全颠覆你的印象。**
 
 在 2026 年万物互联的时代，我们不再满足于简单的灯光控制。本套件专为新时代的物联网开发者设计，不论是在 5G/4G 模组搭配、工业级传感器选型，还是在教程编写上，我们都力求贴合真实的工业应用场景。
 
@@ -21,7 +21,7 @@
 
 | 序号 | 名称                       | 数量 |
 | ---- | -------------------------- | ---- |
-| 00   | EG800ZCNLA QuecDuino开发板 | 1个  |
+| 00   | EG800ZCNLA QuecPython开发板 | 1个  |
 | 01   | LED灯模块                  | 1个  |
 | 02   | 单按键模块                 | 1个  |
 | 03   | RGB LED灯模块              | 1个  |
@@ -50,7 +50,7 @@
 
 ## 相关资源
 
-- 传感器驱动案例仓库
-- [EG800Z QuecDuino开发板介绍](../../dev_board_guide/eg800z-duino-evb.md)
+- [传感器驱动案例仓库](https://github.com/QuecPython/QuecPython-Sensor-Kit-Demo)
+- [EG800Z QuecPython开发板介绍](../../dev_board_guide/eg800z-duino-evb.md)
 - [EG800Z 引脚查询](../../api_reference/peripherals/machine/machine.Pin.md)
 - [QuecPython开发流程](../../Getting_started/README.md)

@@ -1,4 +1,4 @@
-# EC800X QuecDuino EVB Introduction
+# EC800X QuecPython EVB Introduction
 
 ## Supported Modules
 
@@ -15,7 +15,7 @@
 
 ### Basic Overview
 
-The EC800X QuecDuino EVB is equipped with Quectel EC800 series modules. It supports the following module series:  
+The EC800X QuecPython EVB is equipped with Quectel EC800 series modules. It supports the following module series:  
 EC800M series, EC800K series, EG800K series, EC800E series, etc.
 
 ### Rendering
@@ -26,7 +26,7 @@ The main components and interface layout of the development board are shown in t
 
 ### Document download
 
- [EC800X-QuecDuino-EVB](https://developer.quectel.com/en/wp-content/uploads/sites/2/2026/01/QuecPython_Ex800x_Series_QuecDuino_EVB_Specification_and_User_Guide_V1.0.0_Preliminary_20250605.pdf)
+ [EC800X-QuecPython-EVB](https://developer.quectel.com/en/wp-content/uploads/sites/2/2026/01/QuecPython_Ex800x_Series_QuecDuino_EVB_Specification_and_User_Guide_V1.0.0_Preliminary_20250605.pdf)
 
 ## EVB Resources
 
@@ -107,7 +107,7 @@ The EVB is equipped with various sensors and other peripherals. The pins of peri
 
   - <font color='red'>**Step 3: Connect the Board**</font>
 
-    - Connect the development board's Type-C port to a computer USB port using a USB Type-C cable to supply power. Before powering on, ensure to short the VUBS EN, VDD_EXT EN, and VBAT EN jumper pins.
+    - Connect the development board's Type-C port to a computer USB port using a USB Type-C cable to supply power. Before powering on, ensure to short the VUSB EN, VDD_EXT EN, and VBAT EN jumper pins.
 
   - <font color='red'>**Step 4: Power On**</font>
 

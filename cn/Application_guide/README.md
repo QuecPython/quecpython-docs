@@ -114,7 +114,7 @@ QuecPython 开发指南，是对QuecPython常用功能模块如何使用的指�
 
 - [Coze 平台 websocket quecpython 接入](solutions/CozeWebsocket/README.md)
 
-- [QuecDuino开发套件](solutions/QuecDuion.md)
+- [QuecPython开发套件](solutions/QuecDuino.md)
 
   </details>
 

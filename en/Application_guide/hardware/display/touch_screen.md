@@ -54,8 +54,8 @@ The support status on QuecPython series modules is as follows:
 
 | Name    | Function         | Interface | Datasheet          |
 | ------- | ---------------- | --------- | ------------------ |
-| xpt2046 | Resistive Touch  | SPI       | [xpt2046.pdf](../../../../cn/Application_guide/media/hardware/display/XPT2046.PDF) |
-| gt911   | Capacitive Touch | I2C       | [gt911.pdf](../../../../cn/Application_guide/media/hardware/display/GT911.PDF)   |
+| xpt2046 | Resistive Touch  | SPI       | [xpt2046.pdf](../../media/hardware/display/XPT2046.PDF) |
+| gt911   | Capacitive Touch | I2C       | [gt911.pdf](../../media/hardware/display/GT911.PDF)   |
 | cst816  | Capacitive Touch | I2C       | [cst816.pdf](https://datasheet4u.com/pdf/1576442/CST816D.pdf)  |
 
 

@@ -18,7 +18,7 @@
 - EC600U_235_EVB
 - BG95/EG915U/EG912U_CORE_EVB
 - EC800G_HUA_EVB
-- EC800X_DUINO_EVB
+- EG800Z_EVB
 - EC800X_PICO_EVB
 
 **Official website module query entry:**[click to enter](https://www.quectel.com.cn/shop)

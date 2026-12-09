@@ -26,6 +26,6 @@ QuecPython Development Board is an embedded iot development platform launched by
 - [BG95 EVB Introduction](./bg95-evb.md)
 - [BG95/EG915U/EG912U Core EVB Introduction](./bg-eg-core-evb.md)
 - [Introduction to the EC800GCN Hua Series DTU Development Board](./ec800g_hua_dtu.md)
-- [EC800X QuecDuino EVB Introduction](./ec800x-duino-evb.md)
-- [EG800Z QuecDuino EVB Introduction](./eg800z-duino-evb.md)
+- [EC800X QuecPython EVB Introduction](./ec800x-duino-evb.md)
+- [EG800Z QuecPython EVB Introduction](./eg800z-duino-evb.md)
 - [QuecPython Yttrium Evaluation Board Introduction](./eg800z-yttrium.md)

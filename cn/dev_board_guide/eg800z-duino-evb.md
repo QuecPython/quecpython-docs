@@ -1,46 +1,28 @@
-# EG800Z QuecDuino开发板介绍
-
-<!--
-TODO（待规格书 / 配图提供后补全）：
-  1. 模组型号：EG800Z 具体变体（如 EG800Z-CN）以规格书为准
-  2. 渲染图、引脚图：替换为 EG800Z 青色板子配图（放入 ./media/eg800z-duino-evb/）
-  3. 规格书下载链接（吕总提供）
-  4. 引脚定义表：按规格书填写；需体现新增 codec 引脚；与上一代 EC800X 板子不兼容，切勿直接照搬旧表
-  5. 外设/传感器配置表：按规格书填写；务必新增一行体现「外挂 codec」（型号/接口/引脚）
-  6. codec 细节：型号、占用引脚、对外音频能力（输入/输出通道）—— 待 坤明 / 李雪康 确认
-  7. 快速入门中的硬件细节：跳帽（VUBS EN / VDD_EXT EN / VBAT EN）、按键（S1）、丝印（D1）等需按 EG800Z 规格书核对
-
-说明：「驱动安装 / 工具安装 / 固件烧录 / REPL调试 / 开发第一个脚本」为通用 QuecPython 上手内容，已从 EC800X QuecDuino 页面复用。
--->
+# EG800Z QuecPython开发板介绍
 
 ## 支持的模组列表
 
-<!-- TODO: 模组具体型号（EG800Z / EG800Z-CN 等）以规格书为准 -->
 - EG800Z
 
 **官网模组查询入口**：[点击进入](https://www.quectel.com.cn/shop)
-
 
 ## 功能列表
 
 ### 基本概述
 
-EG800Z QuecDuino EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X QuecDuino 开发板的升级改版，专为 QuecDuino 入门级传感器实验场景设计。
+EG800Z QuecPython EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X QuecPython 开发板的升级改版，专为 QuecPython 入门级传感器实验场景设计。
 
 > **主要改版（与上一代不兼容）**：新增**外挂 codec**（音频编解码），音频相关功能与上一代板子不兼容。
-<!-- TODO: codec 型号、占用引脚、对外音频能力（输入/输出通道）待规格书及 坤明 / 李雪康 确认 -->
 
 ### 渲染图
 
 开发板的主要组件、接口布局见下图
 
-<!-- TODO: 替换为 EG800Z QuecDuino 配图（青色板子），图片放入 ./media/eg800z-duino-evb/layout.jpg -->
 <img src="./media/eg800z-duino-evb/layout.png" width="60%" />
 
 ## 资料下载
 
-<!-- TODO: 替换为 EG800Z QuecDuino 规格书下载链接（吕总提供） -->
-- [EG800Z-QuecDuino-EVB-规格书](https://www.quectel.com.cn/wp-content/uploads/2026/08/Quectel_EG800Z%E7%B3%BB%E5%88%97_QuecDuino_EVB_%E8%A7%84%E6%A0%BC%E4%B9%A6_V1.0.pdf)
+- [EG800Z-QuecPython-EVB-规格书](https://www.quectel.com.cn/wp-content/uploads/2026/08/Quectel_EG800Z%E7%B3%BB%E5%88%97_QuecDuino_EVB_%E8%A7%84%E6%A0%BC%E4%B9%A6_V1.0.pdf)
 
 ## 开发板资源
 
@@ -85,7 +67,6 @@ EG800Z QuecDuino EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Que
 
 开发板主要管脚布局见下图
 
-<!-- TODO: 替换为 EG800Z QuecDuino 引脚图（青色板子），图片放入 ./media/eg800z-duino-evb/pin.jpg -->
 <img src="./media/eg800z-duino-evb/pin.png" width="60%" />
 
 > **小提示**
@@ -111,7 +92,6 @@ EG800Z QuecDuino EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Que
 
 ### 硬件准备
 
-<!-- TODO: 以下硬件细节（跳帽、按键丝印）按 EG800Z 规格书核对 -->
 以下是开发板上手之后的硬件准备步骤
 
 - <font color='red'>**Step1：硬件准备**</font>
@@ -126,7 +106,7 @@ EG800Z QuecDuino EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Que
   安装开发板配套的天线,安装位置为LTE天线座位置,并将SIM卡插入开发板上的SIM卡座。
 
 - <font color='red'>**Step3：开发板连接**</font>
-  使用USB Type-C数据线连接开发板的Type-C接口和电脑USB口即可完成供电, 上电前需要跳帽短接 VUBS EN、VDD_EXT EN、VBAT EN 排针
+  使用USB Type-C数据线连接开发板的Type-C接口和电脑USB口即可完成供电, 上电前需要跳帽短接 VUSB EN、VDD_EXT EN、VBAT EN 排针
 
 - <font color='red'>**Step4: 开发板开机**</font>
   按住S1直至主板上电源指示灯亮（主板上丝印为D1的灯）,如果上一步短接PWK_ON则无需长按PWK自动开机
@@ -142,7 +122,6 @@ EG800Z QuecDuino EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Que
 >  出现 <font color='red'>Mobile ECM Network Adapter </font>或 <font color='red'>CDC Ethernet Control Model (ECM) </font>等设备未被识别属于正常现象，不影响固件烧录和后续开发，无需理会。
 
 - 右键打开【**我的电脑**】——选择【**管理**】——选择【**设备管理器**】,然后在设备管理器中选择 【**端口**】，按照步骤打开页面后如图所示能刷新出**Quectel USB** 名称开头的串口则USB驱动安装成功。
-
 
 ### 工具安装
 
