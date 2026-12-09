@@ -4,7 +4,7 @@
 
 ### Software Design Diagram
 
-<img src="../../media/solutions/poc/software_design.png"/> 
+<img src="../../media/solutions/poc/software_design.png" style="zoom:120%;" /> 
 
 - Key module
   - KeyManger: Used to manage key functions.
@@ -23,7 +23,7 @@
 
 ### Business system startup process
 
-![](../../media/solutions/poc/start.png) 
+<img src="../../media/solutions/poc/start.png" style="zoom:120%;" /> 
 
 ## Code explanation
 

@@ -4,7 +4,7 @@
 
 Generally speaking, understanding a program code mostly starts from the startup part, and this approach is also adopted here by first searching for the source of the program's startup. The general program startup sequence for this routine is shown in the following figure:
 
-![](../../media/solutions/DTU/flowchart.png)
+<img src="../../media/solutions/DTU/flowchart.png" style="zoom:110%;" />
 
 Overall, the business can be summarized as follows:
 1. Start the dog feeding thread (the Huawei series 4G DTU is equipped with a hardware dog)

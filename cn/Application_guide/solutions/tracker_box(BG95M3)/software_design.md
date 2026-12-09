@@ -4,7 +4,7 @@
 
 ### 软件设计图
 
-<img src="../../media/solutions/tracker_box(BG95M3)/f735bcd9b0c85d0aaad96173b315ca73.png" style="zoom: 100%;" />
+<img src="../../media/solutions/tracker_box(BG95M3)/f735bcd9b0c85d0aaad96173b315ca73.png" style="zoom: 110%;" />
 
 ## 代码讲解
 

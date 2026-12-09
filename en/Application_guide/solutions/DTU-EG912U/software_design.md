@@ -4,7 +4,7 @@
 
 Generally, when one wants to understand a program code, one usually starts from the initial part. Here, we also adopt this approach and first look for the starting point of the program. In this routine, the general program startup sequence is as shown in the following figure:
 
-![](../../media/solutions/DTU-EG912U/flow.png)
+<img src="../../media/solutions/DTU-EG912U/flow.png" style="zoom:120%;" />
 
 The overall business can be summarized as the following process:
 

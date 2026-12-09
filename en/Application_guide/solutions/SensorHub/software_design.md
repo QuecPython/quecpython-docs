@@ -6,7 +6,7 @@
 
 - ### Software Design Diagram
 
-  <img src="../../media/solutions/SensorHub/software1.png"  />
+  <img src="../../media/solutions/SensorHub/software1.png" style="zoom:120%;" />
   
   
   

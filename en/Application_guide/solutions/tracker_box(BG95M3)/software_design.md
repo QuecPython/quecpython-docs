@@ -8,7 +8,7 @@ The Smart Tracker by Acceleronix lets you connect effortlessly to the Acceleroni
 
 ### Software Design Diagram
 
-<img src="../../media/solutions/tracker_box(BG95M3)/20251105-181314.png" style="zoom: 100%;" />
+<img src="../../media/solutions/tracker_box(BG95M3)/20251105-181314.png" style="zoom: 110%;" />
 
 ## Code Explanation
 
