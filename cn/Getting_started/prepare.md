@@ -18,7 +18,7 @@
 - EC600U_235_EVB
 - BG95/EG915U/EG912U_CORE_EVB
 - EC800G_HUA_EVB
-- EC800X_DUINO_EVB
+- EG800Z_EVB
 - EC800X_PICO_EVB
 
 **官网模组查询入口**：[点击进入](https://www.quectel.com.cn/shop)

@@ -19,4 +19,4 @@
 - [DTU(基于EG912U核心板)](./DTU-EG912U/README.md)
 - [公网对讲机](./poc/README.md)
 - [Coze 平台 websocket quecpython 接入](./CozeWebsocket/README.md)
-- [QuecDuino开发套件](./QuecDuion.md)
+- [QuecPython开发套件](./QuecDuino.md)
