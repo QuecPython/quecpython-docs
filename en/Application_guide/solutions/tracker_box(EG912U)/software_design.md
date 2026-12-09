@@ -2,7 +2,7 @@
 
 ## Software framework
 
-<img src="../../media/solutions/tracker_box(EG912U)/software.png" style="zoom: 100%;" />
+<img src="../../media/solutions/tracker_box(EG912U)/software.png" style="zoom: 110%;" />
 
 ## Code explanation
 

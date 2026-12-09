@@ -4,11 +4,11 @@
 
 ### 框架设计图
 
-<img src="../../media/solutions/AIbox/software.png" style="zoom: 80%;" /> 
+<img src="../../media/solutions/AIbox/software.png" style="zoom: 100%;" /> 
 
 ### 业务系统启动流程
 
-<img src="../../media/solutions/AIbox/flow.png" style="zoom:100%;" /> 
+<img src="../../media/solutions/AIbox/flow.png" style="zoom:120%;" /> 
 
 ## 代码讲解
 

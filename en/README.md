@@ -7,9 +7,9 @@ This is **official English documents for QuecPython**, including getting‑start
 
 ## Document Contents
 - [Getting Started](./Getting_started/README.md): Step‑by‑step tutorial for new developers
-- [Application Development Guide](./Application_guide/README.md): Peripherals, network, cloud connection, low‑power design and business development
-- [Hardware & EVB Board](./dev_board_guide/README.md): EVB hardware introduction, wiring and firmware flashing
 - [API Reference](./api_reference/README.md): Complete module descriptions, parameters and code snippets
+- [Hardware & EVB Board](./dev_board_guide/README.md): EVB hardware introduction, wiring and firmware flashing
+- [Application Development Guide](./Application_guide/README.md): Peripherals, network, cloud connection, low‑power design and business development
 - [FAQ](./FAQ/README.md): Troubleshooting, firmware flashing and common issues
 
 ## QuecPython Advantages 

@@ -4,7 +4,7 @@
 
 一般了解一个程序代码大多从启动部分开始，这里也采取这种方式，先寻找程序的启动源头。本例程，一般的程序启动顺序如下图所示：
 
-![](../../media/solutions/DTU/flowchart.png)
+<img src="../../media/solutions/DTU/flowchart.png" style="zoom:120%;" />
 
 整体上业务可以总结为如下流程：
 
