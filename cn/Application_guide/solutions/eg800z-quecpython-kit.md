@@ -51,6 +51,6 @@
 ## 相关资源
 
 - [传感器驱动案例仓库](https://github.com/QuecPython/QuecPython-Sensor-Kit-Demo)
-- [EG800Z QuecPython开发板介绍](../../dev_board_guide/eg800z-duino-evb.md)
+- [EG800Z QuecPython开发板介绍](../../dev_board_guide/eg800z-evb.md)
 - [EG800Z 引脚查询](../../api_reference/peripherals/machine/machine.Pin.md)
 - [QuecPython开发流程](../../Getting_started/README.md)

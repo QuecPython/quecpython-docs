@@ -18,7 +18,7 @@ The EG800Z QuecPython EVB is equipped with the Quectel EG800Z LTE wireless commu
 
 The main components and interface layout of the development board are shown below:
 
-<img src="./media/eg800z-duino-evb/layout.png" width="60%" />
+<img src="./media/eg800z-evb/layout.png" width="60%" />
 
 ## Downloads
 
@@ -67,7 +67,7 @@ The main components and interface layout of the development board are shown belo
 
 The main pin layout of the development board is shown below:
 
-<img src="./media/eg800z-duino-evb/pin.png" width="60%" />
+<img src="./media/eg800z-evb/pin.png" width="60%" />
 
 > **Tip**
 > For more information about the EVB, please visit <https://www.quectel.com.cn/download-zone>

@@ -22,7 +22,7 @@ EC800M series, EC800K series, EG800K series, EC800E series, etc.
 
 The main components and interface layout of the development board are shown in the figure below.
 
-<img src="./media/ec800x-duino-evb/layout.png" width="60%" />
+<img src="./media/ec800x-evb/layout.png" width="60%" />
 
 ### Document download
 
@@ -72,7 +72,7 @@ The main components and interface layout of the development board are shown in t
 
 The main pin layout of the development board is shown in the figure below.
 
-<img src="./media/ec800x-duino-evb/pin.png" width="60%" />
+<img src="./media/ec800x-evb/pin.png" width="60%" />
 
 > **Tips**
 > For more information about the EVB, please visit <https://www.quectel.com.cn/download-zone>

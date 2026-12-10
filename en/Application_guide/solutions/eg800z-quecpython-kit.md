@@ -51,6 +51,6 @@ What you get is not just a box of learning tools — it's a **software-hardware 
 ## Related Resources
 
 - [Sensor Driver Example Repository](https://github.com/QuecPython/QuecPython-Sensor-Kit-Demo)
-- [EG800Z QuecPython Development Board Introduction](../../dev_board_guide/eg800z-duino-evb.md)
+- [EG800Z QuecPython Development Board Introduction](../../dev_board_guide/eg800z-evb.md)
 - [EG800Z Pin query](../../api_reference/peripherals/machine/machine.Pin.md)
 - [QuecPython Development Guide](../../Getting_started/README.md)
