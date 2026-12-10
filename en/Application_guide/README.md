@@ -131,7 +131,7 @@ QuecPython Application Guide is a guide on how to use the commonly used function
 
 - [Coze Platform Websocket Quecpython Access](solutions/CozeWebsocket/README.md)
 
-- [QuecPython Development Kit](solutions/QuecDuino.md)
+- [QuecPython Development Kit](solutions/eg800z-quecpython-kit.md)
 
   </details>
 

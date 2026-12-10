@@ -21,7 +21,7 @@ EC800M 系列、EC800K 系列、EG800K 系列、EC800E 系列等。
 
 开发板的主要组件、接口布局见下图
 
-<img src="./media/ec800x-duino-evb/layout.png" width="60%" />
+<img src="./media/ec800x-evb/layout.png" width="60%" />
 
 ## 资料下载
 
@@ -71,7 +71,7 @@ EC800M 系列、EC800K 系列、EG800K 系列、EC800E 系列等。
 
 开发板主要管脚布局见下图
 
-<img src="./media/ec800x-duino-evb/pin.png" width="60%" />
+<img src="./media/ec800x-evb/pin.png" width="60%" />
 
 > **小提示**
 > 开发板的更多资料，请访问 <https://www.quectel.com.cn/download-zone>

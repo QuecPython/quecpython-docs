@@ -25,6 +25,6 @@ QuecPython 开发板是由移远通信（Quectel）推出的嵌入式物联网�
 - [BG95 开发板介绍](./bg95-evb.md)
 - [BG95/EG915U/EG912U 核心板介绍](./bg-eg-core-evb.md)
 - [EC800GCN 华系列 DTU 开发板介绍](./ec800g_hua_dtu.md)
-- [EC800X QuecPython开发板介绍](./ec800x-duino-evb.md)
-- [EG800Z QuecPython开发板介绍](./eg800z-duino-evb.md)
+- [EC800X QuecPython开发板介绍](./ec800x-evb.md)
+- [EG800Z QuecPython开发板介绍](./eg800z-evb.md)
 - [QuecPython_Yttrium 开发板介绍](./eg800z-yttrium.md)

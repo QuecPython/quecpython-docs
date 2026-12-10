@@ -18,7 +18,7 @@ EG800Z QuecPython EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Qu
 
 开发板的主要组件、接口布局见下图
 
-<img src="./media/eg800z-duino-evb/layout.png" width="60%" />
+<img src="./media/eg800z-evb/layout.png" width="60%" />
 
 ## 资料下载
 
@@ -67,7 +67,7 @@ EG800Z QuecPython EVB 搭载移远 EG800Z LTE 无线通信模组，是 EC800X Qu
 
 开发板主要管脚布局见下图
 
-<img src="./media/eg800z-duino-evb/pin.png" width="60%" />
+<img src="./media/eg800z-evb/pin.png" width="60%" />
 
 > **小提示**
 > 开发板的更多资料，请访问 <https://www.quectel.com.cn/download-zone>

@@ -7,7 +7,7 @@
   "cn/Application_guide/dev-tools/Thonny/README.md": "cn/Application_guide/dev-tools/Thonny.md",
   "cn/Application_guide/dev-tools/VSCode-Plugin-quecpython/README.md": "cn/Application_guide/dev-tools/VSCode-Plugin-quecpython.md",
   "cn/Application_guide/network-comm/nic/support/README.md": "cn/Application_guide/network-comm/nic/support.md",
-  "cn/Application_guide/solutions/QuecDuino/README.md": "cn/Application_guide/solutions/QuecDuino.md",
+  "cn/Application_guide/solutions/eg800z-quecpython-kit/README.md": "cn/Application_guide/solutions/eg800z-quecpython-kit.md",
   "cn/api_reference/errcode/README.md": "cn/api_reference/errcode.md",
   "en/Application_guide/dev-tools/DTU-Tool/README.md": "en/Application_guide/dev-tools/DTU-Tool.md",
   "en/Application_guide/dev-tools/FactoryTool/README.md": "en/Application_guide/dev-tools/FactoryTool.md",
@@ -16,7 +16,7 @@
   "en/Application_guide/dev-tools/Thonny/README.md": "en/Application_guide/dev-tools/Thonny.md",
   "en/Application_guide/dev-tools/VSCode-Plugin-quecpython/README.md": "en/Application_guide/dev-tools/VSCode-Plugin-quecpython.md",
   "en/Application_guide/network-comm/nic/support/README.md": "en/Application_guide/network-comm/nic/support.md",
-  "en/Application_guide/solutions/QuecDuino/README.md": "en/Application_guide/solutions/QuecDuino.md",
+  "en/Application_guide/solutions/eg800z-quecpython-kit/README.md": "en/Application_guide/solutions/eg800z-quecpython-kit.md",
   "en/api_reference/errcode/README.md": "en/api_reference/errcode.md"
  },
  "file_count": 25,
