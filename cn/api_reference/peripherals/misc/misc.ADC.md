@@ -611,6 +611,15 @@ ADC.close()
 
 </div>
 
+<div class="content-QuecPython">
+<div class="EG915N">
+<blockquote>
+<p>注意：</p>
+        <p>EG915NEA、EG915NLA仅支持ADC0</p>
+</blockquote>
+</div>
+</div>
+
 ## 常量
 
 <div class="table-cons-QuecPython">
