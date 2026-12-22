@@ -60,6 +60,18 @@ If successful, a specified channel voltage value is returned.
 605
 ```
 
+### ADC.close
+
+```python
+ADC.close()
+```
+
+**Return Value:**
+
+ `0` - Successful execution
+
+ `-1` - Failed execution
+
 <span id="label_pinmap">**Mapping Relationship Between ADC Passages and Pysical Pins:**</span>
 
 <div class="table-QuecPython">
@@ -605,17 +617,14 @@ If successful, a specified channel voltage value is returned.
 
 </div>
 
-### ADC.close
-
-```python
-ADC.close()
-```
-
-**Return Value:**
-
- `0` - Successful execution
-
- `-1` - Failed execution
+<div class="content-QuecPython">
+<div class="EG915N">
+<blockquote>
+<p>Note:</p>
+        <p>EG915NEA and EG915NLA modules only support ADC0.</p>
+</blockquote>
+</div>
+</div>
 
 ## Constants
 
