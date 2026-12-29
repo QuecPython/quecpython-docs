@@ -77,7 +77,7 @@ This method gets the power-off reason.
 | 5     | Power-off triggered by watchdog            |
 | 6     | Power-off triggered by low VRTC voltage    |
 
-> Note: BC25PA, EC200U and EC600U series modules do not support this method.
+> Note: BC25PA, EC200U and EC600U series modules, as well as modules based on the Eigencomm platform, do not support this method.
 
 ## Get Battery Voltage
 
