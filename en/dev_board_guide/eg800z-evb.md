@@ -30,40 +30,40 @@ The main components and interface layout of the development board are shown belo
 
 **Pin Definitions**
 
-| Pin Header | Pin No. | Description | Function |
-| ---- | ---- | ---- | ---- |
-| BOOT | - | Module USB_BOOT pin (pull high to enter emergency download mode) | - |
-| NC | - | Floating | - |
-| RST | - | Module RESET_N pin (pull low to reset) | - |
-| 3.3V | - | Power output | 3.3 V/200 mA |
-| 5V | - | Power input/output | 5 V/2 A input to supply the EVB; 5 V output supported when powered by USB |
-| GND | - | Ground | - |
-| GND | - | Ground | - |
-| VIN | - | Power input/output | 5~16 V input to supply the EVB; outputs DC voltage when powered by DC |
-| A0 | - | Module ADC0 input pin | 0~1.6 V |
-| A1 | - | Module ADC1 input pin | 0~1.6 V |
-| D0 | 19 | I/O | 1.8/3.3 V |
-| D1 | 20 | I/O | 1.8/3.3 V |
-| D2 | 21 | I/O | 1.8/3.3 V |
-| D3 | 22 | I/O | 1.8/3.3 V |
-| 0 | - | Main UART receive | 1.8/3.3 V |
-| 1 | - | Main UART transmit | 1.8/3.3 V |
-| 2 | - | Debug UART receive | 1.8/3.3 V |
-| 3 | - | Debug UART transmit | 1.8/3.3 V |
-| 4 | 23 | I/O | 1.8/3.3 V |
-| 5 | 25 | I/O | 1.8/3.3 V |
-| 6 | 28 | I/O | 1.8/3.3 V |
-| 7 | 29 | I/O | 1.8/3.3 V |
-| 8 | 66 | I/O | 1.8/3.3 V |
-| 9 | 67 | I/O | 1.8/3.3 V |
-| 10 | 64 | Slave chip select signal | 1.8/3.3 V |
-| 11 | 63 | Master data output, slave data input | 1.8/3.3 V |
-| 12 | 62 | Master data input, slave data output | 1.8/3.3 V |
-| 13 | 49 | Main SPI serial clock | 1.8/3.3 V |
-| 14 | - | Ground | - |
-| 15 | - | NC | - |
-| 16 | 58 | I2C serial data | 1.8/3.3 V |
-| 17 | 57 | I2C serial clock | 1.8/3.3 V |
+| Pin Header | Pin No. | QuecPython Pin.GPIO | I2C Channel | Description | Function |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| BOOT | - | - | - | Module USB_BOOT pin (pull high to enter emergency download mode) | - |
+| NC | - | - | - | Floating | - |
+| RST | - | - | - | Module RESET_N pin (pull low to reset) | - |
+| 3.3V | - | - | - | Power output | 3.3 V/200 mA |
+| 5V | - | - | - | Power input/output | 5 V/2 A input to supply the EVB; 5 V output supported when powered by USB |
+| GND | - | - | - | Ground | - |
+| GND | - | - | - | Ground | - |
+| VIN | - | - | - | Power input/output | 5~16 V input to supply the EVB; outputs DC voltage when powered by DC |
+| A0 | - | - | - | Module ADC0 input pin | 0~1.6 V |
+| A1 | - | - | - | Module ADC1 input pin | 0~1.6 V |
+| D0 | 19 | GPIO27 | - | I/O | 1.8/3.3 V |
+| D1 | 20 | GPIO28 | - | I/O | 1.8/3.3 V |
+| D2 | 21 | - | - | I/O | 1.8/3.3 V |
+| D3 | 22 | GPIO30 | - | I/O | 1.8/3.3 V |
+| 0 | - | - | - | Main UART receive | 1.8/3.3 V |
+| 1 | - | - | - | Main UART transmit | 1.8/3.3 V |
+| 2 | - | - | - | Debug UART receive | 1.8/3.3 V |
+| 3 | - | - | - | Debug UART transmit | 1.8/3.3 V |
+| 4 | 23 | GPIO31 | - | I/O | 1.8/3.3 V |
+| 5 | 25 | GPIO17 | - | I/O | 1.8/3.3 V |
+| 6 | 28 | GPIO32 | - | I/O | 1.8/3.3 V |
+| 7 | 29 | GPIO33 | - | I/O | 1.8/3.3 V |
+| 8 | 66 | GPIO23 | I2C0_SDA (group=1) | I/O | 1.8/3.3 V |
+| 9 | 67 | GPIO24 | I2C0_SCL (group=1) | I/O | 1.8/3.3 V |
+| 10 | 64 | GPIO43 | - | Slave chip select signal | 1.8/3.3 V |
+| 11 | 63 | - | - | Master data output, slave data input | 1.8/3.3 V |
+| 12 | 62 | - | - | Master data input, slave data output | 1.8/3.3 V |
+| 13 | 49 | GPIO5 | - | Main SPI serial clock | 1.8/3.3 V |
+| 14 | - | - | - | Ground | - |
+| 15 | - | - | - | NC | - |
+| 16 | 58 | - | I2C1_SDA | I2C serial data | 1.8/3.3 V |
+| 17 | 57 | - | I2C1_SCL | I2C serial clock | 1.8/3.3 V |
 
 The main pin layout of the development board is shown below:
 
